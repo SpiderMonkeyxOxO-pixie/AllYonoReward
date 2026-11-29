@@ -2332,13 +2332,13 @@ export const blogPosts: BlogPost[] = [
     title: "VIP Rummy Welcome Bonus Explained — No Figure Announced Yet",
     metaTitle: "VIP Rummy Welcome Bonus Explained — What's Confirmed So Far",
     metaDescription:
-      "VIP Rummy launched October 20, 2026 with no welcome bonus announced. Here's exactly what's confirmed, what isn't, and what to check before trusting any number you see elsewhere.",
+      "VIP Rummy launched October 20, 2026 and still has no welcome bonus announced 40 days later (checked November 29, 2026). Here's exactly what's confirmed, what isn't, and what to check before trusting any number you see elsewhere.",
     excerpt:
-      "VIP Rummy is live, but no welcome bonus has been announced. Here's what's actually confirmed and what to watch for.",
+      "VIP Rummy is live, but 40 days after launch still has no welcome bonus announced. Here's what's actually confirmed and what to watch for.",
     category: "Rewards & Bonuses",
     targetKeyword: "vip rummy welcome bonus",
     datePublished: "2026-11-07",
-    dateUpdated: "2026-11-07",
+    dateUpdated: "2026-11-29",
     readingTimeMinutes: 6,
     relatedGameSlugs: ["vip-rummy", "jaiho-play", "money-rummy"],
     faqs: [

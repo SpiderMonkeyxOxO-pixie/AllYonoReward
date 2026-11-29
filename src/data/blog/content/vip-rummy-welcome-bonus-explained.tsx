@@ -4,9 +4,11 @@ export default function Content() {
   return (
     <>
       <p>
-        VIP Rummy has been live since 20 October 2026, and in the weeks since launch it still hasn&apos;t published
-        a welcome-bonus figure anywhere AllYonoReward has checked. No percentage, no rupee amount, no minimum
-        deposit. That&apos;s the short answer. What&apos;s worth separating out is the difference between
+        As of November 29, 2026 &mdash; 40 days after its October 20 launch &mdash; VIP Rummy still hasn&apos;t
+        published a welcome-bonus figure anywhere AllYonoReward has checked. No percentage, no rupee amount, no
+        minimum deposit. That&apos;s the direct answer, and it&apos;s a longer silence than this page first
+        reported: when this page was first published, less than three weeks had passed since launch. Now it&apos;s
+        nearing six weeks with nothing new announced. What&apos;s worth separating out is the difference between
         &ldquo;live but quiet on bonuses&rdquo; and &ldquo;confirmed no bonus exists&rdquo; &mdash; this page covers
         which one actually applies here, and what to do with that gap in the meantime.
       </p>
@@ -23,9 +25,10 @@ export default function Content() {
         <a href="https://viprummy6.com/?code=XSDWNSC153Q&t=1792476153" rel="nofollow noopener" target="_blank">
           viprummy6.com
         </a>
-        . That part is solid. Beyond &ldquo;it exists and you can download it,&rdquo; the confirmed list gets short
-        fast: no welcome bonus has been named, no promo code is publicly listed, and no reward structure of any
-        kind has been published in VIP Rummy&apos;s own materials as of this review.
+        . That part is solid. Beyond &ldquo;it exists and you can download it,&rdquo; the confirmed list hasn&apos;t
+        grown since launch day: no welcome bonus has been named, no promo code is publicly listed, and no reward
+        structure of any kind has been published in VIP Rummy&apos;s own materials as of this November 29 check
+        &mdash; the same status as on day one.
       </p>
 
       <h2>Why a New Launch Might Stay Quiet on Bonuses</h2>
@@ -61,6 +64,10 @@ export default function Content() {
           <tr>
             <td>App is live and downloadable</td>
             <td>Confirmed &mdash; 20 October 2026</td>
+          </tr>
+          <tr>
+            <td>Days live with zero bonus disclosure</td>
+            <td>40 days (as of 29 November 2026)</td>
           </tr>
           <tr>
             <td>Welcome bonus named</td>
@@ -101,9 +108,12 @@ export default function Content() {
       <h2>VIP Rummy Isn&apos;t the Only Quiet Launch</h2>
       <p>
         This isn&apos;t unusual behavior in this category. Several recently launched apps tracked on this site went
-        live before publishing full reward details, and a few still haven&apos;t. AllYonoReward reviews listings on
-        a recurring basis rather than a one-time check, so if VIP Rummy does publish a bonus figure later, this page
-        gets updated to reflect it &mdash; the same policy applied across every game tracked here.
+        live before publishing full reward details, and a few still haven&apos;t. VIP Rummy is now the
+        longest-running example of that pattern on this site: six weeks live with no bonus disclosure is well past
+        the one-to-two-week window where &ldquo;they just haven&apos;t gotten to it yet&rdquo; is the obvious
+        explanation. AllYonoReward reviews listings on a recurring basis rather than a one-time check &mdash; this
+        page was re-checked on 29 November 2026, with no change to report &mdash; so if VIP Rummy does publish a
+        bonus figure later, this page gets updated to reflect it.
       </p>
 
       <h2>Download</h2>
