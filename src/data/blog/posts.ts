@@ -558,21 +558,21 @@ export const blogPosts: BlogPost[] = [
     title: "Win Rummy Bonus Explained: Eligibility, Conditions and Restrictions",
     metaTitle: "Win Rummy Bonus: Eligibility, Terms & Restrictions",
     metaDescription:
-      "Learn how the ₹100–₹500 Win Rummy welcome reward works, what the upcoming 200% add-cash bonus may require and which restrictions to check.",
+      "Learn how the ₹100–₹500 Win Rummy welcome reward works, what the 200% add-cash bonus may require and which restrictions to check.",
     excerpt:
       "Win Rummy offers new users a random ₹100–₹500 welcome reward and an add-cash bonus of up to 200%. Review the eligibility, pending conditions and possible restrictions.",
     category: "Rewards & Bonuses",
     targetKeyword: "win rummy bonus",
     datePublished: "2026-07-28",
-    dateUpdated: "2026-07-28",
+    dateUpdated: "2026-11-30",
     readingTimeMinutes: 7,
     relatedGameSlugs: ["win-rummy", "ok-rummy", "boss-rummy"],
     ogTitle: "Win Rummy Bonus: Welcome Reward and Add-Cash Terms",
     ogDescription:
-      "Review the random ₹100–₹500 Win Rummy welcome reward, the upcoming add-cash bonus of up to 200% and the conditions users should verify.",
+      "Review the random ₹100–₹500 Win Rummy welcome reward, the add-cash bonus of up to 200% and the conditions users should verify.",
     twitterTitle: "Win Rummy Bonus Eligibility and Conditions",
     twitterDescription:
-      "Understand the ₹100–₹500 welcome reward and the upcoming Win Rummy add-cash bonus of up to 200%.",
+      "Understand the ₹100–₹500 welcome reward and Win Rummy's add-cash bonus of up to 200%.",
     faqs: [
       {
         question: "What is the Win Rummy welcome reward?",
@@ -591,12 +591,12 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Does Win Rummy offer a 200% add-cash bonus?",
         answer:
-          "Win Rummy has been announced as planning to offer an add-cash bonus of up to 200%. The actual percentage a user receives may depend on the qualifying amount added, which hasn't been published yet.",
+          "Win Rummy launched with an add-cash bonus advertised at up to 200%. The actual percentage a user receives may depend on the qualifying amount added, which still hasn't been published even months after launch.",
       },
       {
         question: "How much must users add to receive 200%?",
         answer:
-          "The required amount has not been published. The full payment and bonus-percentage breakdown is expected once the app fully launches — this page will be updated when that happens.",
+          "The required amount still hasn't been published, even though Win Rummy has been live since July 29, 2026. This page will be updated once that breakdown appears.",
       },
       {
         question: "Will every add-cash transaction receive 200%?",
