@@ -44,6 +44,15 @@ const nextConfig = {
         destination: "https://allyonoarcade.com/",
         permanent: true,
       },
+      {
+        // Spin Dost go-live: the countdown post (live since 27 Nov) is
+        // superseded by the go-live post at a new slug. Redirect preserves
+        // whatever indexation/impression history the old URL picked up
+        // instead of letting it 404.
+        source: "/blog/spin-dost-countdown",
+        destination: "/blog/spin-dost-is-live",
+        permanent: true,
+      },
     ];
   },
 };

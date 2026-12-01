@@ -2686,41 +2686,41 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: "spin-dost-countdown",
+    slug: "spin-dost-is-live",
 
     image: "/images/blog/spin-dost-countdown.jpg",
-    title: "Spin Dost Launch Countdown: What's Confirmed So Far",
-    metaTitle: "Spin Dost Launch Countdown — What's Confirmed So Far",
+    title: "Spin Dost Is Live: Download Link and What We Know So Far",
+    metaTitle: "Spin Dost Launch Day — Download Link, What's Confirmed",
     metaDescription:
-      "Spin Dost launches 1 Dec 2026 at 8:00 AM IST. Here's exactly what's confirmed ahead of launch — and what isn't, stated plainly.",
+      "Spin Dost went live 1 December 2026 — grab the download link here, plus everything confirmed so far on the bonus, deposits and game type.",
     excerpt:
-      "Spin Dost launches 1 December 2026 at 8:00 AM IST. No download link, bonus or promo code is confirmed yet — here's what we actually know.",
+      "Spin Dost launched 1 December 2026 at 8:00 AM IST. Here's the live download link, plus what's confirmed so far on bonus, deposits and game type.",
     category: "Guides",
-    targetKeyword: "spin dost app",
-    datePublished: "2026-11-27",
-    dateUpdated: "2026-11-27",
+    targetKeyword: "spin dost download",
+    datePublished: "2026-12-01",
+    dateUpdated: "2026-12-01",
     readingTimeMinutes: 3,
     relatedGameSlugs: ["spin-dost"],
     faqs: [
       {
-        question: "When does Spin Dost launch?",
+        question: "Has Spin Dost launched?",
         answer:
-          "Spin Dost is scheduled to launch on 1 December 2026 at 8:00 AM IST. This is the date currently tracked on this site and may change if the platform announces otherwise.",
-      },
-      {
-        question: "Is there a Spin Dost download link yet?",
-        answer:
-          "No. No official download link has been published. This page will be updated once a verified link is available after launch.",
-      },
-      {
-        question: "What welcome bonus does Spin Dost offer?",
-        answer:
-          "No welcome bonus amount has been announced for Spin Dost at this time. This page will be updated once bonus details are confirmed.",
+          "Yes. Spin Dost went live on the Yono network on 1 December 2026 at 8:00 AM IST, with a working download link now active.",
       },
       {
         question: "Is there a Spin Dost promo code?",
         answer:
-          "No publicly verified promo code exists for Spin Dost yet. Any code advertised elsewhere before launch should be treated as unverified.",
+          "No publicly verified promo code is listed for Spin Dost at this time. Treat any code advertised elsewhere as unverified until it's confirmed working inside the app.",
+      },
+      {
+        question: "Where can I download Spin Dost?",
+        answer:
+          "The live download link is available on this page and on the games directory. This is an independent listing, not the official Spin Dost website.",
+      },
+      {
+        question: "What welcome bonus does Spin Dost offer?",
+        answer:
+          "No welcome bonus figure has been independently confirmed yet. Any amount shown inside the app is the platform's own account of its offer, not something this site has vouched for.",
       },
     ],
   },
