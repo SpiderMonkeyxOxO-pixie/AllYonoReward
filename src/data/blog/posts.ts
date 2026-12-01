@@ -2688,7 +2688,7 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "spin-dost-is-live",
 
-    image: "/images/blog/spin-dost-countdown.jpg",
+    image: "/images/blog/spin-dost-is-live.webp",
     title: "Spin Dost Is Live: Download Link and What We Know So Far",
     metaTitle: "Spin Dost Launch Day — Download Link, What's Confirmed",
     metaDescription:
