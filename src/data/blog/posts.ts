@@ -1871,6 +1871,44 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
+    slug: "jaiho-rummy-welcome-bonus-explained",
+    image: "/images/blog/jaiho-rummy-welcome-bonus-explained.webp",
+    title: "Jaiho Rummy Welcome Bonus Explained",
+    metaTitle: "Jaiho Rummy Welcome Bonus Explained",
+    metaDescription:
+      "Jaiho Rummy's welcome bonus is claimed as four different figures across low-quality sources, with no official number findable. What's actually confirmed, and what to check.",
+    excerpt:
+      "Jaiho Rummy's bonus figure conflicts across sources -- ₹1,000, ₹3,000, ₹5,000, ₹10,000 all claimed, none confirmed. The standard rummy-app welcome-bonus template, and what to check before trusting any of them.",
+    category: "Rewards & Bonuses",
+    targetKeyword: "jaiho rummy bonus",
+    datePublished: "2026-12-03",
+    dateUpdated: "2026-12-03",
+    readingTimeMinutes: 4,
+    relatedGameSlugs: ["jaiho-rummy"],
+    faqs: [
+      {
+        question: "What is Jaiho Rummy's actual welcome bonus amount?",
+        answer:
+          "Unverified. Different sources claim ₹1,000, ₹3,000, ₹5,000, and ₹10,000 for Jaiho Rummy, with no official figure findable anywhere -- AllYonoReward isn't repeating any of them as fact.",
+      },
+      {
+        question: "Why do bonus figures for Jaiho Rummy conflict so much across different sites?",
+        answer:
+          "Scattered, conflicting numbers for the same app usually mean the figure didn't come from the app's own current terms -- an expired promotion, a region-specific offer, or an invented number repeated until it looks credible.",
+      },
+      {
+        question: "What should I check before trusting a Jaiho Rummy bonus claim I saw elsewhere?",
+        answer:
+          "Confirm the amount, wagering requirement, expiry window, and KYC condition directly inside Jaiho Rummy's own Bonus Rules section.",
+      },
+      {
+        question: "Does AllYonoReward issue the Jaiho Rummy bonus?",
+        answer:
+          "No. We're informational only. Any bonus can only be credited by Jaiho Rummy itself.",
+      },
+    ],
+  },
+  {
     slug: "boss-rummy-welcome-bonus-explained",
     image: "/images/blog/boss-rummy-welcome-bonus-explained.webp",
     title: "Boss Rummy Welcome Bonus Explained",

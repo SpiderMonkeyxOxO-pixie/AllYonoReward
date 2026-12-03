@@ -48,6 +48,7 @@ import SpinGoldWelcomeBonusExplained from "./spin-gold-welcome-bonus-explained";
 import YesSpinWelcomeBonusExplained from "./yes-spin-welcome-bonus-explained";
 import SpinRummyWelcomeBonusExplained from "./spin-rummy-welcome-bonus-explained";
 import BossRummyWelcomeBonusExplained from "./boss-rummy-welcome-bonus-explained";
+import JaihoRummyWelcomeBonusExplained from "./jaiho-rummy-welcome-bonus-explained";
 import Slots567WelcomeBonusExplained from "./567-slots-welcome-bonus-explained";
 import JoyRummyWelcomeBonusExplained from "./joy-rummy-welcome-bonus-explained";
 import InrRummyWelcomeBonusExplained from "./inr-rummy-welcome-bonus-explained";
@@ -125,6 +126,7 @@ export const BLOG_CONTENT: Record<string, ComponentType> = {
   "yes-spin-welcome-bonus-explained": YesSpinWelcomeBonusExplained,
   "spin-rummy-welcome-bonus-explained": SpinRummyWelcomeBonusExplained,
   "boss-rummy-welcome-bonus-explained": BossRummyWelcomeBonusExplained,
+  "jaiho-rummy-welcome-bonus-explained": JaihoRummyWelcomeBonusExplained,
   "567-slots-welcome-bonus-explained": Slots567WelcomeBonusExplained,
   "joy-rummy-welcome-bonus-explained": JoyRummyWelcomeBonusExplained,
   "inr-rummy-welcome-bonus-explained": InrRummyWelcomeBonusExplained,
