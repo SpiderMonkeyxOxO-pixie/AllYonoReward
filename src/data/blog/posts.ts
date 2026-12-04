@@ -6,6 +6,56 @@ import type { BlogPost } from "@/lib/types";
 // here, and a matching content component.
 export const blogPosts: BlogPost[] = [
   {
+    slug: "mbm-bet-what-we-actually-know",
+
+    image: "/images/blog/mbm-bet-what-we-actually-know.webp",
+    title: "MBM Bet: What We Actually Know (And What Sources Disagree On)",
+    metaTitle: "MBM Bet: What We Actually Know (And Don't)",
+    metaDescription:
+      "MBM Bet is filed as a card game, a betting app, multiplayer, Arcade and \"rummy-style\" across five sites in this network, with three bonus figures and two download domains in circulation. Here's the real disagreement, not a verdict. 18+ info only.",
+    excerpt:
+      "Five sites, five categories, three bonus figures, two download domains, and a flat disagreement over what the initials even stand for. Here's what each source actually says about MBM Bet, laid out honestly instead of resolved.",
+    category: "Rewards & Bonuses",
+    targetKeyword: "mbm bet",
+    datePublished: "2026-12-04",
+    dateUpdated: "2026-12-04",
+    readingTimeMinutes: 6,
+    relatedGameSlugs: ["mbm-bet", "bet-213"],
+    ogTitle: "MBM Bet: What We Actually Know, And What Sources Disagree On",
+    ogDescription:
+      "Card game, betting app, multiplayer, Arcade, or \"rummy-style\"? Three bonus figures, two download domains. Here's the real cross-source conflict on MBM Bet.",
+    twitterTitle: "MBM Bet: Five Sources, Five Different Answers",
+    twitterDescription:
+      "This network's own sites can't agree on MBM Bet's category, what its name stands for, its bonus figure, or its download domain. Here's the honest breakdown.",
+    faqs: [
+      {
+        question: "Is MBM Bet a card game, a betting app, or something else?",
+        answer:
+          "Depends which site you check. This directory files it as Card Game. AllYonoPatti tags it \"betting.\" UonoVoucher calls it \"multiplayer.\" Yonolink.co lists it under Arcade. AllYonoUpdate.com's guide files it under what it calls \"the rummy-style category.\" None of these five classifications is being treated as the correct one here.",
+      },
+      {
+        question: "What does MBM actually stand for?",
+        answer:
+          "Unresolved. Yonolink.co states MBM Bet \"stands for Multi-Bet Mobile.\" AllYonoPatti's listing says the opposite — that there's \"no reliable account of what MBM stands for or who operates the app.\" Both can't be the full picture, and this page isn't picking a side.",
+      },
+      {
+        question: "What is MBM Bet's real welcome bonus?",
+        answer:
+          "Not confirmed. Yonolink.co lists ₹75. AllYonoArcade's comparison post cites ₹195 from an unnamed network tracker's 17 June 2026 review. This directory and UonoVoucher show no bonus figure on file at all. Treat every one of these as unverified until the app's own wallet screen shows it.",
+      },
+      {
+        question: "Does MBM Bet have an active promo code?",
+        answer:
+          "Sources disagree here too. This directory's listing reads \"No Public Code Available.\" UonoVoucher's record shows a code marked \"Expired\" as of 20 June 2026. Neither points to a currently working code.",
+      },
+      {
+        question: "Does AllYonoReward confirm any of these claims about MBM Bet?",
+        answer:
+          "No. AllYonoReward is an independent informational site. This article summarizes what different trackers across this network currently state about MBM Bet — it does not resolve the conflicts between them, issue any reward, or operate the platform.",
+      },
+    ],
+  },
+  {
     slug: "cards-feature-explained",
 
     image: "/images/blog/cards-feature-explained.webp",

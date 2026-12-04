@@ -75,6 +75,7 @@ import BonusWithdrawalRulesAndKycExplained from "./bonus-withdrawal-rules-and-ky
 import BonusForfeitureRulesExplained from "./bonus-forfeiture-rules-explained";
 import InviteRewardChestExplained from "./invite-reward-chest-explained";
 import CardsFeatureExplained from "./cards-feature-explained";
+import MbmBetWhatWeActuallyKnow from "./mbm-bet-what-we-actually-know";
 
 // Maps a blog post slug (see src/data/blog/posts.ts) to its body content
 // component. Add a new entry here whenever a new post is added.
@@ -154,4 +155,5 @@ export const BLOG_CONTENT: Record<string, ComponentType> = {
   "cards-feature-explained": CardsFeatureExplained,
   "events-feature-explained": EventsFeatureExplained,
   "spin-dost-is-live": SpinDostIsLive,
+  "mbm-bet-what-we-actually-know": MbmBetWhatWeActuallyKnow,
 };
