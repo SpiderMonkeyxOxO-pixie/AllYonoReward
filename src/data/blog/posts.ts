@@ -2291,6 +2291,158 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
+    slug: "jaiho-777-welcome-bonus-explained",
+    image: "/images/blog/jaiho-777-welcome-bonus-explained.webp",
+    title: "Jaiho 777 Welcome Bonus Explained",
+    metaTitle: "Jaiho 777 Welcome Bonus Explained",
+    metaDescription:
+      "Jaiho 777's bonus terms haven't been independently verified yet. What a typical slots-app welcome bonus includes, and what to check.",
+    excerpt:
+      "Jaiho 777's bonus terms aren't yet verified. The standard slots-app welcome-bonus template, and what to check inside the app before trusting any figure.",
+    category: "Rewards & Bonuses",
+    targetKeyword: "jaiho 777 bonus",
+    datePublished: "2026-12-09",
+    dateUpdated: "2026-12-09",
+    readingTimeMinutes: 4,
+    relatedGameSlugs: ["jaiho-777"],
+    faqs: [
+      {
+        question: "What is Jaiho 777's actual welcome bonus amount?",
+        answer:
+          "Unverified. AllYonoReward has not independently reviewed Jaiho 777's terms, so no specific figure is given here.",
+      },
+      {
+        question: "Does Jaiho 777's Leaderboard feature have a fixed payout?",
+        answer:
+          "Not that's been confirmed. Leaderboard appears as a listed feature on Jaiho 777's own directory entry, but no payout figure has been independently verified.",
+      },
+      {
+        question: "What should I check before trusting a Jaiho 777 bonus claim I saw elsewhere?",
+        answer:
+          "Confirm the amount, wagering requirement, expiry window, and KYC condition directly inside Jaiho 777's own Bonus Rules or Leaderboard section.",
+      },
+      {
+        question: "Does AllYonoReward issue the Jaiho 777 bonus?",
+        answer:
+          "No. We're informational only. Any bonus can only be credited by Jaiho 777 itself.",
+      },
+    ],
+  },
+  {
+    slug: "jaiho-arcade-welcome-bonus-explained",
+    image: "/images/blog/jaiho-arcade-welcome-bonus-explained.webp",
+    title: "Jaiho Arcade Welcome Bonus Explained",
+    metaTitle: "Jaiho Arcade Welcome Bonus Explained",
+    metaDescription:
+      "Jaiho Arcade's bonus terms haven't been independently verified yet. What its Login Gift, Rewards Today, and Events features actually confirm, and what to check.",
+    excerpt:
+      "Jaiho Arcade lists Login Gift, Rewards Today, and Events among its reward features, but none has a verified figure. What that means before you play.",
+    category: "Rewards & Bonuses",
+    targetKeyword: "jaiho arcade bonus",
+    datePublished: "2026-12-09",
+    dateUpdated: "2026-12-09",
+    readingTimeMinutes: 4,
+    relatedGameSlugs: ["jaiho-arcade"],
+    faqs: [
+      {
+        question: "Does Jaiho Arcade's Login Gift have a fixed value?",
+        answer:
+          "Not that's been independently confirmed. Login Gift and Rewards Today appear as listed feature categories on Jaiho Arcade's directory entry, but neither has a verified credited amount.",
+      },
+      {
+        question: "Is a daily login reward the same as a welcome bonus?",
+        answer:
+          "No. A welcome bonus is typically a one-time sign-up credit, while Login Gift or Rewards Today usually pay out repeatedly for returning activity — the two aren't interchangeable.",
+      },
+      {
+        question: "What should I check before trusting a Jaiho Arcade bonus claim?",
+        answer:
+          "Confirm the exact Login Gift value, how Rewards Today resets, any wagering condition, and the KYC requirement directly inside Jaiho Arcade's Rewards section.",
+      },
+      {
+        question: "Does AllYonoReward provide the Jaiho Arcade bonus?",
+        answer:
+          "No. We're informational only. Jaiho Arcade itself is the only source of any reward credit.",
+      },
+    ],
+  },
+  {
+    slug: "jaiho-slot-welcome-bonus-explained",
+    image: "/images/blog/jaiho-slot-welcome-bonus-explained.webp",
+    title: "Jaiho Slot Welcome Bonus Explained",
+    metaTitle: "Jaiho Slot Welcome Bonus Explained",
+    metaDescription:
+      "Jaiho Slot advertises a Lucky Wheel and First Deposit Bonus, but no figure is independently confirmed. What's disclosed, and what to verify first.",
+    excerpt:
+      "Jaiho Slot's listing names a Lucky Wheel and First Deposit Bonus, but neither has a confirmed value. Here's what to check before you deposit.",
+    category: "Rewards & Bonuses",
+    targetKeyword: "jaiho slot bonus",
+    datePublished: "2026-12-09",
+    dateUpdated: "2026-12-09",
+    readingTimeMinutes: 4,
+    relatedGameSlugs: ["jaiho-slot"],
+    faqs: [
+      {
+        question: "What percentage is Jaiho Slot's First Deposit Bonus?",
+        answer:
+          "Not disclosed anywhere independently verifiable. \"First Deposit Bonus\" appears as a listed feature on Jaiho Slot's directory entry, but no percentage or cap has been confirmed.",
+      },
+      {
+        question: "How does Jaiho Slot's Lucky Wheel feature work?",
+        answer:
+          "Unconfirmed for this specific app. Spin-wheel mechanics at comparable apps usually offer a randomized reward within a set range, but Jaiho Slot's own range hasn't been independently verified.",
+      },
+      {
+        question: "What should I confirm inside Jaiho Slot before depositing?",
+        answer:
+          "Check the First Deposit Bonus percentage and cap, the Lucky Wheel's reward range and reset frequency, any wagering requirement, and the KYC condition on withdrawal.",
+      },
+      {
+        question: "Does AllYonoReward set Jaiho Slot's bonus terms?",
+        answer:
+          "No. We're informational only. Jaiho Slot's own platform sets and can change these terms at any time.",
+      },
+    ],
+  },
+  {
+    slug: "jaiho-spin-welcome-bonus-explained",
+    image: "/images/blog/jaiho-spin-welcome-bonus-explained.webp",
+    title: "Jaiho Spin Welcome Bonus Explained",
+    metaTitle: "Jaiho Spin Welcome Bonus Explained",
+    metaDescription:
+      "Jaiho Spin's Refer and Earn and Invite Reward Chest features have no independently confirmed payout. What's actually known, and what to check first.",
+    excerpt:
+      "Jaiho Spin leans on referral rewards rather than a flat sign-up bonus — but no payout figure is confirmed. What to verify before you invite anyone.",
+    category: "Rewards & Bonuses",
+    targetKeyword: "jaiho spin bonus",
+    datePublished: "2026-12-09",
+    dateUpdated: "2026-12-09",
+    readingTimeMinutes: 4,
+    relatedGameSlugs: ["jaiho-spin"],
+    faqs: [
+      {
+        question: "How much does Jaiho Spin's Invite Reward Chest pay out?",
+        answer:
+          "No independently confirmed figure exists. Invite Reward Chest and Refer and Earn appear as listed features on Jaiho Spin's directory entry, but neither has a verified payout amount.",
+      },
+      {
+        question: "Is a referral reward the same as a welcome bonus?",
+        answer:
+          "No. A welcome bonus typically credits you for signing up; a referral reward like Jaiho Spin's Refer and Earn or Invite Reward Chest only pays out once an invited friend takes a qualifying action.",
+      },
+      {
+        question: "What should I check before relying on Jaiho Spin's referral rewards?",
+        answer:
+          "Confirm the exact per-referral payout, what action triggers it, any cap on total referral earnings, and the KYC requirement before withdrawal.",
+      },
+      {
+        question: "Does AllYonoReward credit the Jaiho Spin referral bonus?",
+        answer:
+          "No. We're informational only. Any referral payout can only be credited by Jaiho Spin itself.",
+      },
+    ],
+  },
+  {
     slug: "slot-spin-welcome-bonus-explained",
     image: "/images/blog/slot-spin-welcome-bonus-explained.webp",
     title: "Slot Spin Welcome Bonus Explained: ₹185 Sign-Up, ₹100 Minimum Withdrawal",
