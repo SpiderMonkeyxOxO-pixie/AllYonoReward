@@ -2443,6 +2443,44 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
+    slug: "yono-slots-bonus-what-we-know",
+    image: "/images/blog/yono-slots-bonus-what-we-know.webp",
+    title: "Yono Slots's Welcome Bonus: What's Confirmed So Far",
+    metaTitle: "Yono Slots Bonus: What's Confirmed So Far",
+    metaDescription:
+      "Yono Slots names Promo Code, First Deposit Bonus, Lucky Spin and Rewards Today among its features, but no code or figure has been independently confirmed yet. Here's what's actually known.",
+    excerpt:
+      "Yono Slots's feature list names a Promo Code, First Deposit Bonus, Lucky Spin and Rewards Today — but no code or figure has actually been confirmed. Here's what's really known.",
+    category: "Rewards & Bonuses",
+    targetKeyword: "yono slots welcome bonus",
+    datePublished: "2026-12-10",
+    dateUpdated: "2026-12-10",
+    readingTimeMinutes: 4,
+    relatedGameSlugs: ["yono-slots"],
+    faqs: [
+      {
+        question: "Has Yono Slots announced a specific welcome bonus figure?",
+        answer:
+          "No. Yono Slots's feature list names Promo Code, First Deposit Bonus, Lucky Spin and Rewards Today, but no specific amount has been publicly confirmed or independently verified as of this writing.",
+      },
+      {
+        question: "Does Yono Slots have a promo code?",
+        answer:
+          "No public promo code is currently listed for Yono Slots, even though \"Promo Code\" appears as one of the app's own named features. Check the Yono Slots game guide for current status.",
+      },
+      {
+        question: "Why does Yono Slots list \"Promo Code\" as a feature if there isn't one live?",
+        answer:
+          "App feature lists on this network typically describe categories of reward mechanic the platform supports, not confirmation that a specific code or figure is currently active. Yono Slots names Promo Code as a feature type; this site has not independently verified a live code behind it.",
+      },
+      {
+        question: "Will this page be updated once a bonus is confirmed?",
+        answer:
+          "Yes — the moment a real bonus figure or live promo code is confirmed inside the app itself, this page and the game guide will both be updated.",
+      },
+    ],
+  },
+  {
     slug: "slot-spin-welcome-bonus-explained",
     image: "/images/blog/slot-spin-welcome-bonus-explained.webp",
     title: "Slot Spin Welcome Bonus Explained: ₹185 Sign-Up, ₹100 Minimum Withdrawal",
