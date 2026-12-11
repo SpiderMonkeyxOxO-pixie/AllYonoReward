@@ -567,7 +567,7 @@ export const blogPosts: BlogPost[] = [
 
     image: "/images/blog/dhan-game-welcome-bonus-guide.jpg",
     title: "Dhan Game Welcome Bonus and Deposit Rewards: What's Known Now That It's Live",
-    metaTitle: "Dhan Game Welcome Bonus & Deposit Rewards",
+    metaTitle: "Dhan Game Welcome Bonus — What's Confirmed Now It's Live",
     metaDescription:
       "Dhan Game's announced welcome bonus (₹50-₹500) and deposit-match rewards up to +200% extra — what's held up since launch, and what's still unverified in-app.",
     excerpt:
