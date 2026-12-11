@@ -566,28 +566,28 @@ export const blogPosts: BlogPost[] = [
     slug: "dhan-game-welcome-bonus-guide",
 
     image: "/images/blog/dhan-game-welcome-bonus-guide.jpg",
-    title: "Dhan Game Welcome Bonus and Deposit Rewards: What Was Announced Before Launch",
+    title: "Dhan Game Welcome Bonus and Deposit Rewards: What's Known Now That It's Live",
     metaTitle: "Dhan Game Welcome Bonus & Deposit Rewards",
     metaDescription:
-      "Dhan Game's announced welcome bonus (₹50-₹500), deposit-match rewards up to +200% extra, and promo-code plans from before its July 23, 2026 launch.",
+      "Dhan Game's announced welcome bonus (₹50-₹500) and deposit-match rewards up to +200% extra — what's held up since launch, and what's still unverified in-app.",
     excerpt:
-      "Dhan Game has now launched, but its welcome bonus, deposit-match rewards and promo-code plans were announced beforehand. Here's what was announced, and what still isn't independently confirmed.",
+      "Dhan Game has been live since July 2026. Here's what its welcome bonus, deposit-match rewards and promo-code plans were announced to be, and what still isn't independently confirmed.",
     category: "Rewards & Bonuses",
     targetKeyword: "dhan game welcome bonus",
     datePublished: "2026-07-19",
-    dateUpdated: "2026-07-19",
+    dateUpdated: "2026-12-11",
     readingTimeMinutes: 6,
     relatedGameSlugs: ["dhan-game", "567-slots", "hindi-777"],
     faqs: [
       {
         question: "What welcome bonus has Dhan Game announced?",
         answer:
-          "Dhan Game's pre-launch material put the figure somewhere between ₹50 and ₹500 for new accounts ahead of its July 23, 2026 launch, without confirming one guaranteed number. Where a given account lands in that range usually comes down to checks the platform runs internally at signup, not a flat payout to everyone.",
+          "Dhan Game's pre-launch material put the figure somewhere between ₹50 and ₹500 for new accounts, and that range still hasn't been independently confirmed against the live app, even months after the July 23, 2026 launch. Where a given account lands in that range usually comes down to checks the platform runs internally at signup, not a flat payout to everyone.",
       },
       {
         question: "How much extra can the 2nd and 3rd deposits get?",
         answer:
-          "Deposit-match rewards on the second and third deposit have been announced at up to +200% extra, on top of the standalone welcome bonus. Exact thresholds, wagering conditions and crediting timelines haven't been published yet and should be confirmed in-app after launch.",
+          "Deposit-match rewards on the second and third deposit have been announced at up to +200% extra, on top of the standalone welcome bonus. Exact thresholds, wagering conditions and crediting timelines still haven't been independently published — confirm the fine print directly in the live app rather than assuming the maximum applies to your account.",
       },
       {
         question: "Are vouchers guaranteed on Dhan Game?",
@@ -597,7 +597,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Will the welcome bonus and deposit-match rewards be credited automatically?",
         answer:
-          "That hasn't been published yet. Some platforms credit new-user rewards automatically on registration or first deposit, while others require an opt-in step. Check the in-app terms directly rather than assuming either behavior.",
+          "That still hasn't been independently published. Some platforms credit new-user rewards automatically on registration or first deposit, while others require an opt-in step. Check the in-app terms directly rather than assuming either behavior.",
       },
     ],
   },

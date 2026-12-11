@@ -4,11 +4,11 @@ export default function Content() {
   return (
     <>
       <p>
-        Dhan Game launched on July 23, 2026, between 8:00 and 9:00 AM IST. Before that, its pre-launch announcements
-        outlined a reward structure for new players — a welcome bonus range and deposit-match rewards across the
-        first three deposits. This guide walks through the reward mechanics announced so far. None of the specific
-        figures have been independently verified against the live app yet, so treat them as announced terms rather
-        than a confirmed, guaranteed outcome.
+        Dhan Game launched on July 23, 2026, between 8:00 and 9:00 AM IST, and has been live for months since. Its
+        pre-launch announcements outlined a reward structure for new players — a welcome bonus range and
+        deposit-match rewards across the first three deposits. This guide walks through the reward mechanics
+        announced so far. None of the specific figures have been independently verified against the live app yet, so
+        treat them as announced terms rather than a confirmed, guaranteed outcome.
       </p>
 
       <h2>When did Dhan Game launch?</h2>
@@ -25,7 +25,8 @@ export default function Content() {
         naming a single guaranteed figure. That's a wide spread, and it's worth asking why: apps in this category
         rarely hand every signup the top end of a stated range. More often, where an individual account lands within
         that band gets decided by things the platform checks internally at signup — how the account was verified,
-        which device it was created on, or simply a built-in randomized variation. See our{" "}
+        which device it was created on, or simply a built-in randomized variation. Months after launch, that range
+        still hasn't been independently confirmed against the live app. See our{" "}
         <Link href="/rewards/welcome-bonus">welcome bonus</Link> reward-feature page for a broader look at why
         advertised ranges like this one rarely mean a flat payout for everyone.
       </p>
