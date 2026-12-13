@@ -274,23 +274,23 @@ export const blogPosts: BlogPost[] = [
     slug: "jeet-spin-bonus",
 
     image: "/images/blog/jeet-spin-bonus.jpg",
-    title: "Jeet Spin Bonus: No Public Code Confirmed Yet (Checked 14 Nov 2026)",
+    title: "Jeet Spin Bonus: No Public Code Confirmed Yet",
     metaTitle: "Jeet Spin Bonus — Still No Public Code, What's Verified",
     metaDescription:
-      "Six weeks after launch, Jeet Spin still has no publicly confirmed bonus or promo code. Here's exactly what's verified — the Lucky Spin feature, download link, and status.",
+      "More than two months after launch, Jeet Spin still has no publicly confirmed bonus or promo code. Here's exactly what's verified — the Lucky Spin feature, download link, and status.",
     excerpt:
       "Jeet Spin launched 30 Sep 2026. As of our most recent check, no bonus or promo code has been confirmed — here's what's actually verified instead.",
     category: "Rewards & Bonuses",
     targetKeyword: "jeet spin bonus",
     datePublished: "2026-09-29",
-    dateUpdated: "2026-11-14",
+    dateUpdated: "2026-12-13",
     readingTimeMinutes: 5,
     relatedGameSlugs: ["jeet-spin"],
     faqs: [
       {
         question: "What is Jeet Spin's welcome bonus?",
         answer:
-          "Not confirmed, six weeks after launch. No welcome bonus amount has been publicly verified for Jeet Spin — treat any figure you see elsewhere as unconfirmed until it's shown in the app itself.",
+          "Not confirmed, more than two months after launch. No welcome bonus amount has been publicly verified for Jeet Spin — treat any figure you see elsewhere as unconfirmed until it's shown in the app itself.",
       },
       {
         question: "Does Jeet Spin have a promo code?",

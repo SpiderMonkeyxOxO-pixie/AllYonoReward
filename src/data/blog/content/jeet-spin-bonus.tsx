@@ -4,8 +4,8 @@ export default function Content() {
   return (
     <>
       <p>
-        Jeet Spin launched 30 September 2026. As of this check, six weeks later, no bonus amount or promo code has
-        been publicly confirmed &mdash; not a small figure, not a range, nothing. This page previously carried
+        Jeet Spin launched 30 September 2026. As of this check, more than two months later, no bonus amount or
+        promo code has been publicly confirmed &mdash; not a small figure, not a range, nothing. This page previously carried
         pattern-based estimates for what a launch bonus might look like; those have been removed since real data is
         now available: there still isn&rsquo;t any.
       </p>
