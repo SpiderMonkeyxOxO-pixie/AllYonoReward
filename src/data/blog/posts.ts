@@ -3002,4 +3002,43 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "kkk-rummy-countdown",
+
+    image: "/images/blog/kkk-rummy-countdown.jpg",
+    title: "KKK Rummy Countdown: Launch Time and Bonus Status",
+    metaTitle: "KKK Rummy Countdown: Launch 21 Dec, Bonus Not Confirmed",
+    metaDescription:
+      "Countdown to KKK Rummy: live 21 Dec 2026, 8:00 AM IST. Bonus, promo code and reward terms are unpublished. Here are the terms to read when they appear.",
+    excerpt:
+      "Countdown to 21 December 2026, 8:00 AM IST. Until KKK Rummy publishes its welcome bonus, promo code and reward terms, here is what to look for in them.",
+    category: "Guides",
+    targetKeyword: "kkk rummy",
+    datePublished: "2026-12-16",
+    dateUpdated: "2026-12-16",
+    readingTimeMinutes: 3,
+    relatedGameSlugs: ["kkk-rummy"],
+    faqs: [
+      {
+        question: "What time does KKK Rummy go live?",
+        answer:
+          "The countdown on this site runs to 8:00 AM IST on 21 December 2026. If the platform changes the date, this page will be updated.",
+      },
+      {
+        question: "Does KKK Rummy have a sign-up bonus?",
+        answer:
+          "Nothing has been published. No welcome offer, deposit match or cashback rate for KKK Rummy is confirmed as of 16 December 2026.",
+      },
+      {
+        question: "Can I get a KKK Rummy promo code now?",
+        answer:
+          "No. No code has been released, so a code shared before launch day cannot be verified.",
+      },
+      {
+        question: "Where can I download KKK Rummy?",
+        answer:
+          "Neither a download link nor an official site has been named. Skip unofficial APK files that claim to be KKK Rummy before launch.",
+      },
+    ],
+  },
 ];

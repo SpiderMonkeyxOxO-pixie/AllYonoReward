@@ -11,6 +11,12 @@ import type { UpcomingGame } from "@/lib/types";
 // moved to regular listings (see games.ts).
 export const upcomingGames: UpcomingGame[] = [
   {
+    slug: "kkk-rummy",
+    releaseDateISO: "2026-12-21T08:00:00+05:30",
+    releaseWindowLabel: "8:00 AM IST",
+    highlightTags: ["New"],
+  },
+  {
     slug: "spin-dost",
     releaseDateISO: "2026-12-01T08:00:00+05:30",
     releaseWindowLabel: "8:00 AM IST",
