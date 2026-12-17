@@ -9,7 +9,7 @@ import { RelatedGames } from "@/components/ui/RelatedGames";
 import { LastUpdated } from "@/components/ui/LastUpdated";
 import { DisclaimerBox } from "@/components/ui/DisclaimerBox";
 import { BlogCard } from "@/components/ui/BlogCard";
-import { PlatformStatusBadge, ClassificationBadge, PromoStatusBadge } from "@/components/ui/StatusBadge";
+import { PlatformStatusBadge, ClassificationBadge } from "@/components/ui/StatusBadge";
 import { DownloadButton } from "@/components/ui/DownloadButton";
 import { getAllGames, getGameBySlug, getRelatedGames } from "@/lib/data";
 import { getAllRewardFeatures } from "@/lib/data";
@@ -100,7 +100,7 @@ export default async function GamePage({ params }: GamePageProps) {
       <div className="mt-5 flex flex-col gap-2.5 xs:flex-row">
         <DownloadButton url={game.downloadUrl} gameName={game.name} className="w-full xs:w-auto" />
         <Link href={`/promo-codes/${promoSlug}`} className="btn-secondary-light w-full justify-center xs:w-auto">
-          Check Promo-Code Status
+          See Today’s Codes
         </Link>
       </div>
 
@@ -124,7 +124,7 @@ export default async function GamePage({ params }: GamePageProps) {
               rows={[
                 { label: "Game name", value: game.name },
                 { label: "Game category", value: game.category.join(", ") },
-                { label: "Promo-code availability", value: <PromoStatusBadge status={game.promoCode.status} /> },
+                { label: "Promo codes", value: game.platformStatus === "Coming Soon" ? "None yet (not launched)" : <Link href={`/promo-codes/${promoSlug}`} className="underline">Posted daily (morning, afternoon, evening)</Link> },
                 { label: "Reward features", value: game.features.join(", ") },
                 { label: "Last reviewed date", value: formatDate(game.lastReviewed) },
                 { label: "Platform status", value: <PlatformStatusBadge status={game.platformStatus} /> },
@@ -206,11 +206,12 @@ export default async function GamePage({ params }: GamePageProps) {
               Promo-Code Summary
             </h2>
             <p className="mb-4 text-sm text-white/80">
-              Current status: <PromoStatusBadge status={game.promoCode.status} /> — see the full promo-code page for
-              eligibility, redemption steps and terms.
+              {game.platformStatus === "Coming Soon"
+                ? `${game.name} has not launched yet, so no codes have been posted. Its promo-code page will carry daily codes once it is live.`
+                : `${game.name} codes are posted daily in morning, afternoon and evening slots. Today’s codes, eligibility notes and redemption steps are on the promo-code page.`}
             </p>
             <Link href={`/promo-codes/${promoSlug}`} className="btn-primary">
-              Check Promo-Code Status
+              See Today’s Codes
             </Link>
           </section>
 

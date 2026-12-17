@@ -11,11 +11,11 @@ import { PromoStatusBadge } from "@/components/ui/StatusBadge";
 import { DailyCodeCard } from "@/components/ui/DailyCodeCard";
 import { getAllGames, getAllRewardFeatures, getGameByPromoSlug } from "@/lib/data";
 import { buildMetadata, faqPageJsonLd, webPageJsonLd } from "@/lib/seo";
-import { formatDate, promoSlugFor } from "@/lib/utils";
+import { promoSlugFor } from "@/lib/utils";
 import { siteDisclaimer } from "@/lib/site-config";
 import { pickPromoFaqs } from "@/data/promoFaqPool";
 import { pickPromoDescription } from "@/data/promoDescriptionPool";
-import { getDailyCodesForSlug } from "@/lib/dailyCode";
+import { getDailyCodesForSlug, getPromoSheetUpdatedLabel } from "@/lib/dailyCode";
 
 interface PromoCodePageProps {
   params: Promise<{ promoSlug: string }>;
@@ -56,6 +56,16 @@ export default async function PromoCodePage({ params }: PromoCodePageProps) {
   const rewardFeatures = getAllRewardFeatures().filter((r) => game.features.includes(r.key));
   const faqs = pickPromoFaqs(game.name, game.slug);
   const dailyCodes = getDailyCodesForSlug(game.slug);
+  const todaysCodes = (
+    [
+      ["Morning", dailyCodes.am],
+      ["Afternoon", dailyCodes.pm],
+      ["Evening", dailyCodes.eve],
+    ] as const
+  )
+    .filter(([, slot]) => slot.code && slot.status === "Verified")
+    .map(([label, slot]) => [label, slot.code] as const);
+  const sheetUpdated = getPromoSheetUpdatedLabel();
 
   return (
     <div className="container-page py-10">
@@ -99,17 +109,33 @@ export default async function PromoCodePage({ params }: PromoCodePageProps) {
             <h2 id="status-heading" className="mb-3 text-lg font-semibold text-brand-gold-light">
               Current Code Status
             </h2>
-            <div className="flex flex-wrap items-center gap-3">
-              <PromoStatusBadge status={game.promoCode.status} className="!bg-white/10 !text-white !ring-white/30" />
-              <span className="text-sm text-white/70">
-                Last checked: {game.promoCode.lastChecked ? formatDate(game.promoCode.lastChecked) : "Not yet checked"}
-              </span>
-            </div>
-            <p className="mt-4 text-sm text-white/80">
-              {game.promoCode.code
-                ? `Listed code: ${game.promoCode.code}`
-                : "No public promo code is currently listed for this game."}
-            </p>
+            {todaysCodes.length > 0 ? (
+              <>
+                <div className="flex flex-wrap items-center gap-3">
+                  <PromoStatusBadge status="Verified" className="!bg-white/10 !text-white !ring-white/30" />
+                  {sheetUpdated && <span className="text-sm text-white/70">Code sheet updated: {sheetUpdated}</span>}
+                </div>
+                <p className="mt-4 text-sm text-white/80">
+                  Today&rsquo;s {game.name} code{todaysCodes.length > 1 ? "s" : ""}:{" "}
+                  {todaysCodes.map(([label, code], i) => (
+                    <span key={label}>
+                      {i > 0 && ", "}
+                      <strong className="font-semibold text-white">{code}</strong> ({label})
+                    </span>
+                  ))}
+                  . Copy it from the time-slot card below.
+                </p>
+              </>
+            ) : (
+              <>
+                {sheetUpdated && <p className="text-sm text-white/70">Code sheet updated: {sheetUpdated}</p>}
+                <p className="mt-4 text-sm text-white/80">
+                  {game.platformStatus === "Coming Soon"
+                    ? `${game.name} has not launched yet, so no codes have been posted. Daily codes will appear here once it is live.`
+                    : `Today’s ${game.name} code has not been posted yet. Codes are added through the day in morning, afternoon and evening slots, so check back later.`}
+                </p>
+              </>
+            )}
           </section>
 
           {/* Today's daily codes by time slot */}

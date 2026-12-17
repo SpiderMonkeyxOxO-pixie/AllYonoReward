@@ -1,4 +1,4 @@
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync, statSync } from "node:fs";
 import path from "node:path";
 import { emptyGameCodes, type DailyCodeStatus, type GameDailyCodes } from "./dailyCodeTypes";
 
@@ -86,4 +86,23 @@ function normalizeStatus(value: string): DailyCodeStatus {
 export function getDailyCodesForSlug(slug: string, allCodes?: Record<string, GameDailyCodes>): GameDailyCodes {
   const all = allCodes ?? getAllDailyCodes();
   return all[slug] ?? emptyGameCodes();
+}
+
+/** When the promo sheet was last saved, as an IST label (e.g. "17 Dec 2026, 10:42 AM IST"); "" if unknown. */
+export function getPromoSheetUpdatedLabel(): string {
+  try {
+    const mtime = statSync(getPromoFilePath()).mtime;
+    const label = new Intl.DateTimeFormat("en-IN", {
+      timeZone: "Asia/Kolkata",
+      day: "numeric",
+      month: "short",
+      year: "numeric",
+      hour: "numeric",
+      minute: "2-digit",
+      hour12: true,
+    }).format(mtime);
+    return `${label} IST`;
+  } catch {
+    return "";
+  }
 }
