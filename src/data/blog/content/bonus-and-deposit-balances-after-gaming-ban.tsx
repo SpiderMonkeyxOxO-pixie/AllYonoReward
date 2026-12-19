@@ -88,57 +88,34 @@ export default function Content() {
 
       <h2>Where you can raise a complaint</h2>
       <p>None of these routes guarantees a refund. Each one fits a different kind of problem.</p>
-      <table>
-        <thead>
-          <tr>
-            <th>Route</th>
-            <th>What it is for</th>
-            <th>Its limits</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>The platform&rsquo;s grievance process, then the Online Gaming Authority of India</td>
-            <td>
-              Under the 2026 Rules every provider must run a grievance system. If you&rsquo;re unhappy with its answer,
-              you can go to the Authority within 30 days. The Authority aims to decide within a further 30 days, and a
-              second appeal lies with the Appellate Authority (PIB, 30 April 2026).
-            </td>
-            <td>
-              Experts quoted by exchange4media call this route reactive and complaint-driven. Whether the Authority
-              will order refunds depends on how it reads its own powers.
-            </td>
-          </tr>
-          <tr>
-            <td>National Consumer Helpline: 1915 (8 AM to 8 PM), consumerhelpline.gov.in, the NCH app, or WhatsApp +91 8800001915</td>
-            <td>Its website says it forwards a grievance to the company concerned and lets you track the reply.</td>
-            <td>
-              It does not promise an outcome. The IRCCL analysis argues that consumer forums can acknowledge such a
-              claim but cannot make a bank release the money.
-            </td>
-          </tr>
-          <tr>
-            <td>National Cyber Crime Helpline 1930 or cybercrime.gov.in</td>
-            <td>
-              Financial fraud committed online, for example someone asking you to pay a &ldquo;release fee&rdquo; or
-              &ldquo;tax&rdquo; to unlock a stuck balance.
-            </td>
-            <td>It is a fraud-reporting channel, not a refund service for a platform that simply closed.</td>
-          </tr>
-          <tr>
-            <td>Your bank or UPI app</td>
-            <td>
-              A deposit that failed or never reached the platform. Google Pay&rsquo;s help page says money from a failed
-              payment should come back within 5 business days, and you can raise a ticket from the transaction if it
-              doesn&rsquo;t.
-            </td>
-            <td>
-              A deposit that did reach the wallet is a dispute with the platform. The same help page sends problems
-              with a completed order to the merchant.
-            </td>
-          </tr>
-        </tbody>
-      </table>
+      <h3>The platform&rsquo;s grievance process, then the Online Gaming Authority</h3>
+      <p>
+        Under the 2026 Rules every provider must run a grievance system. If you&rsquo;re unhappy with its answer, you can go to the Authority within 30 days. The Authority aims to decide within a further 30 days, and a second appeal lies with the Appellate Authority (PIB, 30 April 2026).
+      </p>
+      <p>
+        <strong>Its limits:</strong> Experts quoted by exchange4media call this route reactive and complaint-driven. Whether the Authority will order refunds depends on how it reads its own powers.
+      </p>
+      <h3>National Consumer Helpline (1915)</h3>
+      <p>
+        Call 1915 (8 AM to 8 PM), visit consumerhelpline.gov.in, or use the NCH app or WhatsApp +91 8800001915. Its website says it forwards a grievance to the company concerned and lets you track the reply.
+      </p>
+      <p>
+        <strong>Its limits:</strong> It does not promise an outcome. The IRCCL analysis argues that consumer forums can acknowledge such a claim but cannot make a bank release the money.
+      </p>
+      <h3>National Cyber Crime Helpline (1930)</h3>
+      <p>
+        Call 1930 or use cybercrime.gov.in. This route is for financial fraud committed online, for example someone asking you to pay a &ldquo;release fee&rdquo; or &ldquo;tax&rdquo; to unlock a stuck balance.
+      </p>
+      <p>
+        <strong>Its limits:</strong> It is a fraud-reporting channel, not a refund service for a platform that simply closed.
+      </p>
+      <h3>Your bank or UPI app</h3>
+      <p>
+        This route is for a deposit that failed or never reached the platform. Google Pay&rsquo;s help page says money from a failed payment should come back within 5 business days, and you can raise a ticket from the transaction if it doesn&rsquo;t.
+      </p>
+      <p>
+        <strong>Its limits:</strong> A deposit that did reach the wallet is a dispute with the platform. The same help page sends problems with a completed order to the merchant.
+      </p>
       <p>
         A demand for money to release a balance is a warning sign in its own right. Our{" "}
         <Link href="/blog/bonus-withdrawal-rules-and-kyc-explained">withdrawal rules guide</Link> covers why a
