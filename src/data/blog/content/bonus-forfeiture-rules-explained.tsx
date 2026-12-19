@@ -36,7 +36,7 @@ export default function Content() {
           <tr><td>Account suspension</td><td>Broader and can extend beyond a single bonus to the whole account</td></tr>
         </tbody>
       </table>
-      <p>Forfeiture sits apart from all of these: it&rsquo;s a retroactive cancellation of something that was already credited and, in some cases, already partly or fully wagered.</p>
+      <p>Forfeiture sits apart from all of these: it&rsquo;s a retroactive cancellation of something that was already credited and, in some cases, already partly or fully wagered. Bonus credit that lapsed because a platform shut its money games is a separate case, covered in <Link href="/blog/bonus-and-deposit-balances-after-gaming-ban">deposits vs bonus balance after the gaming ban</Link>.</p>
 
       <h2>How a forfeiture review typically plays out</h2>
       <ol>

@@ -3041,4 +3041,48 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "bonus-and-deposit-balances-after-gaming-ban",
+
+    image: "/images/blog/bonus-and-deposit-balances-after-gaming-ban.webp",
+    title: "Money Left in a Gaming App After the Ban: Deposits vs Bonus Balance",
+    metaTitle: "Money Stuck After the Ban? Bonus vs Deposit",
+    metaDescription:
+      "What large platforms said about deposits, winnings and bonus credit when money games stopped, where you can complain, and what the law leaves unanswered.",
+    excerpt:
+      "Deposits and winnings were treated one way, bonus credit another. What the sources say about balances left in gaming apps, where to complain, and what is still open.",
+    category: "Safety & Trust",
+    targetKeyword: "money stuck in gaming app after ban",
+    datePublished: "2026-12-19",
+    dateUpdated: "2026-12-19",
+    readingTimeMinutes: 6,
+    relatedGameSlugs: [],
+    faqs: [
+      {
+        question: "Can I get back bonus money left in a gaming app after the ban?",
+        answer:
+          "We found nothing to suggest you can. When large Indian platforms stopped money games in August 2025, Angel One reported that promotional credits such as discount bonuses would not be eligible for refunds. No source we read treats bonus credit as refundable.",
+      },
+      {
+        question: "Are deposits and winnings treated differently from bonus credit?",
+        answer:
+          "Yes, in the announcements we read. Large platforms said deposits and winnings could be withdrawn. One lawyer quoted by exchange4media said users keep their underlying entitlement to both, but no rule sets a date for paying them back.",
+      },
+      {
+        question: "Is there a deadline for platforms to refund my balance?",
+        answer:
+          "No. The October 2025 draft rules included a 180-day refund window, but it was dropped before the final rules took effect on 1 May 2026.",
+      },
+      {
+        question: "Where can I complain about money stuck in a gaming app?",
+        answer:
+          "Start with the platform's own grievance process, then the Online Gaming Authority of India within 30 days if you are not satisfied. The National Consumer Helpline (1915) also forwards complaints to companies. If someone asks for a fee to release the money, report it on 1930 or at cybercrime.gov.in. None of these guarantees a refund.",
+      },
+      {
+        question: "Can AllYonoReward recover my balance?",
+        answer:
+          "No. AllYonoReward is an independent information site. It does not operate any gaming platform, hold player funds or handle disputes.",
+      },
+    ],
+  },
 ];

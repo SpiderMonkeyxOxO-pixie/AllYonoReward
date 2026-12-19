@@ -61,7 +61,7 @@ export default function Content() {
       </ul>
 
       <h2>Pressure around a stuck withdrawal</h2>
-      <p>A withdrawal that&rsquo;s pending, or a KYC request that keeps asking for &ldquo;one more document,&rdquo; can create pressure to deposit again, share extra information, or pay a fee &ldquo;to speed things up.&rdquo; None of those actions are how a legitimate withdrawal or KYC process works. The <Link href="/responsible-gaming">Responsible Gaming</Link> page lists practical steps, and <Link href="/blog/wagering-and-turnover-requirements-explained">Wagering and Turnover Requirements Explained</Link> covers the related mechanic most likely to be the real reason a withdrawal hasn&rsquo;t cleared yet.</p>
+      <p>A withdrawal that&rsquo;s pending, or a KYC request that keeps asking for &ldquo;one more document,&rdquo; can create pressure to deposit again, share extra information, or pay a fee &ldquo;to speed things up.&rdquo; None of those actions are how a legitimate withdrawal or KYC process works. The <Link href="/responsible-gaming">Responsible Gaming</Link> page lists practical steps, and <Link href="/blog/wagering-and-turnover-requirements-explained">Wagering and Turnover Requirements Explained</Link> covers the related mechanic most likely to be the real reason a withdrawal hasn&rsquo;t cleared yet. If the app has stopped money games altogether, see <Link href="/blog/bonus-and-deposit-balances-after-gaming-ban">what happened to deposits and bonus balances after the ban</Link>.</p>
 
       <h2>Claims to treat with caution</h2>
       <table>
