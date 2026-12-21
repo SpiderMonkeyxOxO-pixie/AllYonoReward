@@ -3003,41 +3003,41 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: "kkk-rummy-countdown",
+    slug: "kkk-rummy-is-live",
 
-    image: "/images/blog/kkk-rummy-countdown.jpg",
-    title: "KKK Rummy Countdown: Launch Time and Bonus Status",
-    metaTitle: "KKK Rummy Countdown: Launch 21 Dec, Bonus Not Confirmed",
+    image: "/images/blog/kkk-rummy-is-live.webp",
+    title: "KKK Rummy Has Launched: Download Link and Bonus Status",
+    metaTitle: "KKK Rummy Launched 21 Dec: Download Link, Bonus Status",
     metaDescription:
-      "Countdown to KKK Rummy: live 21 Dec 2026, 8:00 AM IST. Bonus, promo code and reward terms are unpublished. Here are the terms to read when they appear.",
+      "Bonus, promo code, deposit rules: what KKK Rummy has and has not confirmed since its 21 Dec 2026 launch, plus the download link.",
     excerpt:
-      "Countdown to 21 December 2026, 8:00 AM IST. Until KKK Rummy publishes its welcome bonus, promo code and reward terms, here is what to look for in them.",
+      "The KKK Rummy download link went live on 21 December 2026. Bonus, promo code and deposit limits are not confirmed yet. This page sets out what is.",
     category: "Guides",
-    targetKeyword: "kkk rummy",
-    datePublished: "2026-12-16",
-    dateUpdated: "2026-12-16",
+    targetKeyword: "kkk rummy download",
+    datePublished: "2026-12-21",
+    dateUpdated: "2026-12-21",
     readingTimeMinutes: 3,
     relatedGameSlugs: ["kkk-rummy"],
     faqs: [
       {
-        question: "What time does KKK Rummy go live?",
+        question: "Can I download KKK Rummy now?",
         answer:
-          "The countdown on this site runs to 8:00 AM IST on 21 December 2026. If the platform changes the date, this page will be updated.",
+          "Yes. The download link was added on 21 December 2026, after the 8:00 AM IST launch, and is on this page and the KKK Rummy listing. AllYonoReward is an independent directory, not the app's operator.",
       },
       {
-        question: "Does KKK Rummy have a sign-up bonus?",
+        question: "Does KKK Rummy give a welcome bonus?",
         answer:
-          "Nothing has been published. No welcome offer, deposit match or cashback rate for KKK Rummy is confirmed as of 16 December 2026.",
+          "Not confirmed. If the app shows a sign-up offer, that figure comes from the platform and has not been checked by this site.",
       },
       {
-        question: "Can I get a KKK Rummy promo code now?",
+        question: "Is there a working KKK Rummy promo code?",
         answer:
-          "No. No code has been released, so a code shared before launch day cannot be verified.",
+          "No verified code is listed. The KKK Rummy promo-code page shows a code only once one has been posted and checked.",
       },
       {
-        question: "Where can I download KKK Rummy?",
+        question: "What games does KKK Rummy have?",
         answer:
-          "Neither a download link nor an official site has been named. Skip unofficial APK files that claim to be KKK Rummy before launch.",
+          "No game list has been published. Because its icon shows slot reels, do not assume card games are all it offers.",
       },
     ],
   },

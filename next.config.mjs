@@ -53,6 +53,14 @@ const nextConfig = {
         destination: "/blog/spin-dost-is-live",
         permanent: true,
       },
+      {
+        // KKK Rummy go-live (21 Dec 2026): the 16 Dec countdown post is
+        // replaced by the launch post at a new slug; keep the old URL's
+        // history instead of letting it 404.
+        source: "/blog/kkk-rummy-countdown",
+        destination: "/blog/kkk-rummy-is-live",
+        permanent: true,
+      },
     ];
   },
 };

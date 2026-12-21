@@ -71,7 +71,7 @@ import DailyLoginBonusAndStreaksExplained from "./daily-login-bonus-and-streaks-
 import TournamentEntryFeesVsPrizePoolExplained from "./tournament-entry-fees-vs-prize-pool-explained";
 import RushGalaCountdown from "./rush-gala-countdown";
 import SpinDostIsLive from "./spin-dost-is-live";
-import KkkRummyCountdown from "./kkk-rummy-countdown";
+import KkkRummyIsLive from "./kkk-rummy-is-live";
 import BonusAndDepositBalancesAfterGamingBan from "./bonus-and-deposit-balances-after-gaming-ban";
 import BonusWithdrawalRulesAndKycExplained from "./bonus-withdrawal-rules-and-kyc-explained";
 import BonusForfeitureRulesExplained from "./bonus-forfeiture-rules-explained";
@@ -168,6 +168,6 @@ export const BLOG_CONTENT: Record<string, ComponentType> = {
   "jaiho-slot-welcome-bonus-explained": JaihoSlotWelcomeBonusExplained,
   "jaiho-spin-welcome-bonus-explained": JaihoSpinWelcomeBonusExplained,
   "yono-slots-bonus-what-we-know": YonoSlotsBonusWhatWeKnow,
-  "kkk-rummy-countdown": KkkRummyCountdown,
+  "kkk-rummy-is-live": KkkRummyIsLive,
   "bonus-and-deposit-balances-after-gaming-ban": BonusAndDepositBalancesAfterGamingBan,
 };
