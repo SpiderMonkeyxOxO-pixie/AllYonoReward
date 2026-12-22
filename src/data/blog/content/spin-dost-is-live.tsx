@@ -11,7 +11,7 @@ export default function Content() {
       <h2>Where to download Spin Dost</h2>
       <p>
         The live download link is{" "}
-        <a href="https://spindostagenthub.me/?code=HVSPA1H57CQ&t=1796093073" target="_blank" rel="noopener noreferrer nofollow">
+        <a href="/go/spindost" target="_blank" rel="noopener noreferrer nofollow">
           available here
         </a>
         . This is an independent listing, not the official Spin Dost website — always confirm you're comfortable

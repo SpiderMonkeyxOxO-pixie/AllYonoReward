@@ -14,7 +14,9 @@ export default function Content() {
       <p>
         Jeet Spin&rsquo;s one listed feature is Lucky Spin. It&rsquo;s filed under the Spin category and classified
         &ldquo;Online Money Game&rdquo; in our directory.{" "}
-        <Link href="https://www.jeetspin12.com/?code=SYHPBD5M972&t=1790735445">Download routes to jeetspin12.com</Link>{" "}
+        <a href="/go/jeet-spin" target="_blank" rel="nofollow sponsored noopener noreferrer">
+          Download Jeet Spin
+        </a>{" "}
         &mdash; Jeet Spin&rsquo;s own site, not hosted here.
       </p>
 

@@ -76,11 +76,11 @@ export default function Content() {
       <p>
         Download Maha Games directly from the operator's own link:{" "}
         <a
-          href="https://yono-mahagames.com/?code=J245RQFLS2L&t=1782367067"
+          href="/go/maha-games"
           rel="nofollow noopener"
           target="_blank"
         >
-          yono-mahagames.com
+          Download Maha Games
         </a>
         . See our <Link href="/games/maha-games">Maha Games game page</Link> for current promo-code status.
       </p>

@@ -13,7 +13,7 @@ export default function Content() {
       <h2>When does 123 Rummy launch?</h2>
       <p>
         123 Rummy launched on 16 November 2026 at 8:00 AM IST. Download it directly from the operator's own link:{" "}
-        <a href="https://www.123rummy2.com/?code=HT9PS5WTMED&t=1794797556" rel="nofollow noopener" target="_blank">
+        <a href="/go/123-rummy" rel="nofollow noopener" target="_blank">
           123rummy2.com
         </a>
         . See our <Link href="/games/123-rummy">123 Rummy game page</Link> for current status.

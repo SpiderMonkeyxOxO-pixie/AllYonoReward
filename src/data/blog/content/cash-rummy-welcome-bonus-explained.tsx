@@ -37,7 +37,7 @@ export default function Content() {
       <h2>Download</h2>
       <p>
         Cash Rummy is live. Download it directly from the operator's own link:{" "}
-        <a href="https://www.cashrummy99.com/?code=RS9XV2AA&t=1793849345" rel="nofollow noopener" target="_blank">
+        <a href="/go/cash-rummy" rel="nofollow noopener" target="_blank">
           cashrummy99.com
         </a>
         . See our <Link href="/games/cash-rummy">Cash Rummy game page</Link> for current status.

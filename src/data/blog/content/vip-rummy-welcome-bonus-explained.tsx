@@ -22,7 +22,7 @@ export default function Content() {
       <h2>What&apos;s Actually Confirmed About VIP Rummy</h2>
       <p>
         The app launched on 20 October 2026, around 8:00 AM IST, and is downloadable directly from{" "}
-        <a href="https://viprummy6.com/?code=XSDWNSC153Q&t=1792476153" rel="nofollow noopener" target="_blank">
+        <a href="/go/vip-rummy" rel="nofollow noopener" target="_blank">
           viprummy6.com
         </a>
         . That part is solid. Beyond &ldquo;it exists and you can download it,&rdquo; the confirmed list hasn&apos;t
@@ -119,7 +119,7 @@ export default function Content() {
       <h2>Download</h2>
       <p>
         VIP Rummy is available directly from{" "}
-        <a href="https://viprummy6.com/?code=XSDWNSC153Q&t=1792476153" rel="nofollow noopener" target="_blank">
+        <a href="/go/vip-rummy" rel="nofollow noopener" target="_blank">
           viprummy6.com
         </a>
         . See the <Link href="/games/vip-rummy">VIP Rummy game page</Link> for current promo-code status, and the

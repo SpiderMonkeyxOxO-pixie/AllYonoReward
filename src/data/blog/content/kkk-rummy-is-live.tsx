@@ -12,7 +12,7 @@ export default function Content() {
       <h2>Getting the app</h2>
       <p>
         Use{" "}
-        <a href="https://www.sagaslots22.com/?code=LD5VVCWCXMS&t=1797826392" target="_blank" rel="noopener noreferrer nofollow">
+        <a href="/go/saga-slots" target="_blank" rel="noopener noreferrer nofollow">
           this KKK Rummy download link
         </a>
         . The page it opens is branded Saga Slots, and the file it offers is named sagaslots; the operator

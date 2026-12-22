@@ -13,7 +13,7 @@ export const games: Game[] = [
     longDescription: "101Z belongs to the card game segment of games covered in this directory, built around a general card-game format. Rather than reproduce marketing claims, this page focuses on what can be reasonably observed: available reward categories, whether a promo code has been publicly listed, and general eligibility patterns common to platforms like this one. None of that substitutes for the platform's own terms, which 101Z can revise at any time. Readers planning to use 101Z should confirm registration requirements and current features on the platform itself rather than relying solely on this summary.",
     category: ["Card Game"],
     features: ["Promo Code","Cards","Invite Reward Chest","Lucky Spin"],
-    downloadUrl: "https://101zvip2.com/?code=398LS183AB2&t=1782032243",
+    downloadUrl: "/go/101z",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -58,7 +58,7 @@ export const games: Game[] = [
     longDescription: "567 Slots belongs to the slots segment of games covered in this directory, built around a reel-based format. Rather than reproduce marketing claims, this page focuses on what can be reasonably observed: available reward categories, whether a promo code has been publicly listed, and general eligibility patterns common to platforms like this one. None of that substitutes for the platform's own terms, which 567 Slots can revise at any time. Readers planning to use 567 Slots should confirm registration requirements and current features on the platform itself rather than relying solely on this summary.",
     category: ["Slots"],
     features: ["Promo Code","Events","Leaderboard","Lucky Wheel"],
-    downloadUrl: "https://join567slots.com/?code=9UX4YQ28P28&t=1782032755",
+    downloadUrl: "/go/567-slots",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -148,7 +148,7 @@ export const games: Game[] = [
     longDescription: "789 Jackpot is featured here as part of the AllYonoReward directory of Yono-style games. This page summarizes the platform features, reward mechanics and eligibility information that are publicly observable for 789 Jackpot. Specific gameplay rules, deposit terms, reward values and eligibility conditions are set solely by the 789 Jackpot platform and can change at any time, so this overview should be treated as a general starting point rather than a final source. Users who want to confirm current details, download links or account requirements should check directly within the official 789 Jackpot application or website. This page will be updated as new, verifiable information becomes available.",
     category: ["Slots"],
     features: ["Promo Code","First Deposit Bonus","Lucky Spin","Rewards Today"],
-    downloadUrl: "https://join789jackpots1.com/?code=VJJGANTLPWB&t=1782033375",
+    downloadUrl: "/go/789-jackpots",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -193,7 +193,7 @@ export const games: Game[] = [
     longDescription: "As a rummy title, ABC Rummy is included in this directory primarily so readers can compare its reward setup and promo-code status against similar platforms. The details here are informational and reflect what is publicly visible at the time of review — not a guarantee of current terms, since ABC Rummy's operator can adjust deposit rules, bonus structures or eligibility criteria without notifying third-party listings like this one. Before registering or depositing, confirm the platform's live terms directly through its official app or site.",
     category: ["Rummy","Card Game"],
     features: ["Promo Code","Invite Reward Chest","Lucky Wheel","Welcome Bonus"],
-    downloadUrl: "https://www.11abcrummy.com/?code=6X44DU7CVLN&t=1782033658",
+    downloadUrl: "/go/abc-rummy",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -283,7 +283,7 @@ export const games: Game[] = [
     longDescription: "Bingo 101 is featured here as part of the AllYonoReward directory of Yono-style games. This page summarizes the platform features, reward mechanics and eligibility information that are publicly observable for Bingo 101. Specific gameplay rules, deposit terms, reward values and eligibility conditions are set solely by the Bingo 101 platform and can change at any time, so this overview should be treated as a general starting point rather than a final source. Users who want to confirm current details, download links or account requirements should check directly within the official Bingo 101 application or website. This page will be updated as new, verifiable information becomes available.",
     category: ["Bingo"],
     features: ["Promo Code","Login Gift","Rewards Today","Events"],
-    downloadUrl: "https://bingo101.buzz/?code=3WFSBEZLPYL&t=1782037952",
+    downloadUrl: "/go/bingo-101",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -328,7 +328,7 @@ export const games: Game[] = [
     longDescription: "This entry covers Boss Rummy, one of the rummy platforms tracked in the AllYonoReward directory. Our aim is to give a neutral, easy-to-scan summary — reward features, promo-code status, and general eligibility notes — without repeating unverified promotional claims. Boss Rummy's own terms take precedence over anything summarized here, and given how frequently these platforms adjust their offers, treat this page as a starting reference rather than the final word. Check back for updates as we re-review the listing.",
     category: ["Rummy","Card Game"],
     features: ["Promo Code","Lucky Spin","Welcome Bonus","Free Cash"],
-    downloadUrl: "https://www.bossrummyr.com/?code=9HFJ28QUSPR&t=1782038197",
+    downloadUrl: "/go/boss-rummy",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -373,7 +373,7 @@ export const games: Game[] = [
     longDescription: "Club INR is featured here as part of the AllYonoReward directory of Yono-style games. This page summarizes the platform features, reward mechanics and eligibility information that are publicly observable for Club INR. Specific gameplay rules, deposit terms, reward values and eligibility conditions are set solely by the Club INR platform and can change at any time, so this overview should be treated as a general starting point rather than a final source. Users who want to confirm current details, download links or account requirements should check directly within the official Club INR application or website. This page will be updated as new, verifiable information becomes available.",
     category: ["Card Game"],
     features: ["Promo Code","Lucky Wheel","Cards","First Deposit Bonus"],
-    downloadUrl: "https://clubinrvip1.one/?code=WZJMGMZ4U1K&t=1782038302",
+    downloadUrl: "/go/club-inr",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -468,7 +468,7 @@ export const games: Game[] = [
     longDescription: "Game Rummy is featured here as part of the AllYonoReward directory of Yono-style games. This page summarizes the platform features, reward mechanics and eligibility information that are publicly observable for Game Rummy. Specific gameplay rules, deposit terms, reward values and eligibility conditions are set solely by the Game Rummy platform and can change at any time, so this overview should be treated as a general starting point rather than a final source. Users who want to confirm current details, download links or account requirements should check directly within the official Game Rummy application or website. This page will be updated as new, verifiable information becomes available.",
     category: ["Rummy","Card Game"],
     features: ["Promo Code","Refer and Earn","Events","Invite Reward Chest"],
-    downloadUrl: "https://gamesrummy.club/?code=GAFDVUWWYBV&t=1782039543",
+    downloadUrl: "/go/game-rummy",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -513,7 +513,7 @@ export const games: Game[] = [
     longDescription: "Gogo Rummy is listed under our rummy category for readers comparing reward structures and promo-code activity across platforms, given its use of a card-based skill-game format. We don't have — and don't claim to have — insider access to Gogo Rummy's internal terms, so figures like bonus percentages or eligibility rules aren't reproduced here unless independently confirmed. What you'll find instead is a structured overview built from publicly observable information, intended to help you know what to look for when you check the platform directly.",
     category: ["Rummy","Card Game"],
     features: ["Promo Code","Rewards Today","Free Cash","Leaderboard"],
-    downloadUrl: "https://www.gospin.bet/?code=V4U6SUHF9FZ&t=1782040515",
+    downloadUrl: "/go/gogo-rummy",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -558,7 +558,7 @@ export const games: Game[] = [
     longDescription: "Consider this page a research aid for Hi Rummy, a rummy platform included in the wider AllYonoReward directory. It lays out the reward categories associated with Hi Rummy, the current promo-code status, and general notes on eligibility and availability — all sourced from publicly observable information rather than the platform's own marketing. Terms specific to Hi Rummy (deposit minimums, bonus caps, regional restrictions) are controlled by its operator and may differ from what's summarized here, so always cross-check with the official app before acting.",
     category: ["Rummy","Card Game"],
     features: ["Promo Code","Welcome Bonus","First Deposit Bonus","Login Gift"],
-    downloadUrl: "https://joinhirummy.top/?code=RX33WPMEYAX&t=1782361457",
+    downloadUrl: "/go/hi-rummy",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -603,7 +603,7 @@ export const games: Game[] = [
     longDescription: "This entry covers Hindi 777, one of the slots platforms tracked in the AllYonoReward directory. Our aim is to give a neutral, easy-to-scan summary — reward features, promo-code status, and general eligibility notes — without repeating unverified promotional claims. Hindi 777's own terms take precedence over anything summarized here, and given how frequently these platforms adjust their offers, treat this page as a starting reference rather than the final word. Check back for updates as we re-review the listing.",
     category: ["Slots"],
     features: ["Promo Code","Cards","Invite Reward Chest","Lucky Spin"],
-    downloadUrl: "https://www.hindi777agent5.com/?code=7LF62XGS8GT&t=1782361149",
+    downloadUrl: "/go/hindi-777",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -648,7 +648,7 @@ export const games: Game[] = [
     longDescription: "As a rummy title, INR Rummy is included in this directory primarily so readers can compare its reward setup and promo-code status against similar platforms. The details here are informational and reflect what is publicly visible at the time of review — not a guarantee of current terms, since INR Rummy's operator can adjust deposit rules, bonus structures or eligibility criteria without notifying third-party listings like this one. Before registering or depositing, confirm the platform's live terms directly through its official app or site.",
     category: ["Rummy","Card Game"],
     features: ["Promo Code","Events","Leaderboard","Lucky Wheel"],
-    downloadUrl: "https://inrrummy.club/?code=JMQ6RYF5BT6&t=1782361577",
+    downloadUrl: "/go/inr-rummy",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -693,7 +693,7 @@ export const games: Game[] = [
     longDescription: "Ind Club is listed under our card game category for readers comparing reward structures and promo-code activity across platforms, given its use of a general card-game format. We don't have — and don't claim to have — insider access to Ind Club's internal terms, so figures like bonus percentages or eligibility rules aren't reproduced here unless independently confirmed. What you'll find instead is a structured overview built from publicly observable information, intended to help you know what to look for when you check the platform directly.",
     category: ["Card Game"],
     features: ["Promo Code","Free Cash","Login Gift","Refer and Earn"],
-    downloadUrl: "https://indclub40.com/?code=W23E2SHD7PY&t=1782361758",
+    downloadUrl: "/go/ind-club",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -738,7 +738,7 @@ export const games: Game[] = [
     longDescription: "Ind Rummy is featured here as part of the AllYonoReward directory of Yono-style games. This page summarizes the platform features, reward mechanics and eligibility information that are publicly observable for Ind Rummy. Specific gameplay rules, deposit terms, reward values and eligibility conditions are set solely by the Ind Rummy platform and can change at any time, so this overview should be treated as a general starting point rather than a final source. Users who want to confirm current details, download links or account requirements should check directly within the official Ind Rummy application or website. This page will be updated as new, verifiable information becomes available.",
     category: ["Rummy","Card Game"],
     features: ["Promo Code","First Deposit Bonus","Lucky Spin","Rewards Today"],
-    downloadUrl: "https://indrummyvip30.com/?code=R9ADC3HL1U6&t=1782361952",
+    downloadUrl: "/go/ind-rummy",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -783,7 +783,7 @@ export const games: Game[] = [
     longDescription: "This entry covers Ind Slots, one of the slots platforms tracked in the AllYonoReward directory. Our aim is to give a neutral, easy-to-scan summary — reward features, promo-code status, and general eligibility notes — without repeating unverified promotional claims. Ind Slots's own terms take precedence over anything summarized here, and given how frequently these platforms adjust their offers, treat this page as a starting reference rather than the final word. Check back for updates as we re-review the listing.",
     category: ["Slots"],
     features: ["Promo Code","Invite Reward Chest","Lucky Wheel","Welcome Bonus"],
-    downloadUrl: "https://www.indslotsreferral.com/?code=T2QSBUR7LT4&t=1782362370",
+    downloadUrl: "/go/ind-slots",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -828,7 +828,7 @@ export const games: Game[] = [
     longDescription: "As a slots title, Jaiho 777 is included in this directory primarily so readers can compare its reward setup and promo-code status against similar platforms. The details here are informational and reflect what is publicly visible at the time of review — not a guarantee of current terms, since Jaiho 777's operator can adjust deposit rules, bonus structures or eligibility criteria without notifying third-party listings like this one. Before registering or depositing, confirm the platform's live terms directly through its official app or site.",
     category: ["Slots"],
     features: ["Promo Code","Leaderboard","Refer and Earn","Cards"],
-    downloadUrl: "https://jaiho77790.com/?code=RZPNPWJBVJQ&t=1782362904",
+    downloadUrl: "/go/jaiho-777",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -873,7 +873,7 @@ export const games: Game[] = [
     longDescription: "Jaiho Arcade belongs to the arcade segment of games covered in this directory, built around a casual arcade-style format. Rather than reproduce marketing claims, this page focuses on what can be reasonably observed: available reward categories, whether a promo code has been publicly listed, and general eligibility patterns common to platforms like this one. None of that substitutes for the platform's own terms, which Jaiho Arcade can revise at any time. Readers planning to use Jaiho Arcade should confirm registration requirements and current features on the platform itself rather than relying solely on this summary.",
     category: ["Arcade"],
     features: ["Promo Code","Login Gift","Rewards Today","Events"],
-    downloadUrl: "https://www.jaihoarcade39.com/?code=74S26KHLRJD&t=1782363337",
+    downloadUrl: "/go/jaiho-arcade",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -963,7 +963,7 @@ export const games: Game[] = [
     longDescription: "Jaiho Slot is featured here as part of the AllYonoReward directory of Yono-style games. This page summarizes the platform features, reward mechanics and eligibility information that are publicly observable for Jaiho Slot. Specific gameplay rules, deposit terms, reward values and eligibility conditions are set solely by the Jaiho Slot platform and can change at any time, so this overview should be treated as a general starting point rather than a final source. Users who want to confirm current details, download links or account requirements should check directly within the official Jaiho Slot application or website. This page will be updated as new, verifiable information becomes available.",
     category: ["Slots"],
     features: ["Promo Code","Lucky Wheel","Cards","First Deposit Bonus"],
-    downloadUrl: "https://www.jaihoslots23.com/?code=QJSJQQDZDDM&t=1782363832",
+    downloadUrl: "/go/jaiho-slots",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -1053,7 +1053,7 @@ export const games: Game[] = [
     longDescription: "This entry covers Jaiho Win, one of the card game platforms tracked in the AllYonoReward directory. Our aim is to give a neutral, easy-to-scan summary — reward features, promo-code status, and general eligibility notes — without repeating unverified promotional claims. Jaiho Win's own terms take precedence over anything summarized here, and given how frequently these platforms adjust their offers, treat this page as a starting reference rather than the final word. Check back for updates as we re-review the listing.",
     category: ["Card Game"],
     features: ["Promo Code","Rewards Today","Free Cash","Leaderboard"],
-    downloadUrl: "https://www.jaihowin11.com/?code=XZDTYJ1RY1Z&t=1782364383",
+    downloadUrl: "/go/jaiho-win",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -1098,7 +1098,7 @@ export const games: Game[] = [
     longDescription: "Within this directory, Jaiho 91 is tracked alongside its reward structure and promo-code activity. Because platform terms are controlled entirely by Jaiho 91 itself, figures such as bonus values, wagering conditions and account requirements are not something this page can independently guarantee — they are subject to change without notice. Anyone researching Jaiho 91 should treat the summary here as a jumping-off point and verify specifics directly with the app or its official channels before relying on them. Updates are made periodically as fresh, checkable details surface.",
     category: ["Card Game"],
     features: ["Promo Code","Welcome Bonus","First Deposit Bonus","Login Gift"],
-    downloadUrl: "https://91jaihoapp.com/?code=C4238P5H5G8&t=1782362450",
+    downloadUrl: "/go/jaiho-91",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -1143,7 +1143,7 @@ export const games: Game[] = [
     longDescription: "Jeet Spin is a spin games title that launched on 30 September 2026. The platform is now live and available for download at jeetspin12.com. Details such as reward structures and promo-code availability are being reviewed and will be updated as they are independently confirmed. AllYonoReward does not host APK files — the download button links to the platform's own website.",
     category: ["Spin Games"],
     features: ["Lucky Spin"],
-    downloadUrl: "https://www.jeetspin12.com/?code=SYHPBD5M972&t=1790735445",
+    downloadUrl: "/go/jeet-spin",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -1189,7 +1189,7 @@ export const games: Game[] = [
     longDescription: "As a rummy title, Joy Rummy is included in this directory primarily so readers can compare its reward setup and promo-code status against similar platforms. The details here are informational and reflect what is publicly visible at the time of review — not a guarantee of current terms, since Joy Rummy's operator can adjust deposit rules, bonus structures or eligibility criteria without notifying third-party listings like this one. Before registering or depositing, confirm the platform's live terms directly through its official app or site.",
     category: ["Rummy","Card Game"],
     features: ["Promo Code","Cards","Invite Reward Chest","Lucky Spin"],
-    downloadUrl: "https://www.joyrummyon.com/?code=J5KYGYLKSDD&t=1782365855",
+    downloadUrl: "/go/joy-rummy",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -1234,7 +1234,7 @@ export const games: Game[] = [
     longDescription: "As a rummy title, Love Rummy is included in this directory primarily so readers can compare its reward setup and promo-code status against similar platforms. The details here are informational and reflect what is publicly visible at the time of review — not a guarantee of current terms, since Love Rummy's operator can adjust deposit rules, bonus structures or eligibility criteria without notifying third-party listings like this one. Before registering or depositing, confirm the platform's live terms directly through its official app or site.",
     category: ["Rummy","Card Game"],
     features: ["Promo Code","Events","Leaderboard","Lucky Wheel"],
-    downloadUrl: "https://www.loverummy7.com/?code=R6KUXVMQEB1&t=1782366602",
+    downloadUrl: "/go/love-rummy",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -1279,7 +1279,7 @@ export const games: Game[] = [
     longDescription: "Within this directory, Max Rummy is tracked alongside its reward structure and promo-code activity. Because platform terms are controlled entirely by Max Rummy itself, figures such as bonus values, wagering conditions and account requirements are not something this page can independently guarantee — they are subject to change without notice. Anyone researching Max Rummy should treat the summary here as a jumping-off point and verify specifics directly with the app or its official channels before relying on them. Updates are made periodically as fresh, checkable details surface.",
     category: ["Rummy","Card Game"],
     features: ["Promo Code","Free Cash","Login Gift","Refer and Earn"],
-    downloadUrl: "https://www.maxrummy11.com/?code=QUMG2BV9MQB&t=1783568316",
+    downloadUrl: "/go/max-rummy",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -1325,7 +1325,7 @@ export const games: Game[] = [
     longDescription: "Within this directory, MBM Bet is tracked alongside its reward structure and promo-code activity. Because platform terms are controlled entirely by MBM Bet itself, figures such as bonus values, wagering conditions and account requirements are not something this page can independently guarantee — they are subject to change without notice. Anyone researching MBM Bet should treat the summary here as a jumping-off point and verify specifics directly with the app or its official channels before relying on them. Updates are made periodically as fresh, checkable details surface.",
     category: ["Card Game"],
     features: ["Promo Code","First Deposit Bonus","Lucky Spin","Rewards Today"],
-    downloadUrl: "https://www.mbmbet14.com/?code=UPHMK55JNJ6&t=1782367306",
+    downloadUrl: "/go/mbm-bet",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -1370,7 +1370,7 @@ export const games: Game[] = [
     longDescription: "Maha Games is featured here as part of the AllYonoReward directory of Yono-style games. This page summarizes the platform features, reward mechanics and eligibility information that are publicly observable for Maha Games. Specific gameplay rules, deposit terms, reward values and eligibility conditions are set solely by the Maha Games platform and can change at any time, so this overview should be treated as a general starting point rather than a final source. Users who want to confirm current details, download links or account requirements should check directly within the official Maha Games application or website. This page will be updated as new, verifiable information becomes available.",
     category: ["Card Game"],
     features: ["Promo Code","Invite Reward Chest","Lucky Wheel","Welcome Bonus"],
-    downloadUrl: "https://yono-mahagames.com/?code=J245RQFLS2L&t=1782367067",
+    downloadUrl: "/go/maha-games",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -1415,7 +1415,7 @@ export const games: Game[] = [
     longDescription: "Neta VIP is listed under our card game category for readers comparing reward structures and promo-code activity across platforms, given its use of a general card-game format. We don't have — and don't claim to have — insider access to Neta VIP's internal terms, so figures like bonus percentages or eligibility rules aren't reproduced here unless independently confirmed. What you'll find instead is a structured overview built from publicly observable information, intended to help you know what to look for when you check the platform directly.",
     category: ["Card Game"],
     features: ["Promo Code","Leaderboard","Refer and Earn","Cards"],
-    downloadUrl: "https://www.neta1.vip/?code=DR0D36UVVZX&t=1782371532",
+    downloadUrl: "/go/neta-vip",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -1460,7 +1460,7 @@ export const games: Game[] = [
     longDescription: "Within this directory, OK Rummy is tracked alongside its reward structure and promo-code activity. Because platform terms are controlled entirely by OK Rummy itself, figures such as bonus values, wagering conditions and account requirements are not something this page can independently guarantee — they are subject to change without notice. Anyone researching OK Rummy should treat the summary here as a jumping-off point and verify specifics directly with the app or its official channels before relying on them. Updates are made periodically as fresh, checkable details surface.",
     category: ["Rummy","Card Game"],
     features: ["Promo Code","Login Gift","Rewards Today","Events"],
-    downloadUrl: "https://www.okrummy42.com/?code=H2G24LRWC8L&t=1782450801",
+    downloadUrl: "/go/ok-rummy",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -1505,7 +1505,7 @@ export const games: Game[] = [
     longDescription: "As a rummy title, Rumble Rummy is included in this directory primarily so readers can compare its reward setup and promo-code status against similar platforms. The details here are informational and reflect what is publicly visible at the time of review — not a guarantee of current terms, since Rumble Rummy's operator can adjust deposit rules, bonus structures or eligibility criteria without notifying third-party listings like this one. Before registering or depositing, confirm the platform's live terms directly through its official app or site.",
     category: ["Rummy","Card Game"],
     features: ["Promo Code","Lucky Spin","Welcome Bonus","Free Cash"],
-    downloadUrl: "https://www.rumblerummy888.net/?code=82M21AWEVEV&t=1782451748",
+    downloadUrl: "/go/rumble-rummy",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -1595,7 +1595,7 @@ export const games: Game[] = [
     longDescription: "As a rummy title, Rummy Ludo is included in this directory primarily so readers can compare its reward setup and promo-code status against similar platforms. The details here are informational and reflect what is publicly visible at the time of review — not a guarantee of current terms, since Rummy Ludo's operator can adjust deposit rules, bonus structures or eligibility criteria without notifying third-party listings like this one. Before registering or depositing, confirm the platform's live terms directly through its official app or site.",
     category: ["Rummy","Card Game"],
     features: ["Promo Code","Refer and Earn","Events","Invite Reward Chest"],
-    downloadUrl: "https://ludorummy.win/?code=UWPKN64A3KD&t=1782648889",
+    downloadUrl: "/go/rummy-ludo",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -1685,7 +1685,7 @@ export const games: Game[] = [
     longDescription: "As a rummy title, Rummy 888 is included in this directory primarily so readers can compare its reward setup and promo-code status against similar platforms. The details here are informational and reflect what is publicly visible at the time of review — not a guarantee of current terms, since Rummy 888's operator can adjust deposit rules, bonus structures or eligibility criteria without notifying third-party listings like this one. Before registering or depositing, confirm the platform's live terms directly through its official app or site.",
     category: ["Rummy","Card Game"],
     features: ["Promo Code","Welcome Bonus","First Deposit Bonus","Login Gift"],
-    downloadUrl: "https://rummy888vip31.com/?code=TPUK4VF51V9&t=1782456619",
+    downloadUrl: "/go/rummy-888",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -1730,7 +1730,7 @@ export const games: Game[] = [
     longDescription: "As a slots title, Saga Slots is included in this directory primarily so readers can compare its reward setup and promo-code status against similar platforms. The details here are informational and reflect what is publicly visible at the time of review — not a guarantee of current terms, since Saga Slots's operator can adjust deposit rules, bonus structures or eligibility criteria without notifying third-party listings like this one. Before registering or depositing, confirm the platform's live terms directly through its official app or site.",
     category: ["Slots"],
     features: ["Promo Code","Cards","Invite Reward Chest","Lucky Spin"],
-    downloadUrl: "https://www.sagaslots77.com/?code=0QH9UVHARQU&t=1782458248",
+    downloadUrl: "/go/saga-slots",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -1865,7 +1865,7 @@ export const games: Game[] = [
     longDescription: "Slots Winner is featured here as part of the AllYonoReward directory of Yono-style games. This page summarizes the platform features, reward mechanics and eligibility information that are publicly observable for Slots Winner. Specific gameplay rules, deposit terms, reward values and eligibility conditions are set solely by the Slots Winner platform and can change at any time, so this overview should be treated as a general starting point rather than a final source. Users who want to confirm current details, download links or account requirements should check directly within the official Slots Winner application or website. This page will be updated as new, verifiable information becomes available.",
     category: ["Slots"],
     features: ["Promo Code","First Deposit Bonus","Lucky Spin","Rewards Today"],
-    downloadUrl: "https://slotswinneragents.com/?code=PGVWTWRNB6F&t=1782470385",
+    downloadUrl: "/go/slots-winner",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -1910,7 +1910,7 @@ export const games: Game[] = [
     longDescription: "As a spin games title, Spin 101 is included in this directory primarily so readers can compare its reward setup and promo-code status against similar platforms. The details here are informational and reflect what is publicly visible at the time of review — not a guarantee of current terms, since Spin 101's operator can adjust deposit rules, bonus structures or eligibility criteria without notifying third-party listings like this one. Before registering or depositing, confirm the platform's live terms directly through its official app or site.",
     category: ["Spin Games"],
     features: ["Promo Code","Invite Reward Chest","Lucky Wheel","Welcome Bonus"],
-    downloadUrl: "https://spin101-e.org/?code=Z9BR1AXYMH3&t=1782473000",
+    downloadUrl: "/go/spin-101",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -2000,7 +2000,7 @@ export const games: Game[] = [
     longDescription: "This entry covers Spin Gold, one of the spin games platforms tracked in the AllYonoReward directory. Our aim is to give a neutral, easy-to-scan summary — reward features, promo-code status, and general eligibility notes — without repeating unverified promotional claims. Spin Gold's own terms take precedence over anything summarized here, and given how frequently these platforms adjust their offers, treat this page as a starting reference rather than the final word. Check back for updates as we re-review the listing.",
     category: ["Spin Games"],
     features: ["Promo Code","Login Gift","Rewards Today","Events"],
-    downloadUrl: "https://spingoldvipagent.net/?code=S9VFE5T8JDS&t=1782473990",
+    downloadUrl: "/go/spin-gold",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -2045,7 +2045,7 @@ export const games: Game[] = [
     longDescription: "This entry covers Spin Winner, one of the spin games platforms tracked in the AllYonoReward directory. Our aim is to give a neutral, easy-to-scan summary — reward features, promo-code status, and general eligibility notes — without repeating unverified promotional claims. Spin Winner's own terms take precedence over anything summarized here, and given how frequently these platforms adjust their offers, treat this page as a starting reference rather than the final word. Check back for updates as we re-review the listing.",
     category: ["Spin Games"],
     features: ["Promo Code","Lucky Spin","Welcome Bonus","Free Cash"],
-    downloadUrl: "https://spinwinner-y.com/?code=QVT2P3HKTUZ&t=1782474125",
+    downloadUrl: "/go/spin-winner",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -2135,7 +2135,7 @@ export const games: Game[] = [
     longDescription: "Win Rummy has gone live and is now listed here as an active platform under our rummy category with a working download link. Its pre-launch announcements pointed to a randomly assigned ₹100 to ₹500 welcome reward and an add-cash bonus of up to 200% on top-ups — see our Win Rummy bonus guide on the blog for that breakdown. Now that the platform is live, those figures can be checked directly inside the app rather than taken on faith from pre-launch marketing. As with every listing in this directory, we don't reproduce Win Rummy's own claims as fact; this page will be revisited as verifiable, in-app details come in.",
     category: ["Rummy","Card Game"],
     features: ["Promo Code","Welcome Bonus","First Deposit Bonus","Cards"],
-    downloadUrl: "https://www.winrummy10.com/?code=8JT9D83WCC3&t=1785293043",
+    downloadUrl: "/go/winrummy",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -2185,7 +2185,7 @@ export const games: Game[] = [
     longDescription: "Money Rummy has gone live and is now listed here as an active platform under our rummy category with a working download link, reported to be the 57th platform on the Yono network. As a newly launched app, we don't yet have independent verification of its reward mechanics, deposit terms or promo-code behavior — anything shown here reflects what's publicly visible rather than independent verification. This page will be reviewed and updated with confirmed features, eligibility rules and bonus details as they can be verified.",
     category: ["Rummy","Card Game"],
     features: ["Promo Code","Cards","Refer and Earn"],
-    downloadUrl: "https://moneyrummyff.com/?code=T1XR7S7YJ9T&t=1788922546",
+    downloadUrl: "/go/money-rummy",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -2285,7 +2285,7 @@ export const games: Game[] = [
     longDescription: "Within this directory, Yes Spin is tracked alongside its reward structure and promo-code activity. Because platform terms are controlled entirely by Yes Spin itself, figures such as bonus values, wagering conditions and account requirements are not something this page can independently guarantee — they are subject to change without notice. Anyone researching Yes Spin should treat the summary here as a jumping-off point and verify specifics directly with the app or its official channels before relying on them. Updates are made periodically as fresh, checkable details surface.",
     category: ["Spin Games"],
     features: ["Promo Code","Refer and Earn","Events","Invite Reward Chest"],
-    downloadUrl: "https://www.yesspinmotion.com/?code=47TMD53C9SA&t=1782475635",
+    downloadUrl: "/go/yes-spin",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -2330,7 +2330,7 @@ export const games: Game[] = [
     longDescription: "As a slots title, YN 777 is included in this directory primarily so readers can compare its reward setup and promo-code status against similar platforms. The details here are informational and reflect what is publicly visible at the time of review — not a guarantee of current terms, since YN 777's operator can adjust deposit rules, bonus structures or eligibility criteria without notifying third-party listings like this one. Before registering or depositing, confirm the platform's live terms directly through its official app or site.",
     category: ["Slots"],
     features: ["Promo Code","Rewards Today","Free Cash","Leaderboard"],
-    downloadUrl: "https://www.y754.com/?code=4SWBALCES8G&t=1782476034",
+    downloadUrl: "/go/yn-777",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -2375,7 +2375,7 @@ export const games: Game[] = [
     longDescription: "Within this directory, Yono 777 is tracked alongside its reward structure and promo-code activity. Because platform terms are controlled entirely by Yono 777 itself, figures such as bonus values, wagering conditions and account requirements are not something this page can independently guarantee — they are subject to change without notice. Anyone researching Yono 777 should treat the summary here as a jumping-off point and verify specifics directly with the app or its official channels before relying on them. Updates are made periodically as fresh, checkable details surface.",
     category: ["Slots"],
     features: ["Promo Code","Welcome Bonus","First Deposit Bonus","Login Gift"],
-    downloadUrl: "https://yononewgames.vip/?code=SCHFQRY8DAS",
+    downloadUrl: "/go/yono-777",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -2421,7 +2421,7 @@ export const games: Game[] = [
     longDescription: "Consider this page a research aid for Yono Arcade, a arcade platform included in the wider AllYonoReward directory. It lays out the reward categories associated with Yono Arcade, the current promo-code status, and general notes on eligibility and availability — all sourced from publicly observable information rather than the platform's own marketing. Terms specific to Yono Arcade (deposit minimums, bonus caps, regional restrictions) are controlled by its operator and may differ from what's summarized here, so always cross-check with the official app before acting.",
     category: ["Arcade"],
     features: ["Promo Code","Cards","Invite Reward Chest","Lucky Spin"],
-    downloadUrl: "https://yonoofficial2.com/?code=96LUT957MWS&t=1782476174",
+    downloadUrl: "/go/yono-arcade",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -2467,7 +2467,7 @@ export const games: Game[] = [
     longDescription: "Consider this page a research aid for Yono Games, a card game platform included in the wider AllYonoReward directory. It lays out the reward categories associated with Yono Games, the current promo-code status, and general notes on eligibility and availability — all sourced from publicly observable information rather than the platform's own marketing. Terms specific to Yono Games (deposit minimums, bonus caps, regional restrictions) are controlled by its operator and may differ from what's summarized here, so always cross-check with the official app before acting.",
     category: ["Card Game"],
     features: ["Promo Code","Events","Leaderboard","Lucky Wheel"],
-    downloadUrl: "https://youonogamesgift.com/?code=GK1EVT15SS7&t=1782476329",
+    downloadUrl: "/go/yono-games",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -2513,7 +2513,7 @@ export const games: Game[] = [
     longDescription: "As a rummy title, Yono Rummy is included in this directory primarily so readers can compare its reward setup and promo-code status against similar platforms. The details here are informational and reflect what is publicly visible at the time of review — not a guarantee of current terms, since Yono Rummy's operator can adjust deposit rules, bonus structures or eligibility criteria without notifying third-party listings like this one. Before registering or depositing, confirm the platform's live terms directly through its official app or site.",
     category: ["Rummy","Card Game"],
     features: ["Promo Code","Free Cash","Login Gift","Refer and Earn"],
-    downloadUrl: "https://yonorummy042.com/?code=VIP3Z76MJCF&t=1782478473",
+    downloadUrl: "/go/yono-rummy",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -2559,7 +2559,7 @@ export const games: Game[] = [
     longDescription: "As a slots title, Yono Slots is included in this directory primarily so readers can compare its reward setup and promo-code status against similar platforms. The details here are informational and reflect what is publicly visible at the time of review — not a guarantee of current terms, since Yono Slots's operator can adjust deposit rules, bonus structures or eligibility criteria without notifying third-party listings like this one. Before registering or depositing, confirm the platform's live terms directly through its official app or site.",
     category: ["Slots"],
     features: ["Promo Code","First Deposit Bonus","Lucky Spin","Rewards Today"],
-    downloadUrl: "https://www.uonoslot.icu/?code=59YBLQ1756L&t=1782478570",
+    downloadUrl: "/go/yono-slots",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -2604,7 +2604,7 @@ export const games: Game[] = [
     longDescription: "Yono VIP is listed under our card game category for readers comparing reward structures and promo-code activity across platforms, given its use of a general card-game format. We don't have — and don't claim to have — insider access to Yono VIP's internal terms, so figures like bonus percentages or eligibility rules aren't reproduced here unless independently confirmed. What you'll find instead is a structured overview built from publicly observable information, intended to help you know what to look for when you check the platform directly.",
     category: ["Card Game"],
     features: ["Promo Code","Invite Reward Chest","Lucky Wheel","Welcome Bonus"],
-    downloadUrl: "https://yonovipindia.vip/?code=9U8WLAJJSM5&t=1782481304",
+    downloadUrl: "/go/yono-vip",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -2699,7 +2699,7 @@ export const games: Game[] = [
     longDescription: "VIP Rummy is now live, having launched on 20 October 2026. The platform is available for download at viprummy6.com. Details such as reward structures and promo-code availability are being reviewed and will be updated as they are independently confirmed. AllYonoReward does not host APK files — the download button links to the platform's own website.",
     category: ["Rummy"],
     features: ["Promo Code"],
-    downloadUrl: "https://viprummy6.com/?code=XSDWNSC153Q&t=1792476153",
+    downloadUrl: "/go/vip-rummy",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -2748,7 +2748,7 @@ export const games: Game[] = [
     longDescription: "Spin Rummy is now live, having launched on 30 October 2026. The platform is available for download at spinrummy.cx. Details such as reward structures and promo-code availability are being reviewed and will be updated as they are independently confirmed. AllYonoReward does not host APK files — the download button links to the platform's own website.",
     category: ["Rummy"],
     features: ["Promo Code"],
-    downloadUrl: "https://spinrummy.cx/?code=31X42Q6DH9P&t=1793332810",
+    downloadUrl: "/go/spin-rummy",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -2797,7 +2797,7 @@ export const games: Game[] = [
     longDescription: "Cash Rummy launched November 5, 2026 at 8:00 AM IST as a 10-game platform on the Yono network — Rummy, Ludo, Poker, Crash, Andar Bahar, Wingo Lottery, 7 Up Down, Dragon & Tiger, Jhandi Munda, and Roulette. The app's own listing states a ₹50–500 welcome bonus (a range, not a fixed figure) and a ₹100 minimum withdrawal, operated by Cash Rummy Tech Co. Ltd. per its own claim — none of this independently verified by AllYonoReward.",
     category: ["Rummy"],
     features: ["Promo Code"],
-    downloadUrl: "https://www.cashrummy99.com/?code=RS9XV2AA&t=1793849345",
+    downloadUrl: "/go/cash-rummy",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -2846,7 +2846,7 @@ export const games: Game[] = [
     longDescription: "123Rummy launched November 16, 2026 at 8:00 AM IST. No welcome bonus figure, promo code or game-mode details have been independently verified by AllYonoReward at this time — this page will be updated as confirmed information becomes available.",
     category: ["Rummy"],
     features: ["Promo Code"],
-    downloadUrl: "https://www.123rummy2.com/?code=HT9PS5WTMED&t=1794797556",
+    downloadUrl: "/go/123-rummy",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -2895,7 +2895,7 @@ export const games: Game[] = [
     longDescription: "Rush Gala launched November 23, 2026 at 8:00 AM IST as a multi-game casino-style platform on the Yono network — Slots, Fishing, Fly and Roulette, per the operator's own listing, rather than a single rummy or card format. The app's own listing states a ₹50 to ₹500 welcome bonus (a range decided by the platform at signup, not a fixed figure for every user), a ₹50–₹100 minimum deposit and a ₹100 minimum withdrawal, with an app size of 33.4MB — none of this independently verified by AllYonoReward at this time.",
     category: ["Slots"],
     features: ["Promo Code"],
-    downloadUrl: "https://rushgala.club/?code=MBZQC5NXWUP&t=1795408331",
+    downloadUrl: "/go/rush-gala",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -2944,7 +2944,7 @@ export const games: Game[] = [
     longDescription: "Spin Dost went live on the Yono network on December 1, 2026, and a working download link is now active. Beyond that, little has been independently verified yet: there is no confirmed welcome bonus figure and no public promo code. The exact game format has not been confirmed either — this listing still uses Slots as a nearest-fit category based on the app's name and logo, carried over from before launch, and it will be reviewed once the actual game type is confirmed. This page will be updated with verified details on bonus, deposits, withdrawals and app size as they're checked.",
     category: ["Slots"],
     features: ["Promo Code"],
-    downloadUrl: "https://spindostagenthub.me/?code=HVSPA1H57CQ&t=1796093073",
+    downloadUrl: "/go/spindost",
     promoCode: {
       code: "",
       status: "No Public Code Available",
@@ -2997,7 +2997,7 @@ export const games: Game[] = [
     longDescription: "KKK Rummy became available on December 21, 2026, and this listing now carries its download link. The page that link opens is branded Saga Slots and offers a file named sagaslots; the operator confirmed it is the KKK Rummy link. That link is the only new detail since launch. No welcome bonus, deposit offer or promo code has been verified, the operator has not been named, and minimum deposit and withdrawal amounts are unknown. The Rummy category follows the app's name. Its icon also shows slot reels and no game list has been published, so the category is provisional. Reward and limit details will be added here once they can be checked.",
     category: ["Rummy"],
     features: ["Promo Code"],
-    downloadUrl: "https://www.sagaslots22.com/?code=LD5VVCWCXMS&t=1797826392",
+    downloadUrl: "/go/saga-slots",
     promoCode: {
       code: "",
       status: "No Public Code Available",

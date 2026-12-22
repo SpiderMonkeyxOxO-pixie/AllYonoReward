@@ -15,7 +15,7 @@ export default function Content() {
       <p>
         Rush Gala went live on 23 November 2026 at 8:00 AM IST. The app is downloadable now through the operator's
         own referral link:{" "}
-        <a href="https://rushgala.club/?code=MBZQC5NXWUP&t=1795408331" rel="nofollow noopener" target="_blank">
+        <a href="/go/rush-gala" rel="nofollow noopener" target="_blank">
           rushgala.club
         </a>
         . AllYonoReward doesn't host the APK itself; the button on our{" "}
