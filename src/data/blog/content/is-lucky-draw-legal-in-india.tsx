@@ -60,7 +60,7 @@ export default function Content() {
       <p>A draw can be lawful and still be risky for you, for example if it charges you or asks for personal details. A draw can also be unlawful and still look professional. For a scam-focused view, see <Link href="/blog/lucky-draw-online-games-explained">Lucky Draw Online Games Explained</Link>. For general app safety, see <Link href="/blog/is-it-safe-to-play-yono-games">Is It Safe to Play Yono-Style Games?</Link>.</p>
 
       <h2>A note on spin-style rewards</h2>
-      <p>Spin and wheel features inside apps raise similar questions when real money is involved. See <Link href="/blog/spin-and-win-offers-explained">Spin and Win Offers Explained</Link>. The same advice applies: check your State's rules, read the terms and do not rely on a listing as proof of legality.</p>
+      <p>Spin and wheel features inside apps raise similar questions when real money is involved. See <Link href="/blog/spin-and-win-offers-explained">Spin and Win Offers Explained</Link>. Played for money, they fall under the national ban on online money games in force since 1 May 2026. Read the terms and do not rely on a listing as proof of legality.</p>
 
       <h2>What this page cannot tell you</h2>
       <p>This page cannot say whether a particular draw is lawful, because that depends on facts about the draw that only the organiser and the relevant authorities can confirm. It also cannot predict how rules will change. What it can do is help you ask better questions: who runs this, what does it cost, where is it valid and what are the written terms. If those questions cannot be answered, the legal question is moot, because the draw cannot be trusted either way.</p>
