@@ -46,14 +46,14 @@ export default function Content() {
         When an app has little to no search volume or public discussion around its bonus terms, there&rsquo;s also
         less community-sourced verification available &mdash; fewer people have compared notes on whether the
         advertised bonus actually converts to cash. That&rsquo;s a reason to rely more heavily on the app&rsquo;s own
-        written terms, and less on marketing screens, before depositing.
+        written terms, and less on marketing screens.
       </p>
 
       <h2>Responsible play note</h2>
       <p>
-        Players should be 18 or older. Real-money card games fall under state-level legality rules that vary across
-        India, so check where you stand before depositing anything &mdash; and keep stakes within what you can
-        actually afford to lose.
+        Players should be 18 or older. This page explains reward mechanics only. Real-money card games have been
+        banned across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025, so
+        nothing here is a reason to put money into 101z.
       </p>
     </>
   );

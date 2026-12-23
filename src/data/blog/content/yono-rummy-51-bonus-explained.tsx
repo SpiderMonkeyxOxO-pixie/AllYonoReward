@@ -67,7 +67,7 @@ export default function Content() {
         <li>No visible terms, expiration, or eligibility conditions anywhere in the app.</li>
       </ul>
 
-      <h2>How to verify before you deposit</h2>
+      <h2>How to check a bonus claim</h2>
       <p>Rather than trusting a headline figure from a search result or a third-party post, check directly:</p>
       <ul>
         <li>Does the in-app rewards or wallet section show the same figure being advertised?</li>

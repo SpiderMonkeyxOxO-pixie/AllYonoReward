@@ -53,8 +53,9 @@ export default function Content() {
 
       <h2>Responsible play note</h2>
       <p>
-        Players 18 and older only. Cash-stake rummy falls under Indian state-level legality, so check your own
-        state&rsquo;s rules before depositing &mdash; and treat any bonus claim, welcome reward included, as
+        Players 18 and older only. Cash-stake rummy falls under the Promotion and Regulation of Online Gaming Act,
+        2025, which has banned online money games across India since 1 May 2026 &mdash; so treat any bonus claim,
+        welcome reward included, as
         marketing rather than confirmed value until you&rsquo;ve seen it inside the app yourself.
       </p>
     </>

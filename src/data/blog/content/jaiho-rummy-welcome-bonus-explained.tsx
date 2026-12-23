@@ -20,6 +20,10 @@ export default function Content() {
         <Link href="/games/jaiho-rummy">Jaiho Rummy game page</Link> is the place to check what&rsquo;s actually
         been published about the listing.
       </p>
+      <p>
+        Since 22 December 2026, the download button on that page opens the Rush Gala site (rushgala.club), not a
+        Jaiho Rummy one.
+      </p>
 
       <h2>Why the bonus figures conflict so much</h2>
       <p>
@@ -52,11 +56,9 @@ export default function Content() {
 
       <h2>Responsible play note</h2>
       <p>
-        Players need to be 18 or older. Cash-stake rummy sits under state-level legality rules that differ
-        across India, so confirm your own state&rsquo;s position before depositing &mdash; and treat every bonus
-        figure you&rsquo;ve seen for Jaiho Rummy, including all four conflicting ones above, as a marketing claim
-        rather than guaranteed money, staying inside your own budget regardless of which number turns out to be
-        real.
+        Players need to be 18 or older. Cash-stake rummy has been banned in every Indian state since 1 May 2026,
+        so treat every bonus figure you&rsquo;ve seen for Jaiho Rummy, including all four conflicting ones above,
+        as a marketing claim rather than guaranteed money.
       </p>
     </>
   );

@@ -49,8 +49,9 @@ export default function Content() {
 
       <h2>Responsible play note</h2>
       <p>
-        Adults 18 and older only. Set a budget before you start, treat any &ldquo;win up to&rdquo; figure as a
-        ceiling rather than an expectation, and confirm real-money play is legal in your state before depositing.
+        Adults 18 and older only. Treat any &ldquo;win up to&rdquo; figure as a ceiling rather than an
+        expectation, and note that real-money play has been banned in India since 1 May 2026, whichever state
+        you&rsquo;re in.
       </p>
     </>
   );

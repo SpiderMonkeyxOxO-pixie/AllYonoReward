@@ -18,6 +18,10 @@ export default function Content() {
         accumulates as referrals convert. No public promo code is on file either. The{" "}
         <Link href="/games/jaiho-spin">Jaiho Spin game page</Link> shows current status.
       </p>
+      <p>
+        Since 22 December 2026, the download button on that page opens the Rummy Zip site (rummyzip7.com), not a
+        Jaiho Spin one.
+      </p>
 
       <h2>Why a referral reward is harder to pin down than a sign-up bonus</h2>
       <p>
@@ -45,9 +49,9 @@ export default function Content() {
 
       <h2>Responsible play note</h2>
       <p>
-        Players need to be 18 or older. Cash-stake platforms sit under state-level legality rules that differ
-        across India, so confirm your own state&rsquo;s position before depositing or inviting others &mdash;
-        and treat Jaiho Spin&rsquo;s referral figures as unconfirmed until the app itself shows them to you.
+        Players need to be 18 or older. Cash-stake platforms have been prohibited across India since 1 May 2026,
+        and the same Act makes advertising them an offence too &mdash; so treat Jaiho Spin&rsquo;s referral
+        figures as unconfirmed claims, not something to act on.
       </p>
     </>
   );

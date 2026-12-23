@@ -45,10 +45,9 @@ export default function Content() {
 
       <h2>Responsible play note</h2>
       <p>
-        Players need to be 18 or older. Cash-stake platforms sit under state-level legality rules that differ
-        across India, so confirm your own state&rsquo;s position before depositing &mdash; and treat whatever
-        leaderboard or referral figure you&rsquo;ve seen for Jaiho 777 as a marketing claim rather than guaranteed
-        money, staying inside your own budget regardless.
+        Players need to be 18 or older. Cash-stake platforms have been banned nationwide since 1 May 2026,
+        whatever state you live in. Treat any leaderboard or referral figure you&rsquo;ve seen for Jaiho 777 as a
+        marketing claim rather than guaranteed money.
       </p>
     </>
   );

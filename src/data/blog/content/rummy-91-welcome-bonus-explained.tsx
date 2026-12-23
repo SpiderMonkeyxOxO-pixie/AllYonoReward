@@ -48,9 +48,8 @@ export default function Content() {
 
       <h2>Responsible play note</h2>
       <p>
-        This content is for players 18 and older. Rummy involves real-money risk in most states where it&rsquo;s
-        offered as a cash game; it is not available or legal everywhere in India, and rules vary by state. Play only
-        within your means, and stop if it stops being fun.
+        This content is for readers 18 and older. Rummy played for money is an online money game, and those have
+        been banned across India since 1 May 2026, whether they rely on skill or chance.
       </p>
     </>
   );

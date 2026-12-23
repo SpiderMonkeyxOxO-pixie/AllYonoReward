@@ -44,7 +44,7 @@ export const games: Game[] = [
           },
           {
                 "question": "Is 101Z available in my location?",
-                "answer": "Availability may depend on your location, device and applicable local requirements. Check the 101Z platform directly for current availability in your area."
+                "answer": "AllYonoReward doesn't track download availability for 101Z. Location doesn't change the law, though: online money games have been banned in every Indian state since 1 May 2026."
           }
     ],
     featuredHome: false,
@@ -269,7 +269,7 @@ export const games: Game[] = [
           },
           {
                 "question": "Is Bet 213 available in my location?",
-                "answer": "Availability may depend on your location, device and applicable local requirements. Check the Bet 213 platform directly for current availability in your area."
+                "answer": "AllYonoReward doesn't track download availability for Bet 213. Location doesn't change the law, though: online money games have been banned in every Indian state since 1 May 2026."
           }
     ],
     featuredHome: false,
@@ -314,7 +314,7 @@ export const games: Game[] = [
           },
           {
                 "question": "Is Bingo 101 available in my location?",
-                "answer": "Availability may depend on your location, device and applicable local requirements. Check the Bingo 101 platform directly for current availability in your area."
+                "answer": "AllYonoReward doesn't track download availability for Bingo 101. Location doesn't change the law, though: online money games have been banned in every Indian state since 1 May 2026."
           }
     ],
     featuredHome: false,
@@ -630,7 +630,7 @@ export const games: Game[] = [
           },
           {
                 "question": "Is Hindi 777 available in my location?",
-                "answer": "Availability may depend on your location, device and applicable local requirements. Check the Hindi 777 platform directly for current availability in your area."
+                "answer": "AllYonoReward doesn't track download availability for Hindi 777. Location doesn't change the law, though: online money games have been banned in every Indian state since 1 May 2026."
           },
           {
                 "question": "Is Hindi 777 classified as a money game or a social game?",
@@ -720,7 +720,7 @@ export const games: Game[] = [
           },
           {
                 "question": "Is Ind Club available in my location?",
-                "answer": "Availability may depend on your location, device and applicable local requirements. Check the Ind Club platform directly for current availability in your area."
+                "answer": "AllYonoReward doesn't track download availability for Ind Club. Location doesn't change the law, though: online money games have been banned in every Indian state since 1 May 2026."
           },
           {
                 "question": "Is Ind Club classified as a money game or a social game?",
@@ -806,7 +806,7 @@ export const games: Game[] = [
     faqs: [
           {
                 "question": "Is Ind Slots available in my location?",
-                "answer": "Availability may depend on your location, device and applicable local requirements. Check the Ind Slots platform directly for current availability in your area."
+                "answer": "AllYonoReward doesn't track download availability for Ind Slots. Location doesn't change the law, though: online money games have been banned in every Indian state since 1 May 2026."
           },
           {
                 "question": "How do I download Ind Slots?",
@@ -904,7 +904,7 @@ export const games: Game[] = [
           },
           {
                 "question": "Is Jaiho Arcade available in my location?",
-                "answer": "Availability may depend on your location, device and applicable local requirements. Check the Jaiho Arcade platform directly for current availability in your area."
+                "answer": "AllYonoReward doesn't track download availability for Jaiho Arcade. Location doesn't change the law, though: online money games have been banned in every Indian state since 1 May 2026."
           }
     ],
     featuredHome: false,
@@ -949,7 +949,7 @@ export const games: Game[] = [
           },
           {
                 "question": "Is Jaiho Rummy available in my location?",
-                "answer": "Availability may depend on your location, device and applicable local requirements. Check the Jaiho Rummy platform directly for current availability in your area."
+                "answer": "AllYonoReward doesn't track download availability for Jaiho Rummy. Location doesn't change the law, though: online money games have been banned in every Indian state since 1 May 2026."
           }
     ],
     featuredHome: false,
@@ -1031,7 +1031,7 @@ export const games: Game[] = [
     faqs: [
           {
                 "question": "Is Jaiho Spin available in my location?",
-                "answer": "Availability may depend on your location, device and applicable local requirements. Check the Jaiho Spin platform directly for current availability in your area."
+                "answer": "AllYonoReward doesn't track download availability for Jaiho Spin. Location doesn't change the law, though: online money games have been banned in every Indian state since 1 May 2026."
           },
           {
                 "question": "Does Jaiho Spin have a working promo code right now?",
@@ -1080,7 +1080,7 @@ export const games: Game[] = [
           },
           {
                 "question": "Is Jaiho Win available in my location?",
-                "answer": "Availability may depend on your location, device and applicable local requirements. Check the Jaiho Win platform directly for current availability in your area."
+                "answer": "AllYonoReward doesn't track download availability for Jaiho Win. Location doesn't change the law, though: online money games have been banned in every Indian state since 1 May 2026."
           },
           {
                 "question": "Is Jaiho Win classified as a money game or a social game?",
@@ -1212,7 +1212,7 @@ export const games: Game[] = [
     faqs: [
           {
                 "question": "Is Joy Rummy available in my location?",
-                "answer": "Availability may depend on your location, device and applicable local requirements. Check the Joy Rummy platform directly for current availability in your area."
+                "answer": "AllYonoReward doesn't track download availability for Joy Rummy. Location doesn't change the law, though: online money games have been banned in every Indian state since 1 May 2026."
           },
           {
                 "question": "Does Joy Rummy have a working promo code right now?",
@@ -1302,7 +1302,7 @@ export const games: Game[] = [
     faqs: [
           {
                 "question": "Is Max Rummy available in my location?",
-                "answer": "Availability may depend on your location, device and applicable local requirements. Check the Max Rummy platform directly for current availability in your area."
+                "answer": "AllYonoReward doesn't track download availability for Max Rummy. Location doesn't change the law, though: online money games have been banned in every Indian state since 1 May 2026."
           },
           {
                 "question": "How often is this Max Rummy page updated?",
@@ -1356,7 +1356,7 @@ export const games: Game[] = [
           },
           {
                 "question": "Is MBM Bet available in my location?",
-                "answer": "Availability may depend on your location, device and applicable local requirements. Check the MBM Bet platform directly for current availability in your area."
+                "answer": "AllYonoReward doesn't track download availability for MBM Bet. Location doesn't change the law, though: online money games have been banned in every Indian state since 1 May 2026."
           }
     ],
     featuredHome: false,
@@ -1442,7 +1442,7 @@ export const games: Game[] = [
           },
           {
                 "question": "Is Neta VIP available in my location?",
-                "answer": "Availability may depend on your location, device and applicable local requirements. Check the Neta VIP platform directly for current availability in your area."
+                "answer": "AllYonoReward doesn't track download availability for Neta VIP. Location doesn't change the law, though: online money games have been banned in every Indian state since 1 May 2026."
           },
           {
                 "question": "Does Neta VIP have a working promo code right now?",
@@ -1483,7 +1483,7 @@ export const games: Game[] = [
     faqs: [
           {
                 "question": "Is OK Rummy available in my location?",
-                "answer": "Availability may depend on your location, device and applicable local requirements. Check the OK Rummy platform directly for current availability in your area."
+                "answer": "AllYonoReward doesn't track download availability for OK Rummy. Location doesn't change the law, though: online money games have been banned in every Indian state since 1 May 2026."
           },
           {
                 "question": "Is OK Rummy classified as a money game or a social game?",
@@ -1536,7 +1536,7 @@ export const games: Game[] = [
           },
           {
                 "question": "Is Rumble Rummy available in my location?",
-                "answer": "Availability may depend on your location, device and applicable local requirements. Check the Rumble Rummy platform directly for current availability in your area."
+                "answer": "AllYonoReward doesn't track download availability for Rumble Rummy. Location doesn't change the law, though: online money games have been banned in every Indian state since 1 May 2026."
           }
     ],
     featuredHome: false,
@@ -1716,7 +1716,7 @@ export const games: Game[] = [
           },
           {
                 "question": "Is Rummy 888 available in my location?",
-                "answer": "Availability may depend on your location, device and applicable local requirements. Check the Rummy 888 platform directly for current availability in your area."
+                "answer": "AllYonoReward doesn't track download availability for Rummy 888. Location doesn't change the law, though: online money games have been banned in every Indian state since 1 May 2026."
           }
     ],
     featuredHome: false,
@@ -1753,7 +1753,7 @@ export const games: Game[] = [
     faqs: [
           {
                 "question": "Is Saga Slots available in my location?",
-                "answer": "Availability may depend on your location, device and applicable local requirements. Check the Saga Slots platform directly for current availability in your area."
+                "answer": "AllYonoReward doesn't track download availability for Saga Slots. Location doesn't change the law, though: online money games have been banned in every Indian state since 1 May 2026."
           },
           {
                 "question": "How do I download Saga Slots?",
@@ -1802,7 +1802,7 @@ export const games: Game[] = [
           },
           {
                 "question": "Is Share Slots available in my location?",
-                "answer": "Availability may depend on your location, device and applicable local requirements. Check the Share Slots platform directly for current availability in your area."
+                "answer": "AllYonoReward doesn't track download availability for Share Slots. Location doesn't change the law, though: online money games have been banned in every Indian state since 1 May 2026."
           },
           {
                 "question": "How often is this Share Slots page updated?",
@@ -1896,7 +1896,7 @@ export const games: Game[] = [
           },
           {
                 "question": "Is Slots Winner available in my location?",
-                "answer": "Availability may depend on your location, device and applicable local requirements. Check the Slots Winner platform directly for current availability in your area."
+                "answer": "AllYonoReward doesn't track download availability for Slots Winner. Location doesn't change the law, though: online money games have been banned in every Indian state since 1 May 2026."
           }
     ],
     featuredHome: false,
@@ -2068,7 +2068,7 @@ export const games: Game[] = [
     faqs: [
           {
                 "question": "Is Spin Winner available in my location?",
-                "answer": "Availability may depend on your location, device and applicable local requirements. Check the Spin Winner platform directly for current availability in your area."
+                "answer": "AllYonoReward doesn't track download availability for Spin Winner. Location doesn't change the law, though: online money games have been banned in every Indian state since 1 May 2026."
           },
           {
                 "question": "Does Spin Winner have a working promo code right now?",
@@ -2113,7 +2113,7 @@ export const games: Game[] = [
     faqs: [
           {
                 "question": "Is Top Rummy available in my location?",
-                "answer": "Availability may depend on your location, device and applicable local requirements. Check the Top Rummy platform directly for current availability in your area."
+                "answer": "AllYonoReward doesn't track download availability for Top Rummy. Location doesn't change the law, though: online money games have been banned in every Indian state since 1 May 2026."
           },
           {
                 "question": "How do I download Top Rummy?",
@@ -2448,7 +2448,7 @@ export const games: Game[] = [
           },
           {
                 "question": "Is Yono Arcade available in my location?",
-                "answer": "Availability may depend on your location, device and applicable local requirements. Check the Yono Arcade platform directly for current availability in your area."
+                "answer": "AllYonoReward doesn't track download availability for Yono Arcade. Location doesn't change the law, though: online money games have been banned in every Indian state since 1 May 2026."
           },
           {
                 "question": "Is Yono Arcade classified as a money game or a social game?",
@@ -2498,7 +2498,7 @@ export const games: Game[] = [
           },
           {
                 "question": "Is Yono Games available in my location?",
-                "answer": "Availability may depend on your location, device and applicable local requirements. Check the Yono Games platform directly for current availability in your area."
+                "answer": "AllYonoReward doesn't track download availability for Yono Games. Location doesn't change the law, though: online money games have been banned in every Indian state since 1 May 2026."
           }
     ],
     featuredHome: true,
@@ -2544,7 +2544,7 @@ export const games: Game[] = [
           },
           {
                 "question": "Is Yono Rummy available in my location?",
-                "answer": "Availability may depend on your location, device and applicable local requirements. Check the Yono Rummy platform directly for current availability in your area."
+                "answer": "AllYonoReward doesn't track download availability for Yono Rummy. Location doesn't change the law, though: online money games have been banned in every Indian state since 1 May 2026."
           }
     ],
     featuredHome: true,

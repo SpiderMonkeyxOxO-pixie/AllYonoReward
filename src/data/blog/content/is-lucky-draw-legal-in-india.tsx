@@ -4,7 +4,7 @@ export default function Content() {
   return (
     <>
       <p>Whether a lucky draw is legal in India depends on how it works and the State. Lotteries are regulated, and rules differ across States and can change. This is general information, not legal advice. Check official sources or a qualified legal professional before taking part or running one.</p>
-      <p><strong>This page is general information, not legal advice. Laws on lotteries and online gaming differ by State and change over time. AllYonoReward does not give legal conclusions about any specific draw, game or platform.</strong></p>
+      <p><strong>This page is general information, not legal advice. Lottery laws differ by State; the national rules on online gaming are covered below. AllYonoReward does not give legal conclusions about any specific draw, game or platform.</strong></p>
 
       <h2>Why there is no simple yes or no</h2>
       <p>People search "is lucky draw legal in India" expecting a single answer. There is not one. Whether a particular lucky draw is lawful depends on what kind of draw it is, how someone enters, what is at stake and where the people involved are. A free promotional draw and a draw that charges entry are different things, and so are a draw run by a registered business and one run by an anonymous app.</p>
@@ -29,7 +29,7 @@ export default function Content() {
       <p>Indian law regulates lotteries, and States have their own rules and, in some cases, their own restrictions. A scheme that looks like a lucky draw may be treated as a lottery depending on how it works. Because rules differ across States and have been changing, anything stated about "India as a whole" should be checked against current official sources.</p>
 
       <h2>Online games and draws</h2>
-      <p>Rules on online gaming have also been changing. How a game or draw is classified can affect whether it is allowed in your State. This site's <Link href="/legalities">Legalities</Link> page explains that classification fields on game pages are administrative starting points, not independently verified legal determinations, and that availability can depend on location.</p>
+      <p>Rules on online gaming changed on 1 May 2026, when the Promotion and Regulation of Online Gaming Act, 2025 came into force and banned online money games across India. How an online game or draw is classified decides whether that ban covers it. This site's <Link href="/legalities">Legalities</Link> page explains that classification fields on game pages are administrative starting points, not independently verified legal determinations.</p>
 
       <h2>What this means in practice</h2>
       <ul>

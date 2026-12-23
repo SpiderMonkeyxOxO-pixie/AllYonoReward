@@ -41,7 +41,7 @@ export default function Content() {
         <li>Reward claims: does the app's own terms page say what the offer claims?</li>
         <li>Permissions: what does the app ask for on your device?</li>
         <li>Requests: does anything ask for an OTP, password, PIN or payment?</li>
-        <li>Availability: does it work in your State and on your device?</li>
+        <li>Money: does it take deposits? Online money games have been banned across India since 1 May 2026.</li>
       </ol>
       <p>If you cannot answer the first three, wait.</p>
 

@@ -45,15 +45,15 @@ export default function Content() {
         cash&rdquo; vs. &ldquo;cash&rdquo; balance &mdash; they are usually tracked separately. Read the Bonus
         Terms or VIP Program page (often a separate tab from the general T&amp;Cs) for the specific multiplier,
         expiry, and minimum-deposit conditions. If the app doesn&rsquo;t clearly separate bonus-cash from real cash
-        in its own wallet UI, treat that as a signal to read the fine print twice before depositing.
+        in its own wallet UI, treat that as a signal to read the fine print twice.
       </p>
 
       <h2>Responsible play note</h2>
       <p>
         This content is written for adults 18+. VIP-tier programs are designed to encourage higher deposit and play
-        volume &mdash; that&rsquo;s a commercial incentive worth being aware of, not a reason to play beyond your
-        budget. Rummy&rsquo;s cash-game legality varies by Indian state; confirm local rules before you deposit, and
-        never act on a bonus figure until VIP Rummy itself has confirmed it.
+        volume &mdash; that&rsquo;s a commercial incentive worth being aware of. Rummy played for cash has been
+        banned across India since 1 May 2026, and no bonus figure should be treated as real until VIP Rummy itself
+        has confirmed it.
       </p>
     </>
   );

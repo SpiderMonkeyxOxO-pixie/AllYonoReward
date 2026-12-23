@@ -6,7 +6,7 @@ import { buildMetadata, faqPageJsonLd } from "@/lib/seo";
 import { homepageFaqs, promoCodeExplainerFaqs } from "@/data/faqs";
 import { siteConfig } from "@/lib/site-config";
 
-const LAST_UPDATED = "2026-07-16";
+const LAST_UPDATED = "2026-12-23";
 
 export const metadata: Metadata = buildMetadata({
   title: "Frequently Asked Questions",

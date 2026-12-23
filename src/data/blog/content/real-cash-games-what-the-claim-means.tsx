@@ -3,7 +3,7 @@ import Link from "next/link";
 export default function Content() {
   return (
     <>
-      <p>"Real cash withdrawal games" is a search phrase for apps that claim you can take money out. Such claims depend on the platform's terms, verification and local rules, and none can be guaranteed. AllYonoReward does not promise earnings. Check terms, verification steps and legality before depositing or sharing details.</p>
+      <p>"Real cash withdrawal games" is a search phrase for apps that claim you can take money out. Such claims depend on the platform's terms and verification, and none can be guaranteed. Online money games have also been banned across India since 1 May 2026. AllYonoReward does not promise earnings. Check terms and verification steps before sharing any details.</p>
       <p><strong>AllYonoReward does not promise or imply that anyone will earn money from any game. This page explains what a "real cash withdrawal" claim covers, what can stand in the way of it and how to check a claim. It is general information, not financial or legal advice.</strong></p>
 
       <h2>What the phrase usually means</h2>
@@ -31,7 +31,7 @@ export default function Content() {
           <tr><td>Conditions on bonus funds</td><td>Rules on when bonus money counts as withdrawable</td></tr>
           <tr><td>Processing time</td><td>Reviews and delays before money moves</td></tr>
           <tr><td>Method and fees</td><td>The route used and any charges</td></tr>
-          <tr><td>Location</td><td>Availability can depend on your State</td></tr>
+          <tr><td>The law</td><td>Money games are banned in India; see the legality section below</td></tr>
         </tbody>
       </table>
       <p>If a platform's terms do not explain these clearly, treat that as a reason for caution.</p>
@@ -55,18 +55,16 @@ export default function Content() {
       </table>
       <p>For the spin-related lure, read <Link href="/blog/spin-and-win-offers-explained">Spin and Win Offers Explained</Link>. A real withdrawal process does not need your OTP, password or PIN.</p>
 
-      <h2>Questions to ask before you deposit or share details</h2>
+      <h2>Questions to ask before you share details</h2>
       <ol>
         <li>Who runs the platform, and can you find them outside the app?</li>
         <li>Are the withdrawal terms written down, including limits and conditions?</li>
         <li>What verification is required, and what do they do with your documents?</li>
-        <li>Is it allowed in your State? See <Link href="/legalities">Legalities</Link>.</li>
-        <li>Could you afford to lose what you put in?</li>
+        <li>Is it a real-money game? If so, read <Link href="/legalities">Legalities</Link> first.</li>
       </ol>
-      <p>If the answer to the last question is no, do not deposit.</p>
 
       <h2>Legality and classification</h2>
-      <p>Whether a game that involves real money is allowed can depend on how it is classified and where you live. The site's classification field on each game page is an administrative starting point, not a legal determination. The <Link href="/legalities">Legalities</Link> page explains this. The same caution applies to draws and spin features that involve real money; see <Link href="/blog/is-lucky-draw-legal-in-india">Is a Lucky Draw Legal in India?</Link> and <Link href="/blog/lucky-draw-online-games-explained">Lucky Draw Online Games Explained</Link>.</p>
+      <p>Games played for real money have been banned across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025, whether they rely on skill or chance. The site's classification field on each game page is an administrative starting point, not a legal determination. The <Link href="/legalities">Legalities</Link> page explains this. The same caution applies to draws and spin features that involve real money; see <Link href="/blog/is-lucky-draw-legal-in-india">Is a Lucky Draw Legal in India?</Link> and <Link href="/blog/lucky-draw-online-games-explained">Lucky Draw Online Games Explained</Link>.</p>
 
       <h2>What to do if a withdrawal does not arrive</h2>
       <ul>

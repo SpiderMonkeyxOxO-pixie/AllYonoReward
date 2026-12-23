@@ -12,9 +12,9 @@ export default function Content() {
 
       <h2>Rummy and card-game formats</h2>
       <p>
-        Rummy-style apps are built around matching and sequencing cards into valid sets — a format commonly
-        classified as skill-predominant in India, distinct from pure chance-based games (though the exact legal
-        treatment still depends on the specific game and jurisdiction; see our{" "}
+        Rummy-style apps are built around matching and sequencing cards into valid sets. Rummy is often called a
+        game of skill, but for money play that no longer matters: India has banned online money games since 1 May
+        2026 whether they rely on skill or chance (see our{" "}
         <Link href="/legalities">legalities page</Link>). These apps tend to have the steepest learning curve of the
         formats here, since understanding hand rankings and sequencing rules matters before rewards become relevant
         at all. <Link href="/games/yono-rummy">Yono Rummy</Link> and{" "}

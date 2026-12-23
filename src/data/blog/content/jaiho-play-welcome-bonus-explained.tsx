@@ -104,8 +104,7 @@ export default function Content() {
         <Link href="https://jaihogo.com/?code=E4VW58CDZFY&t=1792035058">Download Jaiho Play (sponsored link)</Link>
       </p>
       <p>
-        Payments in the app can be made with UPI, Paytm and BHIM. Read the bonus terms inside the app before you
-        deposit, and decide in advance how much you can afford to lose. More reward types are explained in our{" "}
+        More reward types are explained in our{" "}
         <Link href="/rewards">rewards section</Link>.
       </p>
 
@@ -118,8 +117,7 @@ export default function Content() {
       <h2>Legal note</h2>
       <p>
         Online money games are prohibited in India since 1 May 2026 under the Promotion and Regulation of Online
-        Gaming Act, 2025. Free games that do not involve real money or stakes are not affected. Players should
-        confirm Jaiho Play&rsquo;s classification and their state&rsquo;s specific regulations before playing.
+        Gaming Act, 2025. Free games that do not involve real money or stakes are not affected.
       </p>
     </>
   );

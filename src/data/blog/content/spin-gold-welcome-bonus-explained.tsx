@@ -54,8 +54,8 @@ export default function Content() {
       <h2>Responsible play note</h2>
       <p>
         Players 18 and older only. Randomized rewards can pull you into spending more than fixed-stake games do, so
-        set a budget going in and read any &ldquo;win up to&rdquo; figure as a ceiling rather than something to
-        expect. Check that real-money play is actually legal in your state before depositing.
+        read any &ldquo;win up to&rdquo; figure as a ceiling rather than something to expect. Real-money spin play
+        has been banned across India since 1 May 2026.
       </p>
     </>
   );

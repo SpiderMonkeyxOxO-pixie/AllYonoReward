@@ -4,7 +4,7 @@ import { DisclaimerBox } from "@/components/ui/DisclaimerBox";
 import { buildMetadata } from "@/lib/seo";
 import { siteConfig } from "@/lib/site-config";
 
-const LAST_UPDATED = "2026-07-16";
+const LAST_UPDATED = "2026-12-23";
 
 export const metadata: Metadata = buildMetadata({
   title: "Responsible Gaming",
@@ -33,7 +33,7 @@ export default function ResponsibleGamingPage() {
           <li>Be cautious of platforms that pressure continuous deposits or downplay the ability to stop.</li>
           <li>Set personal time and spending limits before engaging with any real-money feature.</li>
           <li>Never rely on this website, or any single source, as confirmation that a game or reward is risk-free.</li>
-          <li>Games involving real money are only appropriate for adults, where legally permitted.</li>
+          <li>Online money games have been banned across India since 1 May 2026, whether they rely on skill or chance.</li>
         </ul>
       </section>
 

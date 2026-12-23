@@ -55,9 +55,9 @@ export default function Content() {
 
       <h2>Responsible play note</h2>
       <p>
-        For players 18 and older. Teen Patti for real-money stakes is subject to the same state-level legal
-        variation as other card games in India; confirm your own state&rsquo;s rules before depositing. Play only
-        within your budget.
+        For readers 18 and older. Teen Patti for real-money stakes is an online money game, and those have been
+        banned across India since 1 May 2026; this post describes the bonus claims, it doesn&rsquo;t suggest
+        playing for money.
       </p>
     </>
   );

@@ -49,9 +49,9 @@ export default function Content() {
 
       <h2>Responsible play note</h2>
       <p>
-        Players should be 18 or older. Real-money rummy falls under state-level legality that varies across India,
-        so check your own state&rsquo;s rules before depositing &mdash; and treat any welcome-bonus figure as a
-        marketing hook rather than a promise, staying within what you can afford either way.
+        Players should be 18 or older. Since 1 May 2026, real-money rummy has been banned throughout India rather
+        than regulated state by state, so treat any welcome-bonus figure as a marketing hook rather than a
+        promise.
       </p>
     </>
   );

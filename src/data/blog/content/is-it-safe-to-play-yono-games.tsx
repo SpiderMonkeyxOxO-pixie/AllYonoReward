@@ -30,26 +30,18 @@ export default function Content() {
         details, or terms that don't load, is harder to trust with either personal data or money.
       </p>
 
-      <h2>Understand the game's classification before depositing real money</h2>
+      <h2>Know where real-money play stands in India</h2>
       <p>
-        Games in this category range from purely social/free-to-play formats to real-money skill or chance-based
-        formats, and the legal treatment differs by classification and by state in India. See our{" "}
-        <Link href="/legalities">legalities overview</Link> for a general, non-legal-advice summary — and don't
-        assume every app in this category is treated identically under the law.
+        Games in this category range from purely social/free-to-play formats to real-money formats. The real-money
+        ones are online money games, and the Promotion and Regulation of Online Gaming Act, 2025 has banned them
+        across India since 1 May 2026, whether they rely on skill or chance. See our{" "}
+        <Link href="/legalities">legalities overview</Link> for a general, non-legal-advice summary.
       </p>
 
-      <h2>Start small with any real-money platform</h2>
-      <p>
-        If you do choose to deposit, start with the smallest amount the platform allows rather than a large first
-        deposit chasing a bonus offer. This limits your exposure while you get a feel for how withdrawals, support
-        response times, and reward crediting actually work on that specific platform.
-      </p>
-
-      <h2>Read withdrawal terms before you deposit, not after</h2>
+      <h2>Look at how openly the app states its terms</h2>
       <p>
         Minimum withdrawal thresholds, verification requirements (KYC), and processing timelines vary significantly
-        between platforms. These are far easier to evaluate calmly before you have money in the app than to discover
-        after you're trying to withdraw.
+        between platforms. An app that doesn't publish them clearly is harder to trust with your personal data.
       </p>
 
       <h2>Watch for guaranteed-win or guaranteed-reward language</h2>
@@ -70,7 +62,7 @@ export default function Content() {
       <p>
         There's no blanket answer for an entire app category — evaluate each platform individually using the checks
         above, verify current terms directly in the app rather than relying solely on any directory (including this
-        one), and never deposit more than you're prepared to lose.
+        one), and keep in mind that the money-game ban described above applies everywhere in India.
       </p>
     </>
   );

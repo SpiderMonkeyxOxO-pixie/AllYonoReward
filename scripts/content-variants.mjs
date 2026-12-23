@@ -186,7 +186,7 @@ export const AVAILABILITY_NOTES_VARIANTS = [
 export const FAQ_POOL = [
   (name) => ({
     question: `Is ${name} available in my location?`,
-    answer: `Availability may depend on your location, device and applicable local requirements. Check the ${name} platform directly for current availability in your area.`,
+    answer: `AllYonoReward doesn't track download availability for ${name}. Location doesn't change the law, though: online money games have been banned in every Indian state since 1 May 2026.`,
   }),
   (name) => ({
     question: `Does ${name} have a working promo code right now?`,

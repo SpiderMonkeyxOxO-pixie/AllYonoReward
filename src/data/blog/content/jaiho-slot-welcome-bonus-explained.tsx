@@ -29,7 +29,7 @@ export default function Content() {
         something this listing has confirmed.
       </p>
 
-      <h2>What to check inside Jaiho Slot before you deposit</h2>
+      <h2>What Jaiho Slot would need to disclose</h2>
       <p>
         The Rewards or Bonus tab &mdash; usually reached from the wallet or profile screen &mdash; is where Jaiho
         Slot would disclose the real numbers. Before trusting any figure, confirm the First Deposit Bonus&rsquo;s
@@ -47,9 +47,9 @@ export default function Content() {
 
       <h2>Responsible play note</h2>
       <p>
-        Players need to be 18 or older. Cash-stake platforms sit under state-level legality rules that differ
-        across India, so confirm your own state&rsquo;s position first &mdash; and treat Jaiho Slot&rsquo;s First
-        Deposit Bonus and Lucky Wheel figures as unconfirmed until the app itself shows them to you.
+        Players need to be 18 or older. Online money games, slots included, have been banned across India since
+        1 May 2026. Read Jaiho Slot&rsquo;s First Deposit Bonus and Lucky Wheel figures as unconfirmed marketing,
+        not an offer to act on.
       </p>
     </>
   );

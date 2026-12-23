@@ -56,15 +56,13 @@ export default function Content() {
       <h2>What to check before you install</h2>
       <ul>
         <li>Confirm any bonus claim inside the app itself &mdash; not from a forwarded link or third-party post.</li>
-        <li>Check withdrawal minimums and processing times before depositing anything.</li>
         <li>Use only promo codes confirmed on Jeet Spin&rsquo;s own site or in-app, never from unofficial sources.</li>
       </ul>
 
       <h2>Legal note</h2>
       <p>
         Online money games are prohibited in India since 1 May 2026 under the Promotion and Regulation of Online
-        Gaming Act, 2025. Free spin games that do not involve real money or stakes are not affected. Players should
-        confirm Jeet Spin&rsquo;s classification and their state&rsquo;s specific regulations before playing.
+        Gaming Act, 2025. Free spin games that do not involve real money or stakes are not affected.
       </p>
 
       <p>

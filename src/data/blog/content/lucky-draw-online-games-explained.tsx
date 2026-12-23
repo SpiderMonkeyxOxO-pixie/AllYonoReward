@@ -3,7 +3,7 @@ import Link from "next/link";
 export default function Content() {
   return (
     <>
-      <p>An online lucky draw game picks winners by chance, usually from entries or a random draw run by an operator. Outcomes cannot be predicted or influenced. Rules differ by State, some "lucky draw" pages are scams, and no entry guarantees a prize. Verify the organiser, terms and legality before taking part.</p>
+      <p>An online lucky draw game picks winners by chance, usually from entries or a random draw run by an operator. Outcomes cannot be predicted or influenced. A paid draw with cash prizes may count as an online money game, which has been banned across India since 1 May 2026. Some "lucky draw" pages are scams, and no entry guarantees a prize. Verify the organiser, terms and legality before taking part.</p>
 
       <h2>The meaning of "lucky draw"</h2>
       <p>A lucky draw is a selection of winners by chance. In its simplest form, entries are collected and one or more are drawn at random. Online, the phrase also covers games where a random result decides an outcome, such as a draw animation or a prize wheel. "Lucky draw meaning" searches usually want this plain definition. "Lucky draw online game" searches are often looking for something to play or enter.</p>

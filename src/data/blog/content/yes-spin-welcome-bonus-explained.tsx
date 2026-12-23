@@ -50,9 +50,9 @@ export default function Content() {
 
       <h2>Responsible play note</h2>
       <p>
-        Adults 18 and older only. Spin-based rewards are variable by design, so set a spending limit up front and
-        don&rsquo;t chase the best-case figure from the marketing. Confirm real-money play is legal in your state
-        before you deposit.
+        Adults 18 and older only. Spin-based rewards are variable by design, so don&rsquo;t take the best-case
+        figure from the marketing at face value. Real-money spin play has been banned across India since 1 May
+        2026.
       </p>
     </>
   );

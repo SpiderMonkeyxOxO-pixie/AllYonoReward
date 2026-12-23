@@ -23,7 +23,7 @@ export const homepageFaqs: FAQItem[] = [
   {
     question: "Are the games listed here legal to play?",
     answer:
-      "Legal status can depend on your state, the specific game mechanics, and whether real-money elements are involved. This site does not provide legal advice — see our Legalities and Responsible Gaming pages, and check applicable local requirements.",
+      "Not for money. Online money games, whether based on skill or chance, have been banned across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. This site explains reward mechanics only and does not provide legal advice — see our Legalities and Responsible Gaming pages.",
   },
   {
     question: "How do I suggest a correction?",

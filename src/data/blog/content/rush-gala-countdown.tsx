@@ -94,10 +94,9 @@ export default function Content() {
 
       <h2>A note on responsible play</h2>
       <p>
-        Rush Gala, like every real-money app covered on this site, is intended for adults only (18+). Rules
-        governing real-money gaming differ by Indian state, and some states restrict or prohibit it outright.
-        Confirm your own state's position before depositing any money, and set a personal limit before you start
-        rather than after.
+        Rush Gala, like every real-money app covered on this site, is intended for adults only (18+). Online
+        money games had already been banned across India on 1 May 2026, months before Rush Gala launched, and
+        that ban applies in every state.
       </p>
 
       <h2>FAQ</h2>

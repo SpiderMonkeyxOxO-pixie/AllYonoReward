@@ -51,9 +51,8 @@ export default function Content() {
 
       <h2>Responsible play note</h2>
       <p>
-        Adults 18 and older only. Real-money card games are governed by state-level legality that varies across
-        India &mdash; check your own state before depositing, stick to money you can afford to lose, and treat any
-        advertised bonus as marketing rather than a guarantee.
+        Adults 18 and older only. Real-money card games have been prohibited throughout India since 1 May 2026,
+        so treat any advertised Ind Club bonus as marketing to read about, not money to chase.
       </p>
     </>
   );

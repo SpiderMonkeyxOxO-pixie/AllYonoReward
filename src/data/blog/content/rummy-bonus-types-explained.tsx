@@ -43,7 +43,6 @@ export default function Content() {
         <li>Conditions of use: rules on how a bonus may be used before it counts as yours.</li>
         <li>Expiry: many bonuses lapse if not used by a date.</li>
         <li>Limits: one per person, device or account.</li>
-        <li>Location: availability can depend on your State.</li>
       </ul>
       <p>A bonus that comes with many conditions may be worth less than its headline suggests.</p>
 

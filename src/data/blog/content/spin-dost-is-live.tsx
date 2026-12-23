@@ -54,11 +54,9 @@ export default function Content() {
 
       <h2>Playing safely</h2>
       <p>
-        Spin Dost is intended for adults aged 18 and above only, where lawful. India's Promotion and Regulation of
-        Online Gaming Act, 2025 has prohibited online money games nationwide since 1 May 2026 — check how that
-        applies in your state before playing, and don't rely on this page as legal advice. Rules can vary
-        significantly by state, so confirm your own jurisdiction's position rather than assuming the national
-        baseline covers you.
+        Spin Dost is intended for adults aged 18 and above only. India's Promotion and Regulation of Online Gaming
+        Act, 2025 has prohibited online money games nationwide since 1 May 2026, and the prohibition is the same in
+        every state. Don't rely on this page as legal advice.
       </p>
 
       <p>

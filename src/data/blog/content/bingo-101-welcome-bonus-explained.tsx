@@ -39,8 +39,7 @@ export default function Content() {
         welcome credit is usable for real cash-stake tickets or only &ldquo;practice&rdquo; rounds; the expiry
         window, which may be shorter than rummy-app norms; whether any winnings from bonus-funded tickets are
         withdrawable or locked to further play; and the KYC requirement for actual cash withdrawal. If these
-        answers aren&rsquo;t clearly stated in-app, that&rsquo;s worth noting as a transparency gap before you
-        deposit anything.
+        answers aren&rsquo;t clearly stated in-app, that&rsquo;s worth noting as a transparency gap.
       </p>
 
       <h2>Why &ldquo;101&rdquo; in an app name isn&rsquo;t a bonus clue</h2>
@@ -54,9 +53,9 @@ export default function Content() {
 
       <h2>Responsible play note</h2>
       <p>
-        For adults 18+ only. Real-money bingo and number-draw games are subject to the same state-by-state legal
-        variation as other cash games in India &mdash; confirm your own jurisdiction&rsquo;s rules. Treat any bonus
-        as a promotional incentive, not guaranteed winnings, and play only within your budget.
+        For adults 18+ only. Bingo and number-draw games played for money fall under the national ban on online
+        money games that took effect on 1 May 2026; there is no state-by-state exception. Treat any bonus as a
+        promotional claim, not guaranteed winnings.
       </p>
     </>
   );

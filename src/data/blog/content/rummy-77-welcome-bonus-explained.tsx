@@ -18,6 +18,10 @@ export default function Content() {
         <Link href="/games/rummy-77">Rummy 77 game page</Link> is where to check what&rsquo;s actually publicly
         observable about the listing.
       </p>
+      <p>
+        Since 22 December 2026, the download button on that page opens the Maha Games site (mahagames49.com), not
+        a Rummy 77 one.
+      </p>
 
       <h2>What welcome bonuses typically include at a numbered-rummy app like this</h2>
       <p>
@@ -50,9 +54,8 @@ export default function Content() {
 
       <h2>Responsible play note</h2>
       <p>
-        Players should be 18 or older. Real-money rummy is governed by state-level legality that varies across
-        India, so confirm your own state&rsquo;s position before depositing, and treat any welcome-bonus figure as
-        marketing rather than a guarantee &mdash; play only within what you can afford.
+        Players should be 18 or older. Real-money rummy has been banned nationwide since 1 May 2026, so treat
+        any welcome-bonus figure as marketing rather than a guarantee.
       </p>
     </>
   );

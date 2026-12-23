@@ -84,9 +84,6 @@ export default function Content() {
           are credited.
         </li>
         <li>
-          Review withdrawal minimums and processing times before depositing.
-        </li>
-        <li>
           Avoid entering promo codes from unofficial sources — use only codes confirmed inside the app or on the
           platform&apos;s own website.
         </li>
@@ -95,8 +92,7 @@ export default function Content() {
       <h2>Legal note</h2>
       <p>
         Online money games are prohibited in India since 1 May 2026 under the Promotion and Regulation of Online
-        Gaming Act, 2025. Players should confirm 123 Rummy&apos;s classification and their state&apos;s specific
-        regulations before playing.
+        Gaming Act, 2025. The ban applies in every state, whether a game relies on skill or chance.
       </p>
 
       <p>

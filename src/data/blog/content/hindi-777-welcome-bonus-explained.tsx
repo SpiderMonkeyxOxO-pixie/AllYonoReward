@@ -37,7 +37,7 @@ export default function Content() {
         chest, how many invites or what activity level is required, whether the reward amount is fixed or
         randomized, and what wagering or KYC condition applies before a chest reward converts to withdrawable
         balance. Lucky Spin outcomes should also disclose some form of odds or a stated reward range &mdash; its
-        absence in-app is a transparency gap worth weighing before depositing, not a detail to overlook.
+        absence in-app is a transparency gap worth weighing, not a detail to overlook.
       </p>
 
       <h2>A note on the &ldquo;Hindi&rdquo; naming</h2>
@@ -49,9 +49,10 @@ export default function Content() {
 
       <h2>Responsible play note</h2>
       <p>
-        Adults 18 and older only. Spin- and chest-based rewards are randomized by design, so set a budget first and
-        read any advertised &ldquo;up to&rdquo; figure as a ceiling, not what typically happens. Real-money play
-        faces rules that vary by state, so confirm your own state&rsquo;s position before depositing.
+        Adults 18 and older only. Spin- and chest-based rewards are randomized by design, so read any advertised
+        &ldquo;up to&rdquo; figure as a ceiling, not what typically happens. Playing for real money no longer
+        depends on which state you live in: the Promotion and Regulation of Online Gaming Act, 2025 has banned
+        online money games across India since 1 May 2026.
       </p>
     </>
   );

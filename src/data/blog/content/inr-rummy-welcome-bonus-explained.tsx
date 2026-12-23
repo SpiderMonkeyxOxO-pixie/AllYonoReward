@@ -51,9 +51,9 @@ export default function Content() {
 
       <h2>Responsible play note</h2>
       <p>
-        Adults 18 and older. Real-money rummy sits under state-level legality that differs across India &mdash;
-        check your own state&rsquo;s position before depositing, and treat any bonus number as a marketing
-        incentive rather than a budget line you can count on.
+        Adults 18 and older. Real-money rummy has been banned across India since 1 May 2026, when the national
+        ban on online money games took effect, so treat any bonus number here as a description of the offer
+        rather than something to act on.
       </p>
     </>
   );

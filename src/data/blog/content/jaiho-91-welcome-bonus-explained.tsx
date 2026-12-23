@@ -48,9 +48,8 @@ export default function Content() {
 
       <h2>Responsible play note</h2>
       <p>
-        This is for adults 18 and older only. Set a limit before you start, don&rsquo;t bank on the best-case
-        figure from the marketing copy, and confirm real-money play is actually legal where you live before
-        depositing.
+        This is for adults 18 and older only. Don&rsquo;t bank on the best-case figure from the marketing copy,
+        and note that real-money play has been banned everywhere in India since 1 May 2026.
       </p>
     </>
   );

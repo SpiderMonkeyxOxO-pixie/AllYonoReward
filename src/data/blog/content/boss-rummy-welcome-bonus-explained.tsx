@@ -49,9 +49,9 @@ export default function Content() {
 
       <h2>Responsible play note</h2>
       <p>
-        Players need to be 18 or older. Cash-stake rummy sits under state-level legality rules that differ across
-        India, so confirm your own state&rsquo;s position before depositing &mdash; and treat whatever bonus figure
-        you see as a marketing hook rather than guaranteed money, staying inside your own budget regardless.
+        Players need to be 18 or older. Since 1 May 2026 cash-stake rummy has been banned across India as an
+        online money game, skill element or not, so any bonus figure you see is a marketing hook rather than
+        guaranteed money.
       </p>
     </>
   );

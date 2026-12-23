@@ -52,8 +52,8 @@ export default function Content() {
 
       <h2>Responsible play note</h2>
       <p>
-        For players 18+ only. Cash-stake platforms are subject to Indian state-level legality; verify your own
-        state&rsquo;s rules before depositing. Treat every bonus claim, including the &#8377;150 figure cited above, as
+        For readers 18+ only. Cash-stake platforms come under the national ban on online money games in force
+        since 1 May 2026. Treat every bonus claim, including the &#8377;150 figure cited above, as
         a marketing device rather than guaranteed value until you&rsquo;ve confirmed it inside the app.
       </p>
     </>

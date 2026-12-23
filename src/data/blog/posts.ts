@@ -200,7 +200,7 @@ export const blogPosts: BlogPost[] = [
     category: "Guides",
     targetKeyword: "rush gala bonus",
     datePublished: "2026-11-23",
-    dateUpdated: "2026-11-23",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 5,
     relatedGameSlugs: ["rush-gala"],
     faqs: [
@@ -239,7 +239,7 @@ export const blogPosts: BlogPost[] = [
     category: "Rewards & Bonuses",
     targetKeyword: "123 rummy bonus",
     datePublished: "2026-11-11",
-    dateUpdated: "2026-11-16",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 5,
     relatedGameSlugs: ["123-rummy"],
     faqs: [
@@ -283,7 +283,7 @@ export const blogPosts: BlogPost[] = [
     category: "Rewards & Bonuses",
     targetKeyword: "jeet spin bonus",
     datePublished: "2026-09-29",
-    dateUpdated: "2026-12-13",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 5,
     relatedGameSlugs: ["jeet-spin"],
     faqs: [
@@ -327,7 +327,7 @@ export const blogPosts: BlogPost[] = [
     category: "Rewards & Bonuses",
     targetKeyword: "jaiho play welcome bonus",
     datePublished: "2026-10-15",
-    dateUpdated: "2026-10-15",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 6,
     relatedGameSlugs: ["jaiho-play"],
     faqs: [
@@ -501,20 +501,20 @@ export const blogPosts: BlogPost[] = [
     title: "Is It Safe to Play Yono-Style Games? A Beginner's Checklist",
     metaTitle: "Is It Safe to Play Yono-Style Games?",
     metaDescription:
-      "A neutral, beginner-friendly checklist for evaluating any Yono-style game before you download or deposit — permissions, reviews, terms and limits.",
+      "A neutral, beginner-friendly checklist for evaluating any Yono-style game before you download one — permissions, reviews, terms and the 2026 ban on money games.",
     excerpt:
       "Safety isn't a yes/no answer for an entire category of apps — it depends on the specific platform. Here's what's worth checking before you commit.",
     category: "Safety & Trust",
     targetKeyword: "is yono game safe",
     datePublished: "2026-06-30",
-    dateUpdated: "2026-07-16",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 7,
     relatedGameSlugs: ["yono-rummy", "yono-slots", "yono-games"],
     faqs: [
       {
         question: "Does being listed on this directory mean a game is verified safe?",
         answer:
-          "No. Listing here means the app is a real, active platform we've catalogued — it is not a safety certification or endorsement. Always do your own research before downloading or depositing.",
+          "No. Listing here means the app is a real, active platform we've catalogued — it is not a safety certification or endorsement. Always do your own research before downloading anything.",
       },
       {
         question: "What app permissions should raise a flag?",
@@ -524,7 +524,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Is real-money gaming legal in India?",
         answer:
-          "It depends on the game's classification and your state — this varies by format and jurisdiction. See our Legalities page for a general, non-legal-advice overview, and consult a qualified professional for anything specific.",
+          "Not for money. Online money games, whether based on skill or chance, have been banned across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. See our Legalities page for a general, non-legal-advice overview.",
       },
     ],
   },
@@ -541,14 +541,14 @@ export const blogPosts: BlogPost[] = [
     category: "Guides",
     targetKeyword: "types of yono games",
     datePublished: "2026-07-07",
-    dateUpdated: "2026-07-16",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 6,
     relatedGameSlugs: ["yono-rummy", "yono-slots", "yono-arcade"],
     faqs: [
       {
         question: "Is rummy considered a game of skill?",
         answer:
-          "Rummy is commonly classified as a skill-predominant game in India, distinct from pure chance formats — though exact legal treatment still depends on the specific game, operator and state. See our Legalities page for more.",
+          "Rummy is often described as a skill game, but played for money it is still an online money game, and those have been banned across India since 1 May 2026 whether they rely on skill or chance. See our Legalities page for more.",
       },
       {
         question: "Which format has the simplest rules for a first-time player?",
@@ -688,7 +688,7 @@ export const blogPosts: BlogPost[] = [
     category: "Rewards & Bonuses",
     targetKeyword: "yono rummy 51 bonus",
     datePublished: "2026-08-20",
-    dateUpdated: "2026-08-20",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 6,
     relatedGameSlugs: ["yono-rummy", "dhan-game", "boss-rummy"],
     faqs: [
@@ -1324,7 +1324,7 @@ export const blogPosts: BlogPost[] = [
     category: "Safety & Trust",
     targetKeyword: "lucky draw online game",
     datePublished: "2026-10-10",
-    dateUpdated: "2026-10-10",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 5,
     relatedGameSlugs: [],
     faqs: [
@@ -1362,14 +1362,14 @@ export const blogPosts: BlogPost[] = [
     category: "Safety & Trust",
     targetKeyword: "is lucky draw legal in india",
     datePublished: "2026-10-11",
-    dateUpdated: "2026-10-11",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 5,
     relatedGameSlugs: [],
     faqs: [
       {
         question: "Is a lucky draw legal in India?",
         answer:
-          "It depends on the type of draw, whether it charges entry and the State. This page is general information, not legal advice.",
+          "It depends on the type of draw, whether it charges entry and the State. A paid online draw with cash prizes may also fall under the national ban on online money games in force since 1 May 2026. This page is general information, not legal advice.",
       },
       {
         question: "Is a free lucky draw safer than a paid one?",
@@ -1400,7 +1400,7 @@ export const blogPosts: BlogPost[] = [
     category: "Rewards & Bonuses",
     targetKeyword: "rummy bonus",
     datePublished: "2026-10-12",
-    dateUpdated: "2026-10-12",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 6,
     relatedGameSlugs: ["win-rummy", "money-rummy", "gold-rummy"],
     faqs: [
@@ -1438,7 +1438,7 @@ export const blogPosts: BlogPost[] = [
     category: "Safety & Trust",
     targetKeyword: "new yono games",
     datePublished: "2026-10-13",
-    dateUpdated: "2026-10-13",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 6,
     relatedGameSlugs: ["jeet-spin", "money-rummy", "dhan-game"],
     faqs: [
@@ -1476,7 +1476,7 @@ export const blogPosts: BlogPost[] = [
     category: "Safety & Trust",
     targetKeyword: "real cash withdrawal games",
     datePublished: "2026-10-14",
-    dateUpdated: "2026-10-14",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 6,
     relatedGameSlugs: [],
     faqs: [
@@ -1590,7 +1590,7 @@ export const blogPosts: BlogPost[] = [
     category: "Rewards & Bonuses",
     targetKeyword: "rummy 91 bonus",
     datePublished: "2026-10-18",
-    dateUpdated: "2026-10-18",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 4,
     relatedGameSlugs: ["rummy-91"],
     faqs: [
@@ -1612,7 +1612,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Is Rummy 91 legal to play for real money in my state?",
         answer:
-          "Rummy's legal status varies by Indian state. Confirm your local rules before depositing, and only play if you are 18 or older.",
+          "No. Since 1 May 2026 online money games, real-money rummy included, have been banned in every Indian state under the Promotion and Regulation of Online Gaming Act, 2025.",
       },
     ],
   },
@@ -1628,7 +1628,7 @@ export const blogPosts: BlogPost[] = [
     category: "Rewards & Bonuses",
     targetKeyword: "vip rummy welcome bonus",
     datePublished: "2026-10-19",
-    dateUpdated: "2026-10-20",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 4,
     relatedGameSlugs: ["vip-rummy"],
     faqs: [
@@ -1666,7 +1666,7 @@ export const blogPosts: BlogPost[] = [
     category: "Rewards & Bonuses",
     targetKeyword: "ind club bonus",
     datePublished: "2026-10-20",
-    dateUpdated: "2026-10-20",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 4,
     relatedGameSlugs: ["ind-club"],
     faqs: [
@@ -1704,7 +1704,7 @@ export const blogPosts: BlogPost[] = [
     category: "Rewards & Bonuses",
     targetKeyword: "club inr bonus",
     datePublished: "2026-10-21",
-    dateUpdated: "2026-10-21",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 4,
     relatedGameSlugs: ["club-inr"],
     faqs: [
@@ -1742,7 +1742,7 @@ export const blogPosts: BlogPost[] = [
     category: "Rewards & Bonuses",
     targetKeyword: "max rummy bonus",
     datePublished: "2026-11-01",
-    dateUpdated: "2026-11-01",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 4,
     relatedGameSlugs: ["max-rummy"],
     faqs: [
@@ -1780,7 +1780,7 @@ export const blogPosts: BlogPost[] = [
     category: "Rewards & Bonuses",
     targetKeyword: "bingo 101 bonus",
     datePublished: "2026-10-22",
-    dateUpdated: "2026-10-22",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 4,
     relatedGameSlugs: ["bingo-101"],
     faqs: [
@@ -1818,7 +1818,7 @@ export const blogPosts: BlogPost[] = [
     category: "Rewards & Bonuses",
     targetKeyword: "101z bonus",
     datePublished: "2026-10-23",
-    dateUpdated: "2026-10-23",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 4,
     relatedGameSlugs: ["101z"],
     faqs: [
@@ -1852,11 +1852,11 @@ export const blogPosts: BlogPost[] = [
     metaDescription:
       "Spin Gold's bonus terms aren't yet independently verified. What spin-style welcome bonuses usually include, and what to confirm first.",
     excerpt:
-      "Spin Gold's bonus terms aren't yet verified. How spin-mechanic welcome bonuses typically work across this network, and what free spins actually mean before you deposit.",
+      "Spin Gold's bonus terms aren't yet verified. How spin-mechanic welcome bonuses typically work across this network, and what free spins actually mean.",
     category: "Rewards & Bonuses",
     targetKeyword: "spin gold bonus",
     datePublished: "2026-10-24",
-    dateUpdated: "2026-10-24",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 4,
     relatedGameSlugs: ["spin-gold"],
     faqs: [
@@ -1894,7 +1894,7 @@ export const blogPosts: BlogPost[] = [
     category: "Rewards & Bonuses",
     targetKeyword: "yes spin bonus",
     datePublished: "2026-10-25",
-    dateUpdated: "2026-10-25",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 4,
     relatedGameSlugs: ["yes-spin"],
     faqs: [
@@ -1932,7 +1932,7 @@ export const blogPosts: BlogPost[] = [
     category: "Rewards & Bonuses",
     targetKeyword: "jaiho rummy bonus",
     datePublished: "2026-12-03",
-    dateUpdated: "2026-12-03",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 4,
     relatedGameSlugs: ["jaiho-rummy"],
     faqs: [
@@ -1970,7 +1970,7 @@ export const blogPosts: BlogPost[] = [
     category: "Rewards & Bonuses",
     targetKeyword: "boss rummy bonus",
     datePublished: "2026-10-26",
-    dateUpdated: "2026-10-26",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 4,
     relatedGameSlugs: ["boss-rummy"],
     faqs: [
@@ -2004,11 +2004,11 @@ export const blogPosts: BlogPost[] = [
     metaDescription:
       "567 Slots' bonus terms aren't yet independently verified. What slot-style welcome bonuses typically include, and what to check first.",
     excerpt:
-      "567 Slots' bonus terms aren't yet verified. How slot-reel welcome bonuses typically work, and what payout-rate transparency to look for before you deposit.",
+      "567 Slots' bonus terms aren't yet verified. How slot-reel welcome bonuses typically work, and what payout-rate transparency to look for.",
     category: "Rewards & Bonuses",
     targetKeyword: "567 slots bonus",
     datePublished: "2026-10-27",
-    dateUpdated: "2026-10-27",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 4,
     relatedGameSlugs: ["567-slots"],
     faqs: [
@@ -2046,7 +2046,7 @@ export const blogPosts: BlogPost[] = [
     category: "Rewards & Bonuses",
     targetKeyword: "joy rummy bonus",
     datePublished: "2026-10-28",
-    dateUpdated: "2026-10-28",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 4,
     relatedGameSlugs: ["joy-rummy"],
     faqs: [
@@ -2084,7 +2084,7 @@ export const blogPosts: BlogPost[] = [
     category: "Rewards & Bonuses",
     targetKeyword: "inr rummy bonus",
     datePublished: "2026-10-29",
-    dateUpdated: "2026-10-29",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 4,
     relatedGameSlugs: ["inr-rummy"],
     faqs: [
@@ -2122,7 +2122,7 @@ export const blogPosts: BlogPost[] = [
     category: "Rewards & Bonuses",
     targetKeyword: "teen patti dhan bonus",
     datePublished: "2026-10-30",
-    dateUpdated: "2026-10-30",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 4,
     relatedGameSlugs: ["teen-patti-dhan"],
     faqs: [
@@ -2160,7 +2160,7 @@ export const blogPosts: BlogPost[] = [
     category: "Rewards & Bonuses",
     targetKeyword: "rummy 77 bonus",
     datePublished: "2026-10-31",
-    dateUpdated: "2026-10-31",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 4,
     relatedGameSlugs: ["rummy-77"],
     faqs: [
@@ -2192,13 +2192,13 @@ export const blogPosts: BlogPost[] = [
     title: "Spin Rummy Welcome Bonus Explained",
     metaTitle: "Spin Rummy Welcome Bonus Explained",
     metaDescription:
-      "Spin Rummy's bonus terms aren't yet independently verified. What spin-mechanic welcome bonuses usually include across this network, and what to confirm before you deposit.",
+      "Spin Rummy's bonus terms aren't yet independently verified. What spin-mechanic welcome bonuses usually include across this network, and what is still unconfirmed.",
     excerpt:
       "Spin Rummy launched 30 October 2026, and its bonus terms haven't been independently reviewed. What spin-mechanic welcome bonuses typically include across this network.",
     category: "Rewards & Bonuses",
     targetKeyword: "spin rummy bonus",
     datePublished: "2026-10-30",
-    dateUpdated: "2026-10-30",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 4,
     relatedGameSlugs: ["spin-rummy"],
     faqs: [
@@ -2231,7 +2231,7 @@ export const blogPosts: BlogPost[] = [
     category: "Rewards & Bonuses",
     targetKeyword: "jaiho 91 bonus",
     datePublished: "2026-10-31",
-    dateUpdated: "2026-10-31",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 4,
     relatedGameSlugs: ["jaiho-91"],
     faqs: [
@@ -2264,7 +2264,7 @@ export const blogPosts: BlogPost[] = [
     category: "Rewards & Bonuses",
     targetKeyword: "jaiho win bonus",
     datePublished: "2026-11-03",
-    dateUpdated: "2026-11-03",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 4,
     relatedGameSlugs: ["jaiho-win"],
     faqs: [
@@ -2302,7 +2302,7 @@ export const blogPosts: BlogPost[] = [
     category: "Rewards & Bonuses",
     targetKeyword: "jaiho 777 bonus",
     datePublished: "2026-12-09",
-    dateUpdated: "2026-12-09",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 4,
     relatedGameSlugs: ["jaiho-777"],
     faqs: [
@@ -2340,7 +2340,7 @@ export const blogPosts: BlogPost[] = [
     category: "Rewards & Bonuses",
     targetKeyword: "jaiho arcade bonus",
     datePublished: "2026-12-09",
-    dateUpdated: "2026-12-09",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 4,
     relatedGameSlugs: ["jaiho-arcade"],
     faqs: [
@@ -2374,11 +2374,11 @@ export const blogPosts: BlogPost[] = [
     metaDescription:
       "Jaiho Slot advertises a Lucky Wheel and First Deposit Bonus, but no figure is independently confirmed. What's disclosed, and what to verify first.",
     excerpt:
-      "Jaiho Slot's listing names a Lucky Wheel and First Deposit Bonus, but neither has a confirmed value. Here's what to check before you deposit.",
+      "Jaiho Slot's listing names a Lucky Wheel and First Deposit Bonus, but neither has a confirmed value. Here's what the app would need to disclose.",
     category: "Rewards & Bonuses",
     targetKeyword: "jaiho slot bonus",
     datePublished: "2026-12-09",
-    dateUpdated: "2026-12-09",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 4,
     relatedGameSlugs: ["jaiho-slot"],
     faqs: [
@@ -2393,9 +2393,9 @@ export const blogPosts: BlogPost[] = [
           "Unconfirmed for this specific app. Spin-wheel mechanics at comparable apps usually offer a randomized reward within a set range, but Jaiho Slot's own range hasn't been independently verified.",
       },
       {
-        question: "What should I confirm inside Jaiho Slot before depositing?",
+        question: "What would Jaiho Slot need to disclose about its bonus?",
         answer:
-          "Check the First Deposit Bonus percentage and cap, the Lucky Wheel's reward range and reset frequency, any wagering requirement, and the KYC condition on withdrawal.",
+          "The First Deposit Bonus percentage and cap, the Lucky Wheel's reward range and reset frequency, any wagering requirement, and the KYC condition on withdrawal.",
       },
       {
         question: "Does AllYonoReward set Jaiho Slot's bonus terms?",
@@ -2416,7 +2416,7 @@ export const blogPosts: BlogPost[] = [
     category: "Rewards & Bonuses",
     targetKeyword: "jaiho spin bonus",
     datePublished: "2026-12-09",
-    dateUpdated: "2026-12-09",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 4,
     relatedGameSlugs: ["jaiho-spin"],
     faqs: [
@@ -2492,7 +2492,7 @@ export const blogPosts: BlogPost[] = [
     category: "Rewards & Bonuses",
     targetKeyword: "slot spin welcome bonus",
     datePublished: "2026-11-04",
-    dateUpdated: "2026-11-04",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 7,
     relatedGameSlugs: ["slot-spin", "jaiho-win", "win-rummy"],
     faqs: [
@@ -2535,7 +2535,7 @@ export const blogPosts: BlogPost[] = [
     category: "Rewards & Bonuses",
     targetKeyword: "cash rummy welcome bonus",
     datePublished: "2026-11-05",
-    dateUpdated: "2026-11-05",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 7,
     relatedGameSlugs: ["cash-rummy", "jaiho-win", "spin-rummy"],
     faqs: [
@@ -2655,11 +2655,11 @@ export const blogPosts: BlogPost[] = [
     metaDescription:
       "Hindi 777's bonus terms aren't yet independently verified. How its Invite Reward Chest and Lucky Spin features typically work, and what to check first.",
     excerpt:
-      "Hindi 777's bonus terms aren't yet verified. How its invite-chest and lucky-spin rewards typically work, and what transparency to look for before you deposit.",
+      "Hindi 777's bonus terms aren't yet verified. How its invite-chest and lucky-spin rewards typically work, and what transparency to look for.",
     category: "Rewards & Bonuses",
     targetKeyword: "hindi 777 bonus",
     datePublished: "2026-11-13",
-    dateUpdated: "2026-11-13",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 4,
     relatedGameSlugs: ["hindi-777"],
     faqs: [
@@ -2976,7 +2976,7 @@ export const blogPosts: BlogPost[] = [
     category: "Guides",
     targetKeyword: "spin dost download",
     datePublished: "2026-12-01",
-    dateUpdated: "2026-12-01",
+    dateUpdated: "2026-12-23",
     readingTimeMinutes: 3,
     relatedGameSlugs: ["spin-dost"],
     faqs: [

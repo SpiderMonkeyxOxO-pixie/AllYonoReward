@@ -37,7 +37,7 @@ export default function Content() {
         under what conditions, whether winnings from those spins are capped, the wagering multiplier required
         before winnings convert to cash, the expiry window, and whether any payout-rate or fairness data is
         disclosed at all. Silence on basic payout-rate information in-app is a transparency gap worth weighing
-        before depositing, not a detail to overlook.
+        when judging the offer, not a detail to overlook.
       </p>
 
       <h2>A note on the &ldquo;567&rdquo; naming pattern</h2>
@@ -50,10 +50,10 @@ export default function Content() {
 
       <h2>Responsible play note</h2>
       <p>
-        Adults 18 and older only. Slot-reel payouts are randomized by design, so set a budget first and read any
-        advertised &ldquo;up to&rdquo; figure as a ceiling, not what typically happens. Real-money slot-style play
-        faces rules that vary by state and sometimes carries tighter restrictions than skill-based card games, so
-        confirm your own state&rsquo;s position before depositing.
+        Adults 18 and older only. Slot-reel payouts are randomized by design, so read any advertised &ldquo;up
+        to&rdquo; figure as a ceiling, not what typically happens. Online money games, slot-style ones included,
+        have been prohibited nationwide since 1 May 2026, so this post describes how the offer is worded, not
+        whether to play for money.
       </p>
     </>
   );

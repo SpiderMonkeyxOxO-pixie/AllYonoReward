@@ -235,7 +235,8 @@ export default async function GamePage({ params }: GamePageProps) {
             <p className="text-brand-green-dark/80">
               Platform status for {game.name} is currently listed as{" "}
               <strong className="font-semibold">{game.platformStatus}</strong>. {game.officialWebsiteStatus}{" "}
-              Availability may depend on location — users should check applicable local requirements.
+              If {game.name} is played for money, it falls under the nationwide ban on online money games in
+              force since 1 May 2026.
             </p>
           </section>
 

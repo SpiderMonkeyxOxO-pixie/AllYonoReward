@@ -47,8 +47,8 @@ export default function Content() {
 
       <h2>Responsible play note</h2>
       <p>
-        Players need to be 18 or older. Cash-stake rummy and arcade platforms sit under state-level legality
-        rules that differ across India, so confirm your own state&rsquo;s position before depositing &mdash; and
+        Players need to be 18 or older. Cash-stake rummy and arcade platforms are online money games, and the
+        Promotion and Regulation of Online Gaming Act, 2025 has banned those across India since 1 May 2026 &mdash; and
         treat any Login Gift or Events figure you&rsquo;ve seen for Jaiho Arcade as unconfirmed until the app
         itself shows it to you.
       </p>

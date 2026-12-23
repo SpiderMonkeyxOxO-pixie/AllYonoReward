@@ -116,7 +116,7 @@ export default function Content() {
         or OTP before any gameplay has happened; permissions requests unrelated to gameplay, such as full
         contact-list or SMS access; and any claim that the bonus is "guaranteed" rather than subject to the
         platform's own terms. None of these are specific to Slot Spin &mdash; they're general checks worth running
-        on any app in this category before you deposit anything.
+        on any app in this category.
       </p>
 
       <h2>Where the &#8377;185 figure comes from</h2>
@@ -131,8 +131,8 @@ export default function Content() {
 
       <h2>Responsible play note</h2>
       <p>
-        For players 18+ only. Cash-stake platforms are subject to Indian state-level legality; verify your own
-        state's rules before depositing. Treat every bonus claim, including the &#8377;185 figure cited above, as a
+        For readers 18+ only. Cash-stake platforms like Slot Spin fall under India&rsquo;s ban on online money
+        games, in force since 1 May 2026. Treat every bonus claim, including the &#8377;185 figure cited above, as a
         marketing device rather than guaranteed value until you've confirmed it inside the app.
       </p>
     </>

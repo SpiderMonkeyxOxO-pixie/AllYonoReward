@@ -52,8 +52,8 @@ export default function Content() {
 
       <h2>Responsible play note</h2>
       <p>
-        This is for players 18 and older. Cash-stake card games fall under Indian state-level legality, so confirm
-        your own state&rsquo;s rules before putting money in &mdash; and don&rsquo;t let &ldquo;club&rdquo; or
+        This is for readers 18 and older. Cash-stake card games are covered by India&rsquo;s national ban on
+        online money games, in force in every state since 1 May 2026 &mdash; and don&rsquo;t let &ldquo;club&rdquo; or
         &ldquo;exclusive&rdquo; language in the marketing stand in for a guaranteed bonus value.
       </p>
     </>
