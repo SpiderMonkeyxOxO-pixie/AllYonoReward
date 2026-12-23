@@ -3085,4 +3085,47 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "reward-and-bonus-terms-glossary",
+    image: "/images/blog/reward-and-bonus-terms-glossary.webp",
+    title: "Reward and Bonus Terms, A to Z: What the Words on an Offer Screen Mean",
+    metaTitle: "Bonus Terms Glossary: Wagering, Caps, Expiry",
+    metaDescription:
+      "Plain definitions of the words apps use for rewards: wagering, turnover, caps, expiry, forfeiture, cashback, KYC. What each means after the 2026 ban.",
+    excerpt:
+      "Wagering, caps, expiry, forfeiture, cashback, free cash and more: short, plain definitions of the reward words apps use, each linked to a longer explainer.",
+    category: "Rewards & Bonuses",
+    targetKeyword: "bonus terms meaning",
+    datePublished: "2026-12-23",
+    dateUpdated: "2026-12-23",
+    readingTimeMinutes: 7,
+    relatedGameSlugs: [],
+    faqs: [
+      {
+        question: "Are turnover, rollover, playthrough and wagering the same thing?",
+        answer:
+          "Yes. They are four names for the same requirement: an amount of play, written as N times the bonus, before bonus credit can become withdrawable. Each app sets its own N.",
+      },
+      {
+        question: "What does \"up to ₹X\" mean on a bonus?",
+        answer:
+          "X is the cap, the most the offer can pay under its best conditions. It is not a typical or promised amount.",
+      },
+      {
+        question: "What is the difference between bonus balance and cash balance?",
+        answer:
+          "The cash or deposit balance came from the user. Bonus credit was issued by the app under conditions and usually cannot be withdrawn directly.",
+      },
+      {
+        question: "What does \"bonus forfeited\" mean?",
+        answer:
+          "The app removed bonus credit, and often any winnings from it, because it decided a condition was broken. A bonus that simply ran out of time has expired, which is a different thing.",
+      },
+      {
+        question: "Can these bonuses still be used in India?",
+        answer:
+          "Online money games, whether skill or chance, have been prohibited across India since 1 May 2026 under the Promotion and Regulation of Online Gaming Act, 2025. This page only explains the vocabulary and is not a guide to claiming anything.",
+      },
+    ],
+  },
 ];

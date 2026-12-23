@@ -83,6 +83,7 @@ import JaihoArcadeWelcomeBonusExplained from "./jaiho-arcade-welcome-bonus-expla
 import JaihoSlotWelcomeBonusExplained from "./jaiho-slot-welcome-bonus-explained";
 import JaihoSpinWelcomeBonusExplained from "./jaiho-spin-welcome-bonus-explained";
 import YonoSlotsBonusWhatWeKnow from "./yono-slots-bonus-what-we-know";
+import RewardAndBonusTermsGlossary from "./reward-and-bonus-terms-glossary";
 
 // Maps a blog post slug (see src/data/blog/posts.ts) to its body content
 // component. Add a new entry here whenever a new post is added.
@@ -170,4 +171,5 @@ export const BLOG_CONTENT: Record<string, ComponentType> = {
   "yono-slots-bonus-what-we-know": YonoSlotsBonusWhatWeKnow,
   "kkk-rummy-is-live": KkkRummyIsLive,
   "bonus-and-deposit-balances-after-gaming-ban": BonusAndDepositBalancesAfterGamingBan,
+  "reward-and-bonus-terms-glossary": RewardAndBonusTermsGlossary,
 };

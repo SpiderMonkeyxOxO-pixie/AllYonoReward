@@ -51,7 +51,9 @@ export default function Content() {
         Two apps can both advertise a "welcome bonus" and mean genuinely different things by it — a flat credit
         versus a percentage match, unlockable immediately versus tied to wagering conditions. This is exactly why we
         avoid quoting specific reward figures for any individual game unless we can verify them: the label is
-        standardized across the industry, but the fine print underneath it is not.
+        standardized across the industry, but the fine print underneath it is not. Our{" "}
+        <Link href="/blog/reward-and-bonus-terms-glossary">reward and bonus terms glossary</Link> defines the words
+        that fine print tends to use.
       </p>
 
       <h2>How to actually evaluate a reward offer</h2>

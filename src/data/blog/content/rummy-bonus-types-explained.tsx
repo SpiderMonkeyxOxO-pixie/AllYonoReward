@@ -44,7 +44,7 @@ export default function Content() {
         <li>Expiry: many bonuses lapse if not used by a date.</li>
         <li>Limits: one per person, device or account.</li>
       </ul>
-      <p>A bonus that comes with many conditions may be worth less than its headline suggests.</p>
+      <p>A bonus that comes with many conditions may be worth less than its headline suggests. For short definitions of these and other reward words, see our <Link href="/blog/reward-and-bonus-terms-glossary">reward and bonus terms glossary</Link>.</p>
 
       <h2>Does a rummy bonus need a code?</h2>
       <p>Not always. Some bonuses apply at registration, some come through an invite link and some need a code. See <Link href="/blog/how-promo-codes-work">How Do Promo Codes Work?</Link> if a code is involved. No public promo code is on record for the rummy platforms listed here, so a code claim without a source should be treated as unconfirmed.</p>

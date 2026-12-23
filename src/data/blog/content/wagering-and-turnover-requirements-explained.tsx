@@ -7,7 +7,7 @@ export default function Content() {
 
       <h2>Wagering requirements, in plain words</h2>
       <p>A wagering requirement sets a target: a specific amount of money that has to pass through bets before a bonus (or the winnings it produced) can be withdrawn. The target is calculated as a multiple of the bonus — commonly written as "10x," "20x" or similar — and that multiplier is the single biggest factor in how usable a bonus actually turns out to be. A 1x requirement and a 40x requirement on the same headline bonus produce wildly different amounts of real, practical value, even though the advertised figure never changes.</p>
-      <p>This is also why "turnover requirement" and "playthrough requirement" show up interchangeably across different platforms' terms pages — they describe the same mechanic under different names, and a platform's choice of wording doesn't signal anything about how favorable or strict the actual multiplier is.</p>
+      <p>This is also why "turnover requirement" and "playthrough requirement" show up interchangeably across different platforms' terms pages — they describe the same mechanic under different names, and a platform's choice of wording doesn't signal anything about how favorable or strict the actual multiplier is. Other terms that sit alongside it, such as caps, expiry and forfeiture, are defined in our <Link href="/blog/reward-and-bonus-terms-glossary">reward and bonus terms glossary</Link>.</p>
 
       <h2>Wagering requirements at a glance</h2>
       <table>
