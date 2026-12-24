@@ -36,7 +36,7 @@ export function DailyCodeCard({ game, codes }: DailyCodeCardProps) {
         <span className="truncate text-xs font-semibold text-white sm:text-sm">{game.name}</span>
       </Link>
 
-      <div role="tablist" aria-label={`${game.name} daily code time slots`} id={tabListId} className="grid grid-cols-3 gap-1 sm:gap-1.5">
+      <div role="tablist" aria-label={`${game.name} code slots`} id={tabListId} className="grid grid-cols-3 gap-1 sm:gap-1.5">
         {SLOT_ORDER.map((key) => {
           const isActive = key === activeSlot;
           const hasCode = Boolean(codes[key].code);
@@ -70,7 +70,7 @@ export function DailyCodeCard({ game, codes }: DailyCodeCardProps) {
           </div>
         ) : (
           <p className="text-xs text-emerald-300/70 sm:text-sm">
-            {slot.status === "Expired" ? "Code expired" : "Not released yet"}
+            {slot.status === "Expired" ? "Code expired" : "No code posted"}
           </p>
         )}
       </div>

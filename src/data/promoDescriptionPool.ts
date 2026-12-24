@@ -13,10 +13,10 @@ const PROMO_DESCRIPTION_VARIANTS: Array<(name: string) => string> = [
 ];
 
 const DESCRIPTION_FILLER_VARIANTS = [
-  "This status is reviewed periodically and updated as new information becomes available.",
-  "Checked and refreshed here on a regular basis to stay current.",
+  "The status here is updated when new information becomes available.",
+  "Codes can expire at any time, so check inside the app as well.",
   "Always confirm the live status directly inside the official app before relying on it.",
-  "This listing is revisited regularly so the status stays accurate.",
+  "We add a code here only when we have one.",
   "Treat this as a starting point — the app itself has the final word on current codes.",
 ];
 

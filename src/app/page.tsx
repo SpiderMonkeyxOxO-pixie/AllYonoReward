@@ -273,7 +273,7 @@ export default function HomePage() {
           </Link>
         </section>
 
-        {/* Daily Promo Codes — supporting status information, not this domain's primary identity */}
+        {/* Promo codes — supporting status information, not this domain's primary identity */}
         <section
           aria-labelledby="latest-promo-codes-heading"
           className="-mx-4 bg-brand-green-dark px-4 py-8 xs:mx-0 xs:rounded-2xl xs:px-6 sm:py-10"
@@ -291,8 +291,7 @@ export default function HomePage() {
             <Link href="/rewards" className="font-semibold text-brand-gold-light hover:underline">
               how rewards generally work
             </Link>{" "}
-            for the mechanics. Codes below are entered manually up to three times a day — morning, afternoon and
-            evening — as each platform releases them.
+            for the mechanics. We add codes by hand when we have them, not every day, so many slots below are empty.
           </p>
           <div className="grid grid-cols-2 gap-3 xs:gap-4 lg:grid-cols-3">
             {promoSample.map((game) => (

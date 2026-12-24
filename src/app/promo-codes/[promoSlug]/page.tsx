@@ -116,39 +116,38 @@ export default async function PromoCodePage({ params }: PromoCodePageProps) {
               <>
                 <div className="flex flex-wrap items-center gap-3">
                   <PromoStatusBadge status="Verified" className="!bg-white/10 !text-white !ring-white/30" />
-                  {sheetUpdated && <span className="text-sm text-white/70">Code sheet updated: {sheetUpdated}</span>}
+                  {sheetUpdated && <span className="text-sm text-white/70">Code list last updated: {sheetUpdated}</span>}
                 </div>
                 <p className="mt-4 text-sm text-white/80">
-                  Today&rsquo;s {game.name} code{todaysCodes.length > 1 ? "s" : ""}:{" "}
+                  Latest {game.name} code{todaysCodes.length > 1 ? "s" : ""}:{" "}
                   {todaysCodes.map(([label, code], i) => (
                     <span key={label}>
                       {i > 0 && ", "}
                       <strong className="font-semibold text-white">{code}</strong> ({label})
                     </span>
                   ))}
-                  . Copy it from the time-slot card below.
+                  . You can copy it from the card below. It may have expired, so check it inside the app.
                 </p>
               </>
             ) : (
               <>
-                {sheetUpdated && <p className="text-sm text-white/70">Code sheet updated: {sheetUpdated}</p>}
+                {sheetUpdated && <p className="text-sm text-white/70">Code list last updated: {sheetUpdated}</p>}
                 <p className="mt-4 text-sm text-white/80">
                   {game.platformStatus === "Coming Soon"
-                    ? `${game.name} has not launched yet, so no codes have been posted. Daily codes will appear here once it is live.`
-                    : `Today’s ${game.name} code has not been posted yet. Codes are added through the day in morning, afternoon and evening slots, so check back later.`}
+                    ? `${game.name} has not launched yet, so we have no code for it.`
+                    : `We don’t have a current ${game.name} code. If we get one, it will appear here.`}
                 </p>
               </>
             )}
           </section>
 
-          {/* Today's daily codes by time slot */}
+          {/* Codes by time slot */}
           <section aria-labelledby="daily-codes-heading">
             <h2 id="daily-codes-heading" className="mb-3 text-xl font-semibold text-brand-green-dark">
-              Today&rsquo;s Code by Time Slot
+              Codes We Have for {game.name}
             </h2>
             <p className="mb-4 text-sm text-brand-green-dark/70">
-              Updated up to three times a day — morning, afternoon and evening — as this platform releases new
-              codes.
+              Any code we have is listed under morning, afternoon or evening. We don&rsquo;t post codes every day.
             </p>
             <div className="max-w-sm">
               <DailyCodeCard game={game} codes={dailyCodes} />

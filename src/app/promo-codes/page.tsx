@@ -143,11 +143,11 @@ export default async function PromoCodesHubPage({ searchParams }: PromoCodesPage
 
       <section aria-labelledby="daily-codes-heading" className="-mx-4 mb-10 bg-brand-green-dark px-4 py-8 xs:mx-0 xs:rounded-2xl xs:px-6 sm:py-10">
         <h2 id="daily-codes-heading" className="text-xl font-bold text-white sm:text-2xl">
-          Daily Promo Codes by Platform
+          Promo Codes by Platform
         </h2>
         <p className="mb-6 mt-2 max-w-2xl text-sm text-white/60">
-          Codes below are entered manually up to three times a day — morning, afternoon and evening — as each
-          platform releases them. Tap a time slot to view that code, and Copy to copy it to your clipboard.
+          We add codes by hand when we have them, not every day, so many slots are empty. Tap morning, afternoon or
+          evening to see if there is a code, then tap Copy.
         </p>
 
         {pageItems.length === 0 ? (
