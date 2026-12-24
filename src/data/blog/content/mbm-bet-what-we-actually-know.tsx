@@ -105,7 +105,7 @@ export default function Content() {
       <ul>
         <li>Which domain is actually live right now. Don&rsquo;t assume mbmbet14.com or mbmbet21.com is current without checking first.</li>
         <li>Whether a promo code exists at all, and whether it&rsquo;s active or expired. Sources here disagree on both points.</li>
-        <li>The real operator name, APK package ID and signing certificate, none of which any source in this network reports having confirmed.</li>
+        <li>The real operator name, which is still unconfirmed. The file checked on 24 December 2026 had the package name com.mbm.game.ag. Its signing certificate is shared with other Yono-style apps, so it does not identify MBM Bet by itself.</li>
         <li>Any bonus figure, checked inside the app&rsquo;s own terms rather than against anything written on this page or any sibling site.</li>
       </ul>
 

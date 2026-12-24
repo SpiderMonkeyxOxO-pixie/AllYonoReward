@@ -31,7 +31,7 @@ export default function Content() {
       </ol>
       <p>This follows the site's <Link href="/rewards/rewards-today">Rewards Today</Link> reward-feature page, which covers the general mechanics; the game guide for each specific app covers what — if anything — has actually been confirmed for that app.</p>
 
-      <h2>Why it repeats across 13 otherwise-unrelated apps</h2>
+      <h2>Why it repeats across 13 different apps</h2>
       <p>"Rewards Today" isn't tied to any one game type. It appears on Slots apps (789 Jackpot, Slots Winner, YN 777, Yono Slots), a Bingo app (Bingo 101), Rummy and Card Game apps (Gogo Rummy, Ind Rummy, Jaiho Win, MBM Bet, OK Rummy, Rummy 77), an Arcade app (Jaiho Arcade) and a Spin Games app (Spin Gold) — categories that otherwise share almost nothing in terms of gameplay. That spread is itself the explanation: "Rewards Today" is a dashboard-level feature built into the platform template these apps run on, not a reward specific to rummy, slots or any other game mechanic. Seeing the label doesn't tell you anything about what the app pays out — only that its dashboard includes this summary view.</p>
 
       <h2>Rewards Today vs other reward features</h2>

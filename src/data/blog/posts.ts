@@ -1227,7 +1227,7 @@ export const blogPosts: BlogPost[] = [
       {
         question: "Are Spin Crush and Spin Winner connected?",
         answer:
-          "This site has no evidence of a connection. Similar names do not show a shared operator.",
+          "Their app files carried the same signing certificate when checked on 24 December 2026, so both were signed with the same key. That does not show who owns or operates each app.",
       },
       {
         question: "Is there a promo code for either?",

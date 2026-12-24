@@ -25,7 +25,7 @@ export default function Content() {
       <p>There is no entry named "Yono 101". See the individual pages: <Link href="/games/101z">101Z</Link>, <Link href="/games/bingo-101">Bingo 101</Link> and <Link href="/games/spin-101">Spin 101</Link>. "Active" on each page refers to the listing. It does not mean the app is official, licensed or recommended. <Link href="/legalities">Legalities</Link> explains why classification is a separate question.</p>
 
       <h2>Are these apps related?</h2>
-      <p>This site has no evidence that they share an owner, a terms document or a reward scheme. Each listing is reviewed on its own. A number in common is not a connection. If a message tells you that "all 101 apps give the same bonus", ask who is saying so and what they can show.</p>
+      <p>The 101Z, Bingo 101 and Spin 101 files carried the same signing certificate when checked on 24 December 2026, so they were signed with the same key. That does not show who owns each app, and this site has no evidence that they share a terms document or a reward scheme. If a message tells you that "all 101 apps give the same bonus", ask who is saying so and what they can show.</p>
 
       <h2>What the reward features show</h2>
       <p>The listings mention reward features such as promo code fields, invite reward chests, login gifts, lucky wheels and welcome bonuses. Listing a feature is not a promise of a reward. Details such as amounts, eligibility and expiry belong to each platform. See <Link href="/blog/how-promo-codes-work">How Do Promo Codes Work?</Link> for how those features usually behave.</p>
