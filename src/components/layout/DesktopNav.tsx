@@ -18,9 +18,11 @@ export function DesktopNav({ featuredGames }: DesktopNavProps) {
   return (
     <nav aria-label="Primary" className="hidden lg:block">
       <ul className="flex items-center gap-1">
-        {primaryNav.map((item) => {
+        {primaryNav.map((item, index) => {
           const isActive = item.href === "/" ? pathname === "/" : pathname.startsWith(item.href);
           const hasMenu = Boolean(item.megaMenu);
+          // Menus in the right half open leftwards so the panel stays on screen.
+          const alignRight = index >= primaryNav.length / 2;
 
           return (
             <li
@@ -50,7 +52,8 @@ export function DesktopNav({ featuredGames }: DesktopNavProps) {
               {hasMenu && item.megaMenu && (
                 <div
                   className={cn(
-                    "absolute left-0 top-full z-30 w-[min(90vw,640px)] pt-3 transition-opacity",
+                    "absolute top-full z-30 w-[min(90vw,640px)] pt-3 transition-opacity",
+                    alignRight ? "right-0" : "left-0",
                     openMenu === item.label ? "pointer-events-auto opacity-100" : "pointer-events-none opacity-0"
                   )}
                 >
