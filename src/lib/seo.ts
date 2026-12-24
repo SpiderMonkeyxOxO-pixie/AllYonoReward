@@ -7,6 +7,8 @@ interface PageMetaInput {
   description: string;
   path: string; // e.g. "/games/example-game"
   noindex?: boolean;
+  // Hides the page from Google only; other search engines may still index it.
+  googleNoindex?: boolean;
   ogImage?: string;
   // Most pages want identical copy everywhere and can omit these; set them
   // only when the social-share card genuinely needs different wording than
@@ -22,6 +24,7 @@ export function buildMetadata({
   description,
   path,
   noindex,
+  googleNoindex,
   ogImage,
   ogTitle,
   ogDescription,
@@ -40,7 +43,11 @@ export function buildMetadata({
     alternates: { canonical: url },
     robots: noindex
       ? { index: false, follow: true }
-      : { index: true, follow: true },
+      : {
+          index: true,
+          follow: true,
+          ...(googleNoindex && { googleBot: { index: false, follow: true } }),
+        },
     openGraph: {
       title: ogTitle ?? title,
       description: ogDescription ?? description,

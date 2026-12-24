@@ -45,6 +45,9 @@ export async function generateMetadata({ params }: PromoCodePageProps): Promise<
     description: pickPromoDescription(game.name, game.slug),
     path: `/promo-codes/${promoSlug}`,
     ogImage: game.icon,
+    // Hidden from Google since 24 Dec 2026: codes are not posted daily, so these
+    // pages are near-identical. Remove this line if daily posting resumes.
+    googleNoindex: true,
   });
 }
 
