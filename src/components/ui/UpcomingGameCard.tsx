@@ -8,8 +8,9 @@ import { formatDate, getCountdownParts } from "@/lib/utils";
 import { Badge } from "./StatusBadge";
 
 interface UpcomingGameCardProps {
-  game: Game;
+  game: Pick<Game, "slug" | "name" | "icon" | "category">;
   upcoming: UpcomingGame;
+  hasGuide: boolean;
 }
 
 const GiftIcon = () => (
@@ -30,7 +31,7 @@ function pad(value: number): string {
   return value.toString().padStart(2, "0");
 }
 
-export function UpcomingGameCard({ game, upcoming }: UpcomingGameCardProps) {
+export function UpcomingGameCard({ game, upcoming, hasGuide }: UpcomingGameCardProps) {
   // Countdown is only computed after mount so the server-rendered markup and
   // the client's first paint match exactly — ticking starts one render later.
   const [now, setNow] = useState<number | null>(null);
@@ -105,9 +106,15 @@ export function UpcomingGameCard({ game, upcoming }: UpcomingGameCardProps) {
               : `${countdown.days}d ${pad(countdown.hours)}:${pad(countdown.minutes)}:${pad(countdown.seconds)}`}
         </div>
 
-        <Link href={`/games/${game.slug}`} className="btn-primary mt-3 w-full justify-center">
-          View Game Guide
-        </Link>
+        {hasGuide ? (
+          <Link href={`/games/${game.slug}`} className="btn-primary mt-3 w-full justify-center">
+            View Game Guide
+          </Link>
+        ) : (
+          <p className="mt-3 text-center text-xs text-white/75">
+            Reward terms, promo code and download link: not confirmed yet.
+          </p>
+        )}
       </div>
     </article>
   );

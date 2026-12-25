@@ -10,4 +10,12 @@ import type { UpcomingGame } from "@/lib/types";
 // November 16, 2026), Rush Gala (launched November 23, 2026), Spin Dost
 // (launched December 1, 2026) and KKK Rummy (launched December 21, 2026)
 // have all moved to regular listings (see games.ts).
-export const upcomingGames: UpcomingGame[] = [];
+export const upcomingGames: UpcomingGame[] = [
+  {
+    slug: "glow-rummy",
+    preview: { name: "Glow Rummy", icon: "/images/games/glow-rummy.webp", category: ["Rummy"] },
+    releaseDateISO: "2027-01-04T08:00:00+05:30",
+    releaseWindowLabel: "8:00 AM IST",
+    highlightTags: ["New"],
+  },
+];

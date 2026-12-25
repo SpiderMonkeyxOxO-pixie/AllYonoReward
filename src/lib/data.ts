@@ -34,8 +34,9 @@ export function getRecentlyUpdatedGames(limit = 8): Game[] {
 }
 
 export interface UpcomingGameEntry {
-  game: Game;
+  game: Pick<Game, "slug" | "name" | "icon" | "category">;
   upcoming: UpcomingGame;
+  hasGuide: boolean;
 }
 
 // Only surfaces entries still ahead of their release moment — once the
@@ -43,9 +44,12 @@ export interface UpcomingGameEntry {
 // rebuild rather than needing to be removed from upcoming-games.ts by hand.
 export function getUpcomingGames(limit = 6): UpcomingGameEntry[] {
   return upcomingGames
-    .map((upcoming) => {
+    .map((upcoming): UpcomingGameEntry | null => {
       const game = getGameBySlug(upcoming.slug);
-      return game ? { game, upcoming } : null;
+      if (game) return { game, upcoming, hasGuide: true };
+      return upcoming.preview
+        ? { game: { slug: upcoming.slug, ...upcoming.preview }, upcoming, hasGuide: false }
+        : null;
     })
     .filter((entry): entry is UpcomingGameEntry => entry !== null)
     .filter((entry) => new Date(entry.upcoming.releaseDateISO).getTime() > Date.now())

@@ -97,7 +97,10 @@ export interface Game {
 }
 
 export interface UpcomingGame {
-  slug: string; // matches a Game.slug in games.ts
+  slug: string; // matches a Game.slug in games.ts, unless `preview` is set
+  // Card details for a title with no games.ts record yet. The card then shows
+  // no guide link, so no empty game or promo page has to exist before launch.
+  preview?: Pick<Game, "name" | "icon" | "category">;
   releaseDateISO: string; // ISO 8601 timestamp (with UTC offset) the countdown targets
   releaseWindowLabel: string; // human-readable release window, e.g. "8:00 - 9:00 AM IST"
   // Omit until the platform has actually announced these — a card with no

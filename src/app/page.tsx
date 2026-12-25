@@ -152,8 +152,8 @@ export default function HomePage() {
               Upcoming and New Games
             </h2>
             <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
-              {upcomingGames.map(({ game, upcoming }) => (
-                <UpcomingGameCard key={game.slug} game={game} upcoming={upcoming} />
+              {upcomingGames.map(({ game, upcoming, hasGuide }) => (
+                <UpcomingGameCard key={game.slug} game={game} upcoming={upcoming} hasGuide={hasGuide} />
               ))}
             </div>
           </section>
